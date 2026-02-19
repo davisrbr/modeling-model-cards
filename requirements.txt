@@ -1,0 +1,15 @@
+pandas
+requests
+PyYAML
+lxml
+beautifulsoup4
+camelot-py
+pypdf
+pdfplumber
+openpyxl
+tqdm
+statsmodels
+pymc
+scikit-learn
+matplotlib
+seaborn

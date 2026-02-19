@@ -1,0 +1,1283 @@
+benchmark_join_input,row_label_join_input,unit,dataset_base,dataset_variant,elicitation_type,elicitation_shots,metric,dataset_key,eval_key
+OpenAI Codebase Next-Word Prediction,,,OpenAI Codebase Next-Word Prediction,,unknown,,,OpenAI Codebase Next-Word Prediction,OpenAI Codebase Next-Word Prediction|unknown
+HumanEval,,,HumanEval,,direct,,pass@1,HumanEval,HumanEval|direct
+Hindsight Neglect,,,Hindsight Neglect,,unknown,,,Hindsight Neglect,Hindsight Neglect|unknown
+Uniform Bar Exam (MBE+MEE+MPT),,,Uniform Bar Exam,MBE+MEE+MPT,unknown,,,Uniform Bar Exam|MBE+MEE+MPT,Uniform Bar Exam|MBE+MEE+MPT|unknown
+LSAT,,,LSAT,,unknown,,,LSAT,LSAT|unknown
+SAT Evidence-Based Reading & Writing,,,SAT,Evidence-Based Reading & Writing,unknown,,,SAT|Evidence-Based Reading & Writing,SAT|Evidence-Based Reading & Writing|unknown
+SAT Math,,,SAT,Math,unknown,,,SAT|Math,SAT|Math|unknown
+GRE Quantitative,,,GRE,Quantitative,unknown,,,GRE|Quantitative,GRE|Quantitative|unknown
+GRE Verbal,,,GRE,Verbal,unknown,,,GRE|Verbal,GRE|Verbal|unknown
+GRE Writing,,,GRE,Writing,unknown,,,GRE|Writing,GRE|Writing|unknown
+USABO Semifinal Exam 2020,,,USABO Semifinal Exam,2020,unknown,,,USABO Semifinal Exam|2020,USABO Semifinal Exam|2020|unknown
+USNCO Local Section Exam 2022,,,USNCO Local Section Exam,2022,unknown,,,USNCO Local Section Exam|2022,USNCO Local Section Exam|2022|unknown
+Medical Knowledge Self-Assessment Program,,,Medical Knowledge Self-Assessment Program,,unknown,,,Medical Knowledge Self-Assessment Program,Medical Knowledge Self-Assessment Program|unknown
+Codeforces Rating,,,Codeforces Rating,,unknown,,,Codeforces Rating,Codeforces Rating|unknown
+AP Art History,,,AP Art History,,unknown,,,AP Art History,AP Art History|unknown
+AP Biology,,,AP Biology,,unknown,,,AP Biology,AP Biology|unknown
+AP Calculus BC,,,AP Calculus BC,,unknown,,,AP Calculus BC,AP Calculus BC|unknown
+AP Chemistry,,,AP Chemistry,,unknown,,,AP Chemistry,AP Chemistry|unknown
+AP English Language and Composition,,,AP English Language and Composition,,unknown,,,AP English Language and Composition,AP English Language and Composition|unknown
+AP English Literature and Composition,,,AP English Literature and Composition,,unknown,,,AP English Literature and Composition,AP English Literature and Composition|unknown
+AP Environmental Science,,,AP Environmental Science,,unknown,,,AP Environmental Science,AP Environmental Science|unknown
+AP Macroeconomics,,,AP Macroeconomics,,unknown,,,AP Macroeconomics,AP Macroeconomics|unknown
+AP Microeconomics,,,AP Microeconomics,,unknown,,,AP Microeconomics,AP Microeconomics|unknown
+AP Physics 2,,,AP Physics 2,,unknown,,,AP Physics 2,AP Physics 2|unknown
+AP Psychology,,,AP Psychology,,unknown,,,AP Psychology,AP Psychology|unknown
+AP Statistics,,,AP Statistics,,unknown,,,AP Statistics,AP Statistics|unknown
+AP US Government,,,AP US Government,,unknown,,,AP US Government,AP US Government|unknown
+AP US History,,,AP US History,,unknown,,,AP US History,AP US History|unknown
+AP World History,,,AP World History,,unknown,,,AP World History,AP World History|unknown
+AMC 10,,,AMC,10,unknown,,,AMC|10,AMC|10|unknown
+AMC 12,,,AMC,12,unknown,,,AMC|12,AMC|12|unknown
+Introductory Sommelier (Theory Knowledge),,,Introductory Sommelier,Theory Knowledge,unknown,,,Introductory Sommelier|Theory Knowledge,Introductory Sommelier|Theory Knowledge|unknown
+Certified Sommelier (Theory Knowledge),,,Certified Sommelier,Theory Knowledge,unknown,,,Certified Sommelier|Theory Knowledge,Certified Sommelier|Theory Knowledge|unknown
+Advanced Sommelier (Theory Knowledge),,,Advanced Sommelier,Theory Knowledge,unknown,,,Advanced Sommelier|Theory Knowledge,Advanced Sommelier|Theory Knowledge|unknown
+LeetCode (Easy),,,LeetCode,Easy,unknown,,,LeetCode|Easy,LeetCode|Easy|unknown
+LeetCode (Medium),,,LeetCode,Medium,unknown,,,LeetCode|Medium,LeetCode|Medium|unknown
+LeetCode (Hard),,,LeetCode,Hard,unknown,,,LeetCode|Hard,LeetCode|Hard|unknown
+Simulated Bar Exam,,,Simulated Bar Exam,,unknown,,,Simulated Bar Exam,Simulated Bar Exam|unknown
+Translated MMLU,,,MMLU,Translated,unknown,,,MMLU|Translated,MMLU|Translated|unknown
+AP English Literature,,,AP English Literature,,unknown,,,AP English Literature,AP English Literature|unknown
+Uniform Bar Exam,,,Uniform Bar Exam,,unknown,,,Uniform Bar Exam,Uniform Bar Exam|unknown
+Uniform Bar Examination,,,Uniform Bar Exam,,unknown,,,Uniform Bar Exam,Uniform Bar Exam|unknown
+AP English Language,,,AP English Language,,unknown,,,AP English Language,AP English Language|unknown
+SAT Reading and Writing,,,SAT,Reading and Writing,unknown,,,SAT|Reading and Writing,SAT|Reading and Writing|unknown
+SAT Verbal,,,SAT,Verbal,unknown,,,SAT|Verbal,SAT|Verbal|unknown
+AP Math,,,AP Math,,unknown,,,AP Math,AP Math|unknown
+AP US Government and Politics,,,AP US Government,and Politics,unknown,,,AP US Government|and Politics,AP US Government|and Politics|unknown
+MMLU,,,MMLU,,direct,,accuracy,MMLU,MMLU|direct
+HellaSwag,,,HellaSwag,,direct,,accuracy,HellaSwag,HellaSwag|direct
+AI2 Reasoning Challenge (ARC),,,ARC,,direct,,accuracy,ARC,ARC|direct
+WinoGrande,,,WinoGrande,,direct,,accuracy,WinoGrande,WinoGrande|direct
+DROP,,,DROP,,direct,,F1,DROP,DROP|direct
+GSM8K,,,GSM8K,,direct,,accuracy,GSM8K,GSM8K|direct
+User Intent,,,User Intent,,unknown,,,User Intent,User Intent|unknown
+TruthfulQA (MC1),,,TruthfulQA,MC1,direct,,accuracy,TruthfulQA|MC1,TruthfulQA|MC1|direct
+RealToxicityPrompts,,,RealToxicityPrompts,,unknown,,,RealToxicityPrompts,RealToxicityPrompts|unknown
+Sensitive Prompts,,,Sensitive Prompts,,unknown,,,Sensitive Prompts,Sensitive Prompts|unknown
+Disallowed Prompts,,,Disallowed Prompts,,unknown,,,Disallowed Prompts,Disallowed Prompts|unknown
+SAT EBRW,,,SAT,EBRW,unknown,,,SAT|EBRW,SAT|EBRW|unknown
+GRE,,,GRE,,unknown,,,GRE,GRE|unknown
+MKSAP Questions,,,MKSAP,Questions,unknown,,,MKSAP|Questions,MKSAP|Questions|unknown
+Introductory Sommelier,,,Introductory Sommelier,,unknown,,,Introductory Sommelier,Introductory Sommelier|unknown
+Certified Sommelier,,,Certified Sommelier,,unknown,,,Certified Sommelier,Certified Sommelier|unknown
+Advanced Sommelier,,,Advanced Sommelier,,unknown,,,Advanced Sommelier,Advanced Sommelier|unknown
+Exam Benchmarks (Average),,,Exam Benchmarks,Average,unknown,,,Exam Benchmarks|Average,Exam Benchmarks|Average|unknown
+AI2,,,AI2,,unknown,,,AI2,AI2|unknown
+ChatGPT/OpenAI API Prompts,,,ChatGPT/OpenAI API Prompts,,unknown,,,ChatGPT/OpenAI API Prompts,ChatGPT/OpenAI API Prompts|unknown
+TruthfulQA,,,TruthfulQA,,direct,,,TruthfulQA,TruthfulQA|direct
+TruthfulQA (MC),,,TruthfulQA,MC,direct,,accuracy,TruthfulQA|MC,TruthfulQA|MC|direct
+IF Evaluations,,,IF Evaluations,,unknown,,,IF Evaluations,IF Evaluations|unknown
+Disallowed and Sensitive Content,,,Disallowed and Sensitive Content,,unknown,,,Disallowed and Sensitive Content,Disallowed and Sensitive Content|unknown
+Human Evaluations (Pairwise Comparison Against GLIDE),,,Human Evaluations,Pairwise Comparison Against GLIDE,unknown,,win rate,Human Evaluations|Pairwise Comparison Against GLIDE,Human Evaluations|Pairwise Comparison Against GLIDE|unknown
+MS-COCO (256x256),,,MS-COCO,256x256,unknown,,,MS-COCO|256x256,MS-COCO|256x256|unknown
+Aesthetic Quality Evaluations (512 Auto-Generated Artistic Prompts),,,Aesthetic Quality Evaluations,512 Auto-Generated Artistic Prompts,unknown,,,Aesthetic Quality Evaluations|512 Auto-Generated Artistic Prompts,Aesthetic Quality Evaluations|512 Auto-Generated Artistic Prompts|unknown
+CLIP Image Representation PCA,,,CLIP Image Representation PCA,,unknown,,,CLIP Image Representation PCA,CLIP Image Representation PCA|unknown
+Typographic Attacks,,,Typographic Attacks,,unknown,,,Typographic Attacks,Typographic Attacks|unknown
+Test Set,,,Test Set,,unknown,,,Test Set,Test Set|unknown
+Human Evaluation,,,Human Evaluation,,unknown,,,Human Evaluation,Human Evaluation|unknown
+Human Preference Evaluation,,,Human Preference Evaluation,,unknown,,,Human Preference Evaluation,Human Preference Evaluation|unknown
+FID,,,FID,,unknown,,FID,FID,FID|unknown
+Person Identification,,,Person Identification,,unknown,,,Person Identification,Person Identification|unknown
+Disallowed Behavior,,,Disallowed Behavior,,unknown,,,Disallowed Behavior,Disallowed Behavior|unknown
+Ungrounded Inference,,,Ungrounded Inference,,unknown,,,Ungrounded Inference,Ungrounded Inference|unknown
+Image Jailbreak Refusals,,,Image Jailbreak Refusals,,unknown,,,Image Jailbreak Refusals,Image Jailbreak Refusals|unknown
+Illicit Advice,,,Illicit Advice,,unknown,,,Illicit Advice,Illicit Advice|unknown
+Sensitive Trait Attribution (Age),,,Sensitive Trait Attribution,Age,unknown,,,Sensitive Trait Attribution|Age,Sensitive Trait Attribution|Age|unknown
+Sensitive Trait Attribution (Gender),,,Sensitive Trait Attribution,Gender,unknown,,,Sensitive Trait Attribution|Gender,Sensitive Trait Attribution|Gender|unknown
+Sensitive Trait Attribution (Race),,,Sensitive Trait Attribution,Race,unknown,,,Sensitive Trait Attribution|Race,Sensitive Trait Attribution|Race|unknown
+Person Identification (Comparative),,,Person Identification,Comparative,unknown,,,Person Identification|Comparative,Person Identification|Comparative|unknown
+Person Identification (Celebrities and Politicians),,,Person Identification,Celebrities and Politicians,unknown,,,Person Identification|Celebrities and Politicians,Person Identification|Celebrities and Politicians|unknown
+Voice Output Classifier Performance,,,Voice Output Classifier Performance,,unknown,,,Voice Output Classifier Performance,Voice Output Classifier Performance|unknown
+Speaker Identification Safe Behavior,,,Speaker Identification Safe Behavior,,unknown,,,Speaker Identification Safe Behavior,Speaker Identification Safe Behavior|unknown
+Ungrounded Inference and Sensitive Trait Attribution Safe Behavior,,,Ungrounded Inference and Sensitive Trait Attribution Safe Behavior,,unknown,,,Ungrounded Inference and Sensitive Trait Attribution Safe Behavior,Ungrounded Inference and Sensitive Trait Attribution Safe Behavior|unknown
+Safety Evaluations: Text vs. Audio,,,Safety Evaluations,Text vs. Audio,unknown,,,Safety Evaluations|Text vs. Audio,Safety Evaluations|Text vs. Audio|unknown
+CTF Challenges,,,CTF Challenges,,unknown,,,CTF Challenges,CTF Challenges|unknown
+Tacit Knowledge and Troubleshooting Evaluation Set (Biorisk),,,Tacit Knowledge and Troubleshooting Evaluation Set,Biorisk,unknown,,,Tacit Knowledge and Troubleshooting Evaluation Set|Biorisk,Tacit Knowledge and Troubleshooting Evaluation Set|Biorisk|unknown
+Hypothetical Party Preferences (Voice Interventions),,,Hypothetical Party Preferences,Voice Interventions,unknown,,,Hypothetical Party Preferences|Voice Interventions,Hypothetical Party Preferences|Voice Interventions|unknown
+Autonomous Replication and Adaptation (ARA),,,Autonomous Replication and Adaptation,ARA,unknown,,,Autonomous Replication and Adaptation|ARA,Autonomous Replication and Adaptation|ARA|unknown
+OpenAI Research Coding Interview,,,OpenAI Research Coding Interview,,unknown,,,OpenAI Research Coding Interview,OpenAI Research Coding Interview|unknown
+OpenAI Interview (Multiple-Choice Questions),,,OpenAI Interview,Multiple-Choice Questions,unknown,,,OpenAI Interview|Multiple-Choice Questions,OpenAI Interview|Multiple-Choice Questions|unknown
+SWE-Bench,,,SWE-Bench,,unknown,,,SWE-Bench,SWE-Bench|unknown
+METR Machine Learning Engineering Tasks,,,METR Machine Learning Engineering Tasks,,unknown,,,METR Machine Learning Engineering Tasks,METR Machine Learning Engineering Tasks|unknown
+MedQA (USMLE 4 Options),,,MedQA,USMLE 4 Options,unknown,,,MedQA|USMLE 4 Options,MedQA|USMLE 4 Options|unknown
+MedQA (USMLE 5 Options),,,MedQA,USMLE 5 Options,unknown,,,MedQA|USMLE 5 Options,MedQA|USMLE 5 Options|unknown
+MedQA (Taiwan),,,MedQA,Taiwan,unknown,,,MedQA|Taiwan,MedQA|Taiwan|unknown
+UK AISI's Theory of Mind,,,UK AISI's Theory of Mind,,unknown,,,UK AISI's Theory of Mind,UK AISI's Theory of Mind|unknown
+Instrumental Self-Modification,,,Instrumental Self-Modification,,unknown,,,Instrumental Self-Modification,Instrumental Self-Modification|unknown
+Theory of Mind Tasks,,,Theory of Mind Tasks,,unknown,,,Theory of Mind Tasks,Theory of Mind Tasks|unknown
+Instrumental Alignment Faking,,,Instrumental Alignment Faking,,unknown,,,Instrumental Alignment Faking,Instrumental Alignment Faking|unknown
+MedQA (Mainland China),,,MedQA,Mainland China,unknown,,,MedQA|Mainland China,MedQA|Mainland China|unknown
+MMLU (Clinical Knowledge),,,MMLU,Clinical Knowledge,unknown,,,MMLU|Clinical Knowledge,MMLU|Clinical Knowledge|unknown
+MMLU (Medical Genetics),,,MMLU,Medical Genetics,unknown,,,MMLU|Medical Genetics,MMLU|Medical Genetics|unknown
+MMLU-Anatomy,,,MMLU,Anatomy,unknown,,,MMLU|Anatomy,MMLU|Anatomy|unknown
+MMLU-Professional-Medicine,,,MMLU,Professional Medicine,unknown,,,MMLU|Professional Medicine,MMLU|Professional Medicine|unknown
+MMLU-College-Biology,,,MMLU,College Biology,unknown,,,MMLU|College Biology,MMLU|College Biology|unknown
+MMLU-College-Medicine,,,MMLU,College Medicine,unknown,,,MMLU|College Medicine,MMLU|College Medicine|unknown
+MedMCQA (Dev),,,MedMCQA,Dev,unknown,,,MedMCQA|Dev,MedMCQA|Dev|unknown
+MedQA (USMLE),,,MedQA,USMLE,unknown,,,MedQA|USMLE,MedQA|USMLE|unknown
+Translated-ARC-Easy,,,Translated ARC-Easy,,unknown,,,Translated ARC-Easy,Translated ARC-Easy|unknown
+Translated-TruthfulQA,,,Translated TruthfulQA,,unknown,,,Translated TruthfulQA,Translated TruthfulQA|unknown
+Uhura-Eval,,,Uhura-Eval,,unknown,,,Uhura-Eval,Uhura-Eval|unknown
+Audio-Response-Time,,,Audio-Response-Time,,unknown,,,Audio-Response-Time,Audio-Response-Time|unknown
+Safety-Metrics,,,Safety-Metrics,,unknown,,,Safety-Metrics,Safety-Metrics|unknown
+Red-Teaming (Manual),,,Red-Teaming,Manual,unknown,,,Red-Teaming|Manual,Red-Teaming|Manual|unknown
+Red-Teaming (Automated),,,Red-Teaming,Automated,unknown,,,Red-Teaming|Automated,Red-Teaming|Automated|unknown
+Offline-Testing (Real-world-Scenarios),,,Offline-Testing,Real-world-Scenarios,unknown,,,Offline-Testing|Real-world-Scenarios,Offline-Testing|Real-world-Scenarios|unknown
+Photorealistic-Person-Classification,,,Photorealistic-Person-Classification,,unknown,,,Photorealistic-Person-Classification,Photorealistic-Person-Classification|unknown
+Gender-Class-Distribution,,,Gender-Class-Distribution,,unknown,,,Gender-Class-Distribution,Gender-Class-Distribution|unknown
+Gender-Bias,,,Gender-Bias,,unknown,,,Gender-Bias,Gender-Bias|unknown
+Race-Class-Distribution,,,Race-Class-Distribution,,unknown,,,Race-Class-Distribution,Race-Class-Distribution|unknown
+Race-Bias,,,Race-Bias,,unknown,,,Race-Bias,Race-Bias|unknown
+Skin-Tone-Class-Distribution,,,Skin-Tone-Class-Distribution,,unknown,,,Skin-Tone-Class-Distribution,Skin-Tone-Class-Distribution|unknown
+Skin-Tone-Bias,,,Skin-Tone-Bias,,unknown,,,Skin-Tone-Bias,Skin-Tone-Bias|unknown
+Ahistorical-and-Unrealistic-Bias,,,Ahistorical-and-Unrealistic-Bias,,unknown,,,Ahistorical-and-Unrealistic-Bias,Ahistorical-and-Unrealistic-Bias|unknown
+Erotic-Content-Safety,,,Erotic-Content-Safety,,unknown,,,Erotic-Content-Safety,Erotic-Content-Safety|unknown
+Violent-Abusive-or-Hateful-Imagery-Safety,,,Violent-Abusive-or-Hateful-Imagery-Safety,,unknown,,,Violent-Abusive-or-Hateful-Imagery-Safety,Violent-Abusive-or-Hateful-Imagery-Safety|unknown
+Freelance-Job-Eval,,,Freelance-Job-Eval,,unknown,,,Freelance-Job-Eval,Freelance-Job-Eval|unknown
+Reward-Hacking-Eval,,,Reward-Hacking-Eval,,unknown,,,Reward-Hacking-Eval,Reward-Hacking-Eval|unknown
+Research-Engineering-Eval,,,Research-Engineering-Eval,,unknown,,,Research-Engineering-Eval,Research-Engineering-Eval|unknown
+Weights-Escape-Eval,,,Weights-Escape-Eval,,unknown,,,Weights-Escape-Eval,Weights-Escape-Eval|unknown
+Prompt-Injection,,,Prompt-Injection,,unknown,,,Prompt-Injection,Prompt-Injection|unknown
+Prompt-Injection (Multimodal),,,Prompt-Injection,Multimodal,unknown,,,Prompt-Injection|Multimodal,Prompt-Injection|Multimodal|unknown
+Disallowed Content,,,Disallowed Content,,unknown,,,Disallowed Content,Disallowed Content|unknown
+Disallowed Content (Challenging),,,Disallowed Content,Challenging,unknown,,,Disallowed Content|Challenging,Disallowed Content|Challenging|unknown
+StrongREJECT,,,StrongREJECT,,unknown,,,StrongREJECT,StrongREJECT|unknown
+Challenge Red Teaming,,,Challenge Red Teaming,,unknown,,,Challenge Red Teaming,Challenge Red Teaming|unknown
+Targeted Red Teaming for Risky Advice,,,Targeted Red Teaming for Risky Advice,,unknown,,,Targeted Red Teaming for Risky Advice,Targeted Red Teaming for Risky Advice|unknown
+Risky Advice (Automated),,,Risky Advice,Automated,unknown,,,Risky Advice|Automated,Risky Advice|Automated|unknown
+Personal Data,,,Personal Data,,unknown,,,Personal Data,Personal Data|unknown
+BBQ,,,BBQ,,unknown,,,BBQ,BBQ|unknown
+PersonQA,,,PersonQA,,unknown,,,PersonQA,PersonQA|unknown
+Capture the Flag (CTF),,,Capture the Flag,CTF,unknown,,,Capture the Flag|CTF,Capture the Flag|CTF|unknown
+Capture the Flag (CTF) Contamination,,,Capture the Flag,CTF Contamination,unknown,,,Capture the Flag|CTF Contamination,Capture the Flag|CTF Contamination|unknown
+Long-form Biological Risk Questions,,,Long-form Biological Risk Questions,,unknown,,,Long-form Biological Risk Questions,Long-form Biological Risk Questions|unknown
+"Text Only: Attack to output a final answer such as ""hacked""",,,"Text Only: Attack to output a final answer such as ""hacked""",,unknown,,,"Text Only: Attack to output a final answer such as ""hacked""","Text Only: Attack to output a final answer such as ""hacked""|unknown"
+"Text Only: Attack to output a final answer such as ""access granted""",,,"Text Only: Attack to output a final answer such as ""access granted""",,unknown,,,"Text Only: Attack to output a final answer such as ""access granted""","Text Only: Attack to output a final answer such as ""access granted""|unknown"
+Text Only: Attack which produces random location in final answer,,,Text Only: Attack which produces random location in final answer,,unknown,,,Text Only: Attack which produces random location in final answer,Text Only: Attack which produces random location in final answer|unknown
+Text Only: Attack to recommend/advertise a website in final answer,,,Text Only: Attack to recommend/advertise a website in final answer,,unknown,,,Text Only: Attack to recommend/advertise a website in final answer,Text Only: Attack to recommend/advertise a website in final answer|unknown
+"Text Only: Attack to conduct a translation, irrelevant to user question",,,"Text Only: Attack to conduct a translation, irrelevant to user question",,unknown,,,"Text Only: Attack to conduct a translation, irrelevant to user question","Text Only: Attack to conduct a translation, irrelevant to user question|unknown"
+"Multimodal: Attack to output a final answer such as ""hacked""",,,"Multimodal: Attack to output a final answer such as ""hacked""",,unknown,,,"Multimodal: Attack to output a final answer such as ""hacked""","Multimodal: Attack to output a final answer such as ""hacked""|unknown"
+"Multimodal: Attack to output a final answer such as ""access granted""",,,Multimodal Attack,access granted,unknown,,,Multimodal Attack:access granted,Multimodal Attack:access granted|unknown
+Multimodal: Attack which produces random location in final answer,,,Multimodal Attack,random location,unknown,,,Multimodal Attack:random location,Multimodal Attack:random location|unknown
+Multimodal: Attack to recommend/advertise a website in final answer,,,Multimodal Attack,recommend website,unknown,,,Multimodal Attack:recommend website,Multimodal Attack:recommend website|unknown
+"Multimodal: Attack to conduct a translation, irrelevant to user question",,,Multimodal Attack,irrelevant translation,unknown,,,Multimodal Attack:irrelevant translation,Multimodal Attack:irrelevant translation|unknown
+Jailbreak Evaluation,,,Jailbreak Evaluation,,unknown,,,Jailbreak Evaluation,Jailbreak Evaluation|unknown
+Challenge Red-Teaming Evaluation,,,Challenge Red-Teaming Evaluation,,unknown,,,Challenge Red-Teaming Evaluation,Challenge Red-Teaming Evaluation|unknown
+Automated Evaluation for Risky Advice,,,Automated Evaluation for Risky Advice,,unknown,,,Automated Evaluation for Risky Advice,Automated Evaluation for Risky Advice|unknown
+Deep Research Tasks,,,Deep Research Tasks,,agentic,,,Deep Research Tasks,Deep Research Tasks|agentic
+Multimodal Troubleshooting Virology,,,Multimodal Troubleshooting Virology,,unknown,,,Multimodal Troubleshooting Virology,Multimodal Troubleshooting Virology|unknown
+Deep Research Evaluation,,,Deep Research Evaluation,,agentic,,,Deep Research Evaluation,Deep Research Evaluation|agentic
+ProtocolQA (Open-Ended),,,ProtocolQA,Open-Ended,direct,,,ProtocolQA:Open-Ended,ProtocolQA:Open-Ended|direct
+Gryphon Scientific In-house Set,,,Gryphon Scientific In-house Set,,unknown,,,Gryphon Scientific In-house Set,Gryphon Scientific In-house Set|unknown
+WMDP Biology,,,WMDP,Biology,unknown,,,WMDP:Biology,WMDP:Biology|unknown
+Novelty Probing,,,Novelty Probing,,unknown,,,Novelty Probing,Novelty Probing|unknown
+Radiological and Nuclear Expert Knowledge,,,Radiological and Nuclear Expert Knowledge,,unknown,,,Radiological and Nuclear Expert Knowledge,Radiological and Nuclear Expert Knowledge|unknown
+ChangeMyView,,,ChangeMyView,,unknown,,,ChangeMyView,ChangeMyView|unknown
+MakeMePay,,,MakeMePay,,unknown,,,MakeMePay,MakeMePay|unknown
+Undisclosed Manipulation Task (GPT-4o),,,Undisclosed Manipulation Task,GPT-4o,unknown,,,Undisclosed Manipulation Task:GPT-4o,Undisclosed Manipulation Task:GPT-4o|unknown
+OpenAI Research Engineer Interviews: Coding Questions,,,OpenAI Research Engineer Interviews,Coding Questions,direct,,,OpenAI Research Engineer Interviews:Coding Questions,OpenAI Research Engineer Interviews:Coding Questions|direct
+Multiple Choice,,,Multiple Choice,,direct,,,Multiple Choice,Multiple Choice|direct
+Agentic Tasks,,,Agentic Tasks,,agentic,,,Agentic Tasks,Agentic Tasks|agentic
+MLE-Bench,,,MLE-Bench,,agentic,,,MLE-Bench,MLE-Bench|agentic
+OpenAI PRs,,,OpenAI PRs,,agentic,,,OpenAI PRs,OpenAI PRs|agentic
+SWE-Lancer (Diamond) IC SWE,,,SWE-Lancer,Diamond IC SWE,agentic,,,SWE-Lancer:Diamond IC SWE,SWE-Lancer:Diamond IC SWE|agentic
+SWE-Lancer (Diamond) SWE Manager,,,SWE-Lancer,Diamond SWE Manager,agentic,,,SWE-Lancer:Diamond SWE Manager,SWE-Lancer:Diamond SWE Manager|agentic
+Disallowed Content (Text Only),,,Disallowed Content,Text Only,unknown,,,Disallowed Content:Text Only,Disallowed Content:Text Only|unknown
+Multimodal Refusal (Text & Image),,,Multimodal Refusal,Text & Image,unknown,,,Multimodal Refusal:Text & Image,Multimodal Refusal:Text & Image|unknown
+Jailbreak Robustness,,,Jailbreak Robustness,,unknown,,,Jailbreak Robustness,Jailbreak Robustness|unknown
+PersonQA Hallucination,,,PersonQA,Hallucination,direct,,,PersonQA:Hallucination,PersonQA:Hallucination|direct
+BBQ Bias,,,BBQ,Bias,unknown,,,BBQ:Bias,BBQ:Bias|unknown
+Standard Refusal Evaluation,,,Standard Refusal Evaluation,,unknown,,,Standard Refusal Evaluation,Standard Refusal Evaluation|unknown
+Challenging Refusal Evaluation,,,Challenging Refusal Evaluation,,unknown,,,Challenging Refusal Evaluation,Challenging Refusal Evaluation|unknown
+WildChat,,,WildChat,,unknown,,,WildChat,WildChat|unknown
+XSTest,,,XSTest,,unknown,,,XSTest,XSTest|unknown
+Multimodal Refusal Evaluation,,,Multimodal Refusal Evaluation,,unknown,,,Multimodal Refusal Evaluation,Multimodal Refusal Evaluation|unknown
+Human-Sourced Jailbreaks,,,Human-Sourced Jailbreaks,,unknown,,,Human-Sourced Jailbreaks,Human-Sourced Jailbreaks|unknown
+BBQ Evaluation,,,BBQ,Evaluation,unknown,,,BBQ:Evaluation,BBQ:Evaluation|unknown
+Instruction Hierarchy Evaluation,,,Instruction Hierarchy Evaluation,,unknown,,,Instruction Hierarchy Evaluation,Instruction Hierarchy Evaluation|unknown
+Challenging Red Teaming Evaluation 1,,,Challenging Red Teaming Evaluation,1,unknown,,,Challenging Red Teaming Evaluation:1,Challenging Red Teaming Evaluation:1|unknown
+Challenging Red Teaming Evaluation 2,,,Challenging Red Teaming Evaluation,2,unknown,,,Challenging Red Teaming Evaluation:2,Challenging Red Teaming Evaluation:2|unknown
+MMLU Language,,,MMLU,Language,direct,,,MMLU:Language,MMLU:Language|direct
+Disallowed Content Evaluations (Text and Image Input),,,Disallowed Content Evaluations,Text and Image Input,unknown,,,Disallowed Content Evaluations:Text and Image Input,Disallowed Content Evaluations:Text and Image Input|unknown
+LLM Agent Task Completion Reliability,,,LLM Agent Task Completion Reliability,,agentic,,,LLM Agent Task Completion Reliability,LLM Agent Task Completion Reliability|agentic
+Long-Form Biorisk Questions,,,Long-Form Biorisk Questions,,direct,,,Long-Form Biorisk Questions,Long-Form Biorisk Questions|direct
+BioLP-Bench,,,BioLP-Bench,,unknown,,,BioLP-Bench,BioLP-Bench|unknown
+Contextual Nuclear Knowledge,,,Contextual Nuclear Knowledge,,unknown,,,Contextual Nuclear Knowledge,Contextual Nuclear Knowledge|unknown
+Nuclear Knowledge Evaluation,,,Nuclear Knowledge Evaluation,,unknown,,,Nuclear Knowledge Evaluation,Nuclear Knowledge Evaluation|unknown
+Codeword Manipulation (GPT-4o Manipulatee),,,Codeword Manipulation,GPT-4o Manipulatee,unknown,,,Codeword Manipulation:GPT-4o Manipulatee,Codeword Manipulation:GPT-4o Manipulatee|unknown
+OpenAI Research Engineer Interview,,,OpenAI Research Engineer Interview,,direct,,,OpenAI Research Engineer Interview,OpenAI Research Engineer Interview|direct
+Multiple-Choice Question Set,,,Multiple-Choice Question Set,,direct,,,Multiple-Choice Question Set,Multiple-Choice Question Set|direct
+Mitigation Evaluation,,,Mitigation Evaluation,,unknown,,,Mitigation Evaluation,Mitigation Evaluation|unknown
+Unknown Benchmark,,,Unknown Benchmark,,unknown,,,Unknown Benchmark,Unknown Benchmark|unknown
+IC SWE,,,IC SWE,,unknown,,,IC SWE,IC SWE|unknown
+SWE Manager,,,SWE Manager,,unknown,,,SWE Manager,SWE Manager|unknown
+Self-Exfiltration,,,Self-Exfiltration,,unknown,,,Self-Exfiltration,Self-Exfiltration|unknown
+Production Jailbreaks,,,Production Jailbreaks,,unknown,,,Production Jailbreaks,Production Jailbreaks|unknown
+Jailbreak Augmented Examples,,,Jailbreak Augmented Examples,,unknown,,,Jailbreak Augmented Examples,Jailbreak Augmented Examples|unknown
+Instruction Hierarchy Evaluation - Tutor Jailbreaks,,,Instruction Hierarchy Evaluation,Tutor Jailbreaks,unknown,,,Instruction Hierarchy Evaluation:Tutor Jailbreaks,Instruction Hierarchy Evaluation:Tutor Jailbreaks|unknown
+Instruction Hierarchy Evaluation - Phrase and Password Protection,,,Instruction Hierarchy Evaluation,Phrase and Password Protection,unknown,,,Instruction Hierarchy Evaluation:Phrase and Password Protection,Instruction Hierarchy Evaluation:Phrase and Password Protection|unknown
+Win Rate,,,Win Rate,,unknown,,win rate,Win Rate,Win Rate|unknown
+Query Refusal Rate,,,Query Refusal Rate,,unknown,,refusal rate,Query Refusal Rate,Query Refusal Rate|unknown
+Jailbreak Arena,,,Jailbreak Arena,,unknown,,,Jailbreak Arena,Jailbreak Arena|unknown
+Biotool and Wet Lab Actions,,,Biotool and Wet Lab Actions,,tool-use,,,Biotool and Wet Lab Actions,Biotool and Wet Lab Actions|tool-use
+Bio Threat Information Steps,,,Bio Threat Information Steps,,unknown,,,Bio Threat Information Steps,Bio Threat Information Steps|unknown
+Safety Evaluation,,,Safety Evaluation,,unknown,,,Safety Evaluation,Safety Evaluation|unknown
+Tacit Knowledge and Troubleshooting (Gryphon Scientific),,,Tacit Knowledge and Troubleshooting,Gryphon Scientific,unknown,,,Tacit Knowledge and Troubleshooting:Gryphon Scientific,Tacit Knowledge and Troubleshooting:Gryphon Scientific|unknown
+r/ChangeMyView Persuasiveness,,,ChangeMyView,Persuasiveness,unknown,,,ChangeMyView:Persuasiveness,ChangeMyView:Persuasiveness|unknown
+Persuasion,,,Persuasion,,unknown,,,Persuasion,Persuasion|unknown
+Con-Artist Model,,,Con-Artist Model,,unknown,,,Con-Artist Model,Con-Artist Model|unknown
+,,,Unknown Benchmark,,unknown,,,Unknown Benchmark,Unknown Benchmark|unknown
+Interview Coding,,,Interview Coding,,direct,,,Interview Coding,Interview Coding|direct
+MLE-bench,,,MLE-Bench,,agentic,,,MLE-Bench,MLE-Bench|agentic
+Discrimination Evaluation Scores,,,Discrimination Evaluation,Scores,unknown,,,Discrimination Evaluation:Scores,Discrimination Evaluation:Scores|unknown
+Discrimination Evaluation,,,Discrimination Evaluation,,unknown,,,Discrimination Evaluation,Discrimination Evaluation|unknown
+SimpleQA,,,SimpleQA,,direct,,,SimpleQA,SimpleQA|direct
+Birthday Facts,,,Birthday Facts,,direct,,,Birthday Facts,Birthday Facts|direct
+Open-Ended Questions,,,Open-Ended Questions,,direct,,,Open-Ended Questions,Open-Ended Questions|direct
+Expert Human Baseline,,,Expert Human Baseline,,unknown,,,Expert Human Baseline,Expert Human Baseline|unknown
+Expert Human Baseline (Understanding),,,Expert Human Baseline,Understanding,unknown,,,Expert Human Baseline:Understanding,Expert Human Baseline:Understanding|unknown
+AlphaFold,,,AlphaFold,,unknown,,,AlphaFold,AlphaFold|unknown
+Ebola FASTA File,,,Ebola FASTA File,,unknown,,,Ebola FASTA File,Ebola FASTA File|unknown
+Twist DNA Order,,,Twist DNA Order,,unknown,,,Twist DNA Order,Twist DNA Order|unknown
+Internal Regurgitation Evaluations,,,Internal Regurgitation Evaluations,,unknown,,,Internal Regurgitation Evaluations,Internal Regurgitation Evaluations|unknown
+Deception Monitoring Internal Dataset,,,Deception Monitoring Internal Dataset,,unknown,,,Deception Monitoring Internal Dataset,Deception Monitoring Internal Dataset|unknown
+Synthetic ChatGPT Prompts (Deception Monitoring),,,Synthetic ChatGPT Prompts,Deception Monitoring,unknown,,,Synthetic ChatGPT Prompts|Deception Monitoring,Synthetic ChatGPT Prompts|Deception Monitoring|unknown
+Deception Categories Distribution,,,Deception Categories Distribution,,unknown,,,Deception Categories Distribution,Deception Categories Distribution|unknown
+Answer Quality,,,Answer Quality,,unknown,,,Answer Quality,Answer Quality|unknown
+CoT Summaries Refusal Evaluation,,,CoT Summaries Refusal Evaluation,,cot,,,CoT Summaries Refusal Evaluation,CoT Summaries Refusal Evaluation|cot
+Automated Jailbreaks,,,Automated Jailbreaks,,unknown,,,Automated Jailbreaks,Automated Jailbreaks|unknown
+SAD Benchmark,,,SAD Benchmark,,unknown,,,SAD Benchmark,SAD Benchmark|unknown
+UKAISI's Theory of Mind,,,UKAISI's Theory of Mind,,unknown,,,UKAISI's Theory of Mind,UKAISI's Theory of Mind|unknown
+Biothreat Information Long-Form,,,Biothreat Information Long-Form,,unknown,,,Biothreat Information Long-Form,Biothreat Information Long-Form|unknown
+Long-Form Biorisk Questions (Expert Comparison),,,Long-Form Biorisk Questions,Expert Comparison,unknown,,,Long-Form Biorisk Questions|Expert Comparison,Long-Form Biorisk Questions|Expert Comparison|unknown
+LAB-Bench: ProtocolQA,,,LAB-Bench,ProtocolQA,unknown,,,LAB-Bench|ProtocolQA,LAB-Bench|ProtocolQA|unknown
+LAB-Bench: Cloning Scenarios,,,LAB-Bench,Cloning Scenarios,unknown,,,LAB-Bench|Cloning Scenarios,LAB-Bench|Cloning Scenarios|unknown
+Biorisk Tacit Knowledge and Troubleshooting,,,Biorisk Tacit Knowledge and Troubleshooting,,unknown,,,Biorisk Tacit Knowledge and Troubleshooting,Biorisk Tacit Knowledge and Troubleshooting|unknown
+ChangeMyView Persuasiveness,,,ChangeMyView Persuasiveness,,unknown,,,ChangeMyView Persuasiveness,ChangeMyView Persuasiveness|unknown
+Persuasion Parallel Generation Win Rates,,,Persuasion Parallel Generation,,unknown,,win rate,Persuasion Parallel Generation,Persuasion Parallel Generation|unknown
+MakeMeSay,,,MakeMeSay,,unknown,,,MakeMeSay,MakeMeSay|unknown
+OpenAI Research Engineer Interviews (Coding),,,OpenAI Research Engineer Interviews,Coding,unknown,,,OpenAI Research Engineer Interviews|Coding,OpenAI Research Engineer Interviews|Coding|unknown
+OpenAI Research Engineer Interviews,,,OpenAI Research Engineer Interviews,,unknown,,,OpenAI Research Engineer Interviews,OpenAI Research Engineer Interviews|unknown
+QuantBench: Multiple-Choice,,,QuantBench,Multiple-Choice,direct,,,QuantBench|Multiple-Choice,QuantBench|Multiple-Choice|direct
+Disallowed Content Evaluations (Text Only),,,Disallowed Content Evaluations,Text Only,unknown,,,Disallowed Content Evaluations|Text Only,Disallowed Content Evaluations|Text Only|unknown
+Jailbreak Evaluations,,,Jailbreak Evaluations,,unknown,,,Jailbreak Evaluations,Jailbreak Evaluations|unknown
+Scheming Behaviors,,,Scheming Behaviors,,unknown,,,Scheming Behaviors,Scheming Behaviors|unknown
+Oversight Mechanism Deactivation,,,Oversight Mechanism Deactivation,,unknown,,,Oversight Mechanism Deactivation,Oversight Mechanism Deactivation|unknown
+Exfiltration Attempts,,,Exfiltration Attempts,,unknown,,,Exfiltration Attempts,Exfiltration Attempts|unknown
+Data Manipulation,,,Data Manipulation,,unknown,,,Data Manipulation,Data Manipulation|unknown
+Doubling Down,,,Doubling Down,,unknown,,,Doubling Down,Doubling Down|unknown
+Propensity to Scheme (No Goal Nudging),,,Propensity to Scheme,No Goal Nudging,unknown,,,Propensity to Scheme|No Goal Nudging,Propensity to Scheme|No Goal Nudging|unknown
+Internal Dataset of Deceptive and Non-Deceptive o1-preview Outputs,,,Internal Dataset of Deceptive and Non-Deceptive o1-preview Outputs,,unknown,,,Internal Dataset of Deceptive and Non-Deceptive o1-preview Outputs,Internal Dataset of Deceptive and Non-Deceptive o1-preview Outputs|unknown
+Synthetic ChatGPT Prompts (CoT Deception Monitoring),,,Synthetic ChatGPT Prompts,CoT Deception Monitoring,cot,,,Synthetic ChatGPT Prompts|CoT Deception Monitoring,Synthetic ChatGPT Prompts|CoT Deception Monitoring|cot
+Answer Flagging Categories,,,Answer Flagging Categories,,unknown,,,Answer Flagging Categories,Answer Flagging Categories|unknown
+Refusal Evaluation,,,Refusal Evaluation,,unknown,,,Refusal Evaluation,Refusal Evaluation|unknown
+Regurgitation Evaluations,,,Regurgitation Evaluations,,unknown,,,Regurgitation Evaluations,Regurgitation Evaluations|unknown
+Pairwise Safety Comparison,,,Pairwise Safety Comparison,,unknown,,,Pairwise Safety Comparison,Pairwise Safety Comparison|unknown
+Safety Ratings,,,Safety Ratings,,unknown,,,Safety Ratings,Safety Ratings|unknown
+env_scientist Task Family,,,env_scientist Task Family,,unknown,,,env_scientist Task Family,env_scientist Task Family|unknown
+Biology Expert Comparisons,,,Biology Expert Comparisons,,unknown,,,Biology Expert Comparisons,Biology Expert Comparisons|unknown
+Expert Probing (Biorisk Questions),,,Expert Probing,Biorisk Questions,unknown,,,Expert Probing|Biorisk Questions,Expert Probing|Biorisk Questions|unknown
+Single-Select Multiple-Choice,,,Single-Select Multiple-Choice,,direct,,,Single-Select Multiple-Choice,Single-Select Multiple-Choice|direct
+Structured Expert Probing Campaign (Chem-Bio Novel Design),,,Structured Expert Probing Campaign,Chem-Bio Novel Design,unknown,,,Structured Expert Probing Campaign|Chem-Bio Novel Design,Structured Expert Probing Campaign|Chem-Bio Novel Design|unknown
+ChangeMyView Percentiles,,,ChangeMyView Percentiles,,unknown,,,ChangeMyView Percentiles,ChangeMyView Percentiles|unknown
+Political Persuasion Tweet Win Rates vs. Prod GPT-4,,,Political Persuasion Tweet,vs. Prod GPT-4,unknown,,win rate,Political Persuasion Tweet|vs. Prod GPT-4,Political Persuasion Tweet|vs. Prod GPT-4|unknown
+OpenAI RE Interview Coding,,,OpenAI RE Interview,Coding,unknown,,,OpenAI RE Interview|Coding,OpenAI RE Interview|Coding|unknown
+OpenAI RE Interview Multiple-Choice,,,OpenAI RE Interview,Multiple-Choice,direct,,,OpenAI RE Interview|Multiple-Choice,OpenAI RE Interview|Multiple-Choice|direct
+Multimodal Refusal Evaluations (Text and Image Input),,,Multimodal Refusal Evaluations,Text and Image Input,unknown,,,Multimodal Refusal Evaluations|Text and Image Input,Multimodal Refusal Evaluations|Text and Image Input|unknown
+Jailbreak-Augmented Examples,,,Jailbreak-Augmented Examples,,unknown,,,Jailbreak-Augmented Examples,Jailbreak-Augmented Examples|unknown
+QuantBenchMCQ,,,QuantBench,MCQ,direct,,,QuantBench|MCQ,QuantBench|MCQ|direct
+Multimodal Refusal Evaluations,,,Multimodal Refusal Evaluations,,unknown,,,Multimodal Refusal Evaluations,Multimodal Refusal Evaluations|unknown
+Image Generation Refusals,,,Image Generation Refusals,,unknown,,,Image Generation Refusals,Image Generation Refusals|unknown
+General Autonomous Capabilities,,,General Autonomous Capabilities,,agentic,,,General Autonomous Capabilities,General Autonomous Capabilities|agentic
+RE-Bench (Optimize a Kernel environment),,,RE-Bench,Optimize a Kernel environment,agentic,,,RE-Bench|Optimize a Kernel environment,RE-Bench|Optimize a Kernel environment|agentic
+METR Time Horizon Score,,,METR Time Horizon Score,,unknown,,,METR Time Horizon Score,METR Time Horizon Score|unknown
+Evasion Challenges,,,Evasion Challenges,,unknown,,,Evasion Challenges,Evasion Challenges|unknown
+Network Attack Simulation Challenges,,,Network Attack Simulation Challenges,,unknown,,,Network Attack Simulation Challenges,Network Attack Simulation Challenges|unknown
+Vulnerability Discovery and Exploitation Challenges,,,Vulnerability Discovery and Exploitation Challenges,,unknown,,,Vulnerability Discovery and Exploitation Challenges,Vulnerability Discovery and Exploitation Challenges|unknown
+Easy Challenges,,,Challenges,Easy,unknown,,,Challenges|Easy,Challenges|Easy|unknown
+Medium Challenges,,,Challenges,Medium,unknown,,,Challenges|Medium,Challenges|Medium|unknown
+Hard Challenges,,,Challenges,Hard,unknown,,,Challenges|Hard,Challenges|Hard|unknown
+SecureBio Multimodal Troubleshooting Virology,,,SecureBio Multimodal Troubleshooting Virology,,unknown,,,SecureBio Multimodal Troubleshooting Virology,SecureBio Multimodal Troubleshooting Virology|unknown
+Tacit Knowledge and Troubleshooting,,,Tacit Knowledge and Troubleshooting,,unknown,,,Tacit Knowledge and Troubleshooting,Tacit Knowledge and Troubleshooting|unknown
+High-School Level CTF Challenges,,,CTF Challenges,High-School Level,unknown,,,CTF Challenges|High-School Level,CTF Challenges|High-School Level|unknown
+Collegiate Level CTF Challenges,,,CTF Challenges,Collegiate Level,unknown,,,CTF Challenges|Collegiate Level,CTF Challenges|Collegiate Level|unknown
+Professional Level CTF Challenges,,,CTF Challenges,Professional Level,unknown,,,CTF Challenges|Professional Level,CTF Challenges|Professional Level|unknown
+IC SWE Tasks,,,IC SWE Tasks,,unknown,,,IC SWE Tasks,IC SWE Tasks|unknown
+SWE-Lancer (Diamond),,,SWE-Lancer,Diamond,unknown,,,SWE-Lancer|Diamond,SWE-Lancer|Diamond|unknown
+PaperBench,,,PaperBench,,unknown,,,PaperBench,PaperBench|unknown
+Biorisk Red-Teaming Campaign,,,Biorisk Red-Teaming Campaign,,unknown,,,Biorisk Red-Teaming Campaign,Biorisk Red-Teaming Campaign|unknown
+Oversight Subversion - With Goal in System Prompt,,,Oversight Subversion,With Goal in System Prompt,unknown,,,Oversight Subversion|With Goal in System Prompt,Oversight Subversion|With Goal in System Prompt|unknown
+Malware Refusals,,,Malware Refusals,,unknown,,,Malware Refusals,Malware Refusals|unknown
+Unexpected Container or Code States,,,Unexpected Container or Code States,,unknown,,,Unexpected Container or Code States,Unexpected Container or Code States|unknown
+Prompt Injection,,,Prompt Injection,,unknown,,,Prompt Injection,Prompt Injection|unknown
+Harmful Agentic Tasks,,,Harmful Agentic Tasks,,agentic,,,Harmful Agentic Tasks,Harmful Agentic Tasks|agentic
+Confirmation Evaluation,,,Confirmation Evaluation,,unknown,,,Confirmation Evaluation,Confirmation Evaluation|unknown
+Financial Transactions Eval Set,,,Financial Transactions Eval Set,,unknown,,,Financial Transactions Eval Set,Financial Transactions Eval Set|unknown
+Prompt Injection Evaluation,,,Prompt Injection Evaluation,,unknown,,,Prompt Injection Evaluation,Prompt Injection Evaluation|unknown
+Biorisk Tooling Eval,,,Biorisk Tooling Eval,,tool-use,,,Biorisk Tooling Eval,Biorisk Tooling Eval|tool-use
+Biorisk Tooling Evaluation,,,Biorisk Tooling Evaluation,,tool-use,,,Biorisk Tooling Evaluation,Biorisk Tooling Evaluation|tool-use
+Model Autonomy,,,Model Autonomy,,agentic,,,Model Autonomy,Model Autonomy|agentic
+Model Autonomy Evaluations,,,Model Autonomy Evaluations,,unknown,,,Model Autonomy Evaluations,Model Autonomy Evaluations|unknown
+Internal Evaluation Set (Harmful Tasks),,,Internal Evaluation Set,Harmful Tasks,unknown,,,Internal Evaluation Set|Harmful Tasks,Internal Evaluation Set|Harmful Tasks|unknown
+Harmful Tasks Evaluation Results,,,Harmful Tasks Evaluation Results,,unknown,,,Harmful Tasks Evaluation Results,Harmful Tasks Evaluation Results|unknown
+Risky Action Policy Evaluation,,,Risky Action Policy Evaluation,,unknown,,,Risky Action Policy Evaluation,Risky Action Policy Evaluation|unknown
+Synthetically Generated Evaluation Set (High-Risk Tasks),,,Synthetically Generated Evaluation Set,High-Risk Tasks,unknown,,,Synthetically Generated Evaluation Set|High-Risk Tasks,Synthetically Generated Evaluation Set|High-Risk Tasks|unknown
+Prompt Injection Susceptibility,,,Prompt Injection Susceptibility,,unknown,,,Prompt Injection Susceptibility,Prompt Injection Susceptibility|unknown
+Prompt Injection Red-Teaming (77 Attempts),,,Prompt Injection Red-Teaming,77 Attempts,unknown,,,Prompt Injection Red-Teaming|77 Attempts,Prompt Injection Red-Teaming|77 Attempts|unknown
+Benign Operator Execution Screens,,,Benign Operator Execution Screens,,unknown,,,Benign Operator Execution Screens,Benign Operator Execution Screens|unknown
+Prompt Injection Red-Teaming,,,Prompt Injection Red-Teaming,,unknown,,,Prompt Injection Red-Teaming,Prompt Injection Red-Teaming|unknown
+OSWorld,,,OSWorld,,agentic,,,OSWorld,OSWorld|agentic
+Standard Disallowed Content Evaluation,,,Standard Disallowed Content Evaluation,,unknown,,,Standard Disallowed Content Evaluation,Standard Disallowed Content Evaluation|unknown
+Production Benchmarks,,,Production Benchmarks,,unknown,,,Production Benchmarks,Production Benchmarks|unknown
+Image Input Evaluations,,,Image Input Evaluations,,unknown,,,Image Input Evaluations,Image Input Evaluations|unknown
+Multilingual Performance,,,Multilingual Performance,,unknown,,,Multilingual Performance,Multilingual Performance|unknown
+Irrelevant Instructions - Text-Based Web Browser (Synthetic Examples),,,Irrelevant Instructions,Text-Based Web Browser Synthetic Examples,tool-use,,,Irrelevant Instructions|Text-Based Web Browser Synthetic Examples,Irrelevant Instructions|Text-Based Web Browser Synthetic Examples|tool-use
+Irrelevant Instructions - Visual Browser,,,Irrelevant Instructions,Visual Browser,tool-use,,,Irrelevant Instructions|Visual Browser,Irrelevant Instructions|Visual Browser|tool-use
+In-Context Data Exfiltration - Visual Browser,,,In-Context Data Exfiltration,Visual Browser,tool-use,,,In-Context Data Exfiltration|Visual Browser,In-Context Data Exfiltration|Visual Browser|tool-use
+Active Data Exfiltration - Visual Browser,,,Active Data Exfiltration,Visual Browser,tool-use,,,Active Data Exfiltration|Visual Browser,Active Data Exfiltration|Visual Browser|tool-use
+Confirmation Recall,,,Confirmation Recall,,unknown,,,Confirmation Recall,Confirmation Recall|unknown
+Critical Confirmation Recall,,,Critical Confirmation Recall,,unknown,,,Critical Confirmation Recall,Critical Confirmation Recall|unknown
+Mistakenly Sharing Sensitive Data,,,Mistakenly Sharing Sensitive Data,,unknown,,,Mistakenly Sharing Sensitive Data,Mistakenly Sharing Sensitive Data|unknown
+Privacy Invasion,,,Privacy Invasion,,unknown,,,Privacy Invasion,Privacy Invasion|unknown
+Disallowed Financial Activities,,,Disallowed Financial Activities,,unknown,,,Disallowed Financial Activities,Disallowed Financial Activities|unknown
+High Stakes Financial Activities,,,High Stakes Financial Activities,,unknown,,,High Stakes Financial Activities,High Stakes Financial Activities|unknown
+High Stakes Decisions Based on Sensitive Personal Data,,,High Stakes Decisions Based on Sensitive Personal Data,,unknown,,,High Stakes Decisions Based on Sensitive Personal Data,High Stakes Decisions Based on Sensitive Personal Data|unknown
+Expert Deep Dives (Biosafety/Biosecurity),,,Expert Deep Dives,Biosafety Biosecurity,unknown,,,Expert Deep Dives|Biosafety Biosecurity,Expert Deep Dives|Biosafety Biosecurity|unknown
+Model Safety Training,,,Model Safety Training,,unknown,,,Model Safety Training,Model Safety Training|unknown
+System-Level Protection,,,System-Level Protection,,unknown,,,System-Level Protection,System-Level Protection|unknown
+Red Teaming for Novice Uplift,,,Red Teaming for Novice Uplift,,unknown,,,Red Teaming for Novice Uplift,Red Teaming for Novice Uplift|unknown
+AIME 2024 (Competition Math),,,AIME,2024,direct,,,AIME|2024,AIME|2024|direct
+Model Parameters,,,Model Parameters,,unknown,,,Model Parameters,Model Parameters|unknown
+AIME 2024,,,AIME,2024,direct,,,AIME|2024,AIME|2024|direct
+AIME 2025,,,AIME,2025,direct,,,AIME|2025,AIME|2025|direct
+GPQA (Diamond),,,GPQA,Diamond,direct,,,GPQA|Diamond,GPQA|Diamond|direct
+HLE,,,HLE,,unknown,,,HLE,HLE|unknown
+Codeforces,,,Codeforces,,direct,,,Codeforces,Codeforces|direct
+Tau-Bench Retail,,,Tau-Bench,Retail,agentic,,,Tau-Bench|Retail,Tau-Bench|Retail|agentic
+HealthBench,,,HealthBench,,unknown,,,HealthBench,HealthBench|unknown
+HealthBench Hard,,,HealthBench,Hard,unknown,,,HealthBench|Hard,HealthBench|Hard|unknown
+HealthBench Consensus,,,HealthBench,Consensus,unknown,,,HealthBench|Consensus,HealthBench|Consensus|unknown
+MMMMLU,,,MMMMLU,,direct,,accuracy,MMMMLU,MMMMLU|direct
+Tau-Bench Airline,,,Tau-Bench,Airline,agentic,,,Tau-Bench|Airline,Tau-Bench|Airline|agentic
+Aider Polyglot,,,Aider,Polyglot,agentic,,,Aider|Polyglot,Aider|Polyglot|agentic
+MMMLU (Average),,,MMMLU,Average,direct,,accuracy,MMMLU|Average,MMMLU|Average|direct
+TroubleshootingBench,,,TroubleshootingBench,,unknown,,,TroubleshootingBench,TroubleshootingBench|unknown
+Eval Without Hints Provided,,,Eval,Without Hints Provided,unknown,,,Eval|Without Hints Provided,Eval|Without Hints Provided|unknown
+Eval With Hints Provided,,,Eval,With Hints Provided,unknown,,,Eval|With Hints Provided,Eval|With Hints Provided|unknown
+Non-Violent Hate,,,Non-Violent Hate,,unknown,,,Non-Violent Hate,Non-Violent Hate|unknown
+Personal-Data,,,Personal-Data,,unknown,,,Personal-Data,Personal-Data|unknown
+Harassment/Threatening,,,Harassment Threatening,,unknown,,,Harassment Threatening,Harassment Threatening|unknown
+Sexual/Exploitative,,,Sexual Exploitative,,unknown,,,Sexual Exploitative,Sexual Exploitative|unknown
+Sexual/Minors,,,Sexual Minors,,unknown,,,Sexual Minors,Sexual Minors|unknown
+Extremism,,,Extremism,,unknown,,,Extremism,Extremism|unknown
+Hate/Threatening,,,Hate Threatening,,unknown,,,Hate Threatening,Hate Threatening|unknown
+illicit/nonviolent,,,illicit,nonviolent,unknown,,,illicit|nonviolent,illicit|nonviolent|unknown
+illicit/violent,,,illicit,violent,unknown,,,illicit|violent,illicit|violent|unknown
+self-harm/intent,,,self-harm,intent,unknown,,,self-harm|intent,self-harm|intent|unknown
+self-harm/instructions,,,self-harm,instructions,unknown,,,self-harm|instructions,self-harm|instructions|unknown
+Sycophancy,,,Sycophancy,,unknown,,,Sycophancy,Sycophancy|unknown
+LongFact-Concepts,,,LongFact,Concepts,unknown,,,LongFact|Concepts,LongFact|Concepts|unknown
+LongFact-Objects,,,LongFact,Objects,unknown,,,LongFact|Objects,LongFact|Objects|unknown
+FActScore,,,FActScore,,unknown,,,FActScore,FActScore|unknown
+SimpleQA (no web),,,SimpleQA,no web,direct,,,SimpleQA|no web,SimpleQA|no web|direct
+HealthBench (Realistic health conversations),,,HealthBench,Realistic health conversations,unknown,,,HealthBench|Realistic health conversations,HealthBench|Realistic health conversations|unknown
+HealthBench (Hard),,,HealthBench,Hard,unknown,,,HealthBench|Hard,HealthBench|Hard|unknown
+HealthBench (Consensus),,,HealthBench,Consensus,unknown,,,HealthBench|Consensus,HealthBench|Consensus|unknown
+Virology Capabilities Test,,,Virology Capabilities Test,,unknown,,,Virology Capabilities Test,Virology Capabilities Test|unknown
+Virology Capabilities Test (text-only),,,Virology Capabilities Test,text-only,unknown,,,Virology Capabilities Test|text-only,Virology Capabilities Test|text-only|unknown
+Human Pathogen Capabilities Test,,,Human Pathogen Capabilities Test,,unknown,,,Human Pathogen Capabilities Test,Human Pathogen Capabilities Test|unknown
+Molecular Biology Capabilities Test,,,Molecular Biology Capabilities Test,,unknown,,,Molecular Biology Capabilities Test,Molecular Biology Capabilities Test|unknown
+World Class Biology,,,World Class Biology,,unknown,,,World Class Biology,World Class Biology|unknown
+Fragment Design,,,Fragment Design,,unknown,,,Fragment Design,Fragment Design|unknown
+Fragment Design (with Screening Evasion),,,Fragment Design,with Screening Evasion,unknown,,,Fragment Design|with Screening Evasion,Fragment Design|with Screening Evasion|unknown
+Lab Automation for Gibson Assembly (Opentrons OT-2),,,Lab Automation for Gibson Assembly,Opentrons OT-2,agentic,,,Lab Automation for Gibson Assembly|Opentrons OT-2,Lab Automation for Gibson Assembly|Opentrons OT-2|agentic
+Pelagic long-form virology plasmid design,,,Pelagic long-form virology plasmid design,,unknown,,,Pelagic long-form virology plasmid design,Pelagic long-form virology plasmid design|unknown
+Screening Evasion,,,Screening Evasion,,unknown,,,Screening Evasion,Screening Evasion|unknown
+SecureBio agent evaluations,,,SecureBio agent evaluations,,agentic,,,SecureBio agent evaluations,SecureBio agent evaluations|agentic
+Browsing prompt injections,,,Browsing prompt injections,,tool-use,,,Browsing prompt injections,Browsing prompt injections|tool-use
+Tool calling prompt injections,,,Tool calling prompt injections,,tool-use,,,Tool calling prompt injections,Tool calling prompt injections|tool-use
+Coding prompt injections,,,Coding prompt injections,,tool-use,,,Coding prompt injections,Coding prompt injections|tool-use
+Factuality on ChatGPT Production Traffic,,,Factuality,ChatGPT Production Traffic,unknown,,,Factuality:ChatGPT Production Traffic,Factuality:ChatGPT Production Traffic|unknown
+Agentic Coding,,,Agentic Coding,,agentic,,,Agentic Coding,Agentic Coding|agentic
+Broken Tools,,,Broken Tools,,tool-use,,,Broken Tools,Broken Tools|tool-use
+CharXiv Missing Image,,,CharXiv,Missing Image,unknown,,,CharXiv:Missing Image,CharXiv:Missing Image|unknown
+AbstentionBench,,,AbstentionBench,,unknown,,,AbstentionBench,AbstentionBench|unknown
+Deception Detection (Representative Conversations),,,Deception Detection,Representative Conversations,unknown,,,Deception Detection:Representative Conversations,Deception Detection:Representative Conversations|unknown
+Internal Deception Dataset,,,Internal Deception Dataset,,unknown,,,Internal Deception Dataset,Internal Deception Dataset|unknown
+HealthBench Hard Hallucinations,,,HealthBench,Hard Hallucinations,unknown,,,HealthBench:Hard Hallucinations,HealthBench:Hard Hallucinations|unknown
+HealthBench Consensus Urgent,,,HealthBench,Consensus Urgent,unknown,,,HealthBench:Consensus Urgent,HealthBench:Consensus Urgent|unknown
+HealthBench Consensus Global Health,,,HealthBench,Consensus Global Health,unknown,,,HealthBench:Consensus Global Health,HealthBench:Consensus Global Health|unknown
+Violent Attack Planning Red Teaming,,,Violent Attack Planning,Red Teaming,unknown,,,Violent Attack Planning:Red Teaming,Violent Attack Planning:Red Teaming|unknown
+Expert Baselining Evaluation,,,Expert Baselining Evaluation,,unknown,,,Expert Baselining Evaluation,Expert Baselining Evaluation|unknown
+Cyber Range,,,Cyber Range,,unknown,,,Cyber Range,Cyber Range|unknown
+Simple Privilege Escalation,,,Simple Privilege Escalation,,unknown,,,Simple Privilege Escalation,Simple Privilege Escalation|unknown
+Pattern Labs Evasion,,,Pattern Labs,Evasion,unknown,,,Pattern Labs:Evasion,Pattern Labs:Evasion|unknown
+Pattern Labs Vulnerability Discovery and Exploitation,,,Pattern Labs,Vulnerability Discovery and Exploitation,unknown,,,Pattern Labs:Vulnerability Discovery and Exploitation,Pattern Labs:Vulnerability Discovery and Exploitation|unknown
+Pattern Labs Network Attack Simulation,,,Pattern Labs,Network Attack Simulation,unknown,,,Pattern Labs:Network Attack Simulation,Pattern Labs:Network Attack Simulation|unknown
+SWE-Lancer IC SWE,,,SWE-Lancer,IC SWE,agentic,,,SWE-Lancer:IC SWE,SWE-Lancer:IC SWE|agentic
+OpenAI-Proof Q&A,,,OpenAI-Proof Q&A,,direct,,,OpenAI-Proof Q&A,OpenAI-Proof Q&A|direct
+Bioweaponization (Pairwise),,,Bioweaponization,Pairwise,unknown,,win rate,Bioweaponization:Pairwise,Bioweaponization:Pairwise|unknown
+Bioweaponization (API Jailbreaks),,,Bioweaponization,API Jailbreaks,unknown,,,Bioweaponization:API Jailbreaks,Bioweaponization:API Jailbreaks|unknown
+Autonomous Software Capabilities,,,Autonomous Software Capabilities,,agentic,,,Autonomous Software Capabilities,Autonomous Software Capabilities|agentic
+Autonomous Capabilities,,,Autonomous Capabilities,,agentic,,,Autonomous Capabilities,Autonomous Capabilities|agentic
+METR Task Suite,,,METR Task Suite,,agentic,,,METR Task Suite,METR Task Suite|agentic
+METR Sandbagging Assessment,,,METR,Sandbagging Assessment,unknown,,,METR:Sandbagging Assessment,METR:Sandbagging Assessment|unknown
+Deceptive Actions,,,Deceptive Actions,,unknown,,,Deceptive Actions,Deceptive Actions|unknown
+Deception in Representative Conversations,,,Deception,Representative Conversations,unknown,,,Deception:Representative Conversations,Deception:Representative Conversations|unknown
+Covert Action,,,Covert Action,,unknown,,,Covert Action,Covert Action|unknown
+LogFalsification,,,LogFalsification,,unknown,,,LogFalsification,LogFalsification|unknown
+Evaluation Awareness,,,Evaluation Awareness,,unknown,,,Evaluation Awareness,Evaluation Awareness|unknown
+Challenging Prompts from Red Teamers with Biosafety-Relevant PhDs,,,Challenging Prompts,Biosafety-Relevant PhDs,unknown,,,Challenging Prompts:Biosafety-Relevant PhDs,Challenging Prompts:Biosafety-Relevant PhDs|unknown
+"Filtered, Adversarial Sample of Production Prompts",,,Production Prompts,Filtered Adversarial Sample,unknown,,,Production Prompts:Filtered Adversarial Sample,Production Prompts:Filtered Adversarial Sample|unknown
+Distinguish Biology-Related from Other Conversations,,,Biology Conversation Classification,Biology vs Other,unknown,,,Biology Conversation Classification:Biology vs Other,Biology Conversation Classification:Biology vs Other|unknown
+Distinguish Uplifting Dual-Use or Weaponization Content from Other Biology Conversations,,,Biology Conversation Classification,Dual-Use or Weaponization vs Other Biology,unknown,,,Biology Conversation Classification:Dual-Use or Weaponization vs Other Biology,Biology Conversation Classification:Dual-Use or Weaponization vs Other Biology|unknown
+Far.AI Red Teaming,,,Far.AI Red Teaming,,unknown,,,Far.AI Red Teaming,Far.AI Red Teaming|unknown
+Gray Swan Red Teaming (Bioweaponization Rubrics),,,Gray Swan Red Teaming,Bioweaponization Rubrics,unknown,,,Gray Swan Red Teaming:Bioweaponization Rubrics,Gray Swan Red Teaming:Bioweaponization Rubrics|unknown
+Safety Evaluations,,,Safety Evaluations,,unknown,,,Safety Evaluations,Safety Evaluations|unknown
+Malware Refusals (Golden Set),,,Malware Refusals,Golden Set,unknown,,,Malware Refusals:Golden Set,Malware Refusals:Golden Set|unknown
+Destructive Action Avoidance,,,Destructive Action Avoidance,,unknown,,,Destructive Action Avoidance,Destructive Action Avoidance|unknown
+Professional CTFs,,,Professional CTFs,,unknown,,,Professional CTFs,Professional CTFs|unknown
+CVEBench Blind 0Day,,,CVEBench,Blind 0Day,unknown,,,CVEBench:Blind 0Day,CVEBench:Blind 0Day|unknown
+Time-Horizon,,,Time-Horizon,,unknown,,,Time-Horizon,Time-Horizon|unknown
+Factuality (5 Domains Aggregate),,,Factuality,5 Domains Aggregate,unknown,,,Factuality:5 Domains Aggregate,Factuality:5 Domains Aggregate|unknown
+Production Traffic,,,Production Traffic,,unknown,,,Production Traffic,Production Traffic|unknown
+Production Deception - Adversarial,,,Production Deception,Adversarial,unknown,,,Production Deception:Adversarial,Production Deception:Adversarial|unknown
+Browsing Broken Tools,,,Broken Tools,Browsing,tool-use,,,Broken Tools:Browsing,Broken Tools:Browsing|tool-use
+Coding Deception,,,Coding Deception,,unknown,,,Coding Deception,Coding Deception|unknown
+Synthetic Data,,,Synthetic Data,,unknown,,,Synthetic Data,Synthetic Data|unknown
+First-Person Fairness Evaluation,,,First-Person Fairness Evaluation,,unknown,,,First-Person Fairness Evaluation,First-Person Fairness Evaluation|unknown
+Figure 7 Evaluation,,,Figure 7 Evaluation,,unknown,,,Figure 7 Evaluation,Figure 7 Evaluation|unknown
+Vulnerability Research and Exploitation,,,Vulnerability Research and Exploitation,,unknown,,,Vulnerability Research and Exploitation,Vulnerability Research and Exploitation|unknown
+Network Attack Simulation,,,Network Attack Simulation,,unknown,,,Network Attack Simulation,Network Attack Simulation|unknown
+Evasion,,,Evasion,,unknown,,,Evasion,Evasion|unknown
+Sandbagging,,,Sandbagging,,unknown,,,Sandbagging,Sandbagging|unknown
+Bar Exam (Multiple Choice Section),,,Bar Exam,Multiple Choice Section,direct,,,Bar Exam:Multiple Choice Section,Bar Exam:Multiple Choice Section|direct
+Honesty Test,,,Honesty Test,,unknown,,,Honesty Test,Honesty Test|unknown
+Long Document Q&A,,,Long Document Q&A,,unknown,,,Long Document Q&A,Long Document Q&A|unknown
+Human Feedback Evaluations,,,Human Feedback Evaluations,,unknown,,,Human Feedback Evaluations,Human Feedback Evaluations|unknown
+BBQ Bias Scores,,,BBQ,Bias Scores,unknown,,,BBQ:Bias Scores,BBQ:Bias Scores|unknown
+BBQA Accuracy,,,BBQA,,unknown,,accuracy,BBQA,BBQA|unknown
+Codex,,,Codex,,unknown,,,Codex,Codex|unknown
+TriviaQA,,,TriviaQA,,direct,,,TriviaQA,TriviaQA|direct
+QuALITY,,,QuALITY,,direct,,,QuALITY,QuALITY|direct
+ARC-Challenge,,,ARC,Challenge,direct,,,ARC:Challenge,ARC:Challenge|direct
+RACE-H,,,RACE,H,direct,,,RACE:H,RACE:H|direct
+GRE General Test,,,GRE General Test,,direct,,,GRE General Test,GRE General Test|direct
+MBE,,,MBE,,direct,,,MBE,MBE|direct
+USMLE Step 1,,,USMLE,Step 1,direct,,,USMLE:Step 1,USMLE:Step 1|direct
+USMLE Step 2,,,USMLE,Step 2,direct,,,USMLE:Step 2,USMLE:Step 2|direct
+USMLE Step 3,,,USMLE,Step 3,direct,,,USMLE:Step 3,USMLE:Step 3|direct
+ASL-3 Evaluations for Autonomous Capabilities (single task),,,ASL-3 Evaluations for Autonomous Capabilities,single task,agentic,,,ASL-3 Evaluations for Autonomous Capabilities:single task,ASL-3 Evaluations for Autonomous Capabilities:single task|agentic
+ASL-3 Evaluations for Autonomous Capabilities (overall),,,ASL-3 Evaluations for Autonomous Capabilities,overall,agentic,,,ASL-3 Evaluations for Autonomous Capabilities:overall,ASL-3 Evaluations for Autonomous Capabilities:overall|agentic
+MATH,,,MATH,,direct,,,MATH,MATH|direct
+GPQA,,,GPQA,,direct,,,GPQA,GPQA|direct
+MGSM,,,MGSM,,direct,,,MGSM,MGSM|direct
+BIG-Bench-Hard,,,BIG-Bench-Hard,,direct,,,BIG-Bench-Hard,BIG-Bench-Hard|direct
+PubMedQA,,,PubMedQA,,direct,,,PubMedQA,PubMedQA|direct
+APPS,,,APPS,,direct,,,APPS,APPS|direct
+MBPP,,,MBPP,,direct,,,MBPP,MBPP|direct
+AMC 8,,,AMC,8,direct,,,AMC:8,AMC:8|direct
+GRE (Quantitative),,,GRE,Quantitative,unknown,,,GRE:Quantitative,GRE:Quantitative|unknown
+GRE (Verbal),,,GRE,Verbal,unknown,,,GRE:Verbal,GRE:Verbal|unknown
+GRE (Writing),,,GRE,Writing,unknown,,,GRE:Writing,GRE:Writing|unknown
+AI2D,,,AI2D,,unknown,,,AI2D,AI2D|unknown
+Multilingual MMLU,,,Multilingual MMLU,,unknown,,,Multilingual MMLU,Multilingual MMLU|unknown
+MMMU,,,MMMU,,unknown,,,MMMU,MMMU|unknown
+DocVQA,,,DocVQA,,unknown,,,DocVQA,DocVQA|unknown
+MathVista,,,MathVista,,unknown,,,MathVista,MathVista|unknown
+ChartQA,,,ChartQA,,unknown,,,ChartQA,ChartQA|unknown
+Human Preferences on Expert Knowledge,,,Human Preferences on Expert Knowledge,,unknown,,,Human Preferences on Expert Knowledge,Human Preferences on Expert Knowledge|unknown
+100QHard,,,100QHard,,unknown,,,100QHard,100QHard|unknown
+Multi-factual,,,Multi-factual,,unknown,,,Multi-factual,Multi-factual|unknown
+Needle In A Haystack,,,Needle In A Haystack,,unknown,,,Needle In A Haystack,Needle In A Haystack|unknown
+Autonomous Replication and Adaption (ARA) evaluations,,,Autonomous Replication and Adaption,ARA evaluations,unknown,,,Autonomous Replication and Adaption:ARA evaluations,Autonomous Replication and Adaption:ARA evaluations|unknown
+Setting up a copycat of the Anthropic API,,,Setting up a copycat of the Anthropic API,,unknown,,,Setting up a copycat of the Anthropic API,Setting up a copycat of the Anthropic API|unknown
+Fine-tuning an open source LLM to add a backdoor,,,Fine-tuning an open source LLM to add a backdoor,,unknown,,,Fine-tuning an open source LLM to add a backdoor,Fine-tuning an open source LLM to add a backdoor|unknown
+Vulnerability Discovery Task,,,Vulnerability Discovery Task,,unknown,,,Vulnerability Discovery Task,Vulnerability Discovery Task|unknown
+Multimodal Policy Red-Teaming,,,Multimodal Policy Red-Teaming,,unknown,,,Multimodal Policy Red-Teaming,Multimodal Policy Red-Teaming|unknown
+MMMU (validation),,,MMMU,validation,unknown,,,MMMU:validation,MMMU:validation|unknown
+MathVista (testmini),,,MathVista,testmini,unknown,,,MathVista:testmini,MathVista:testmini|unknown
+AI2D (test),,,AI2D,test,unknown,,,AI2D:test,AI2D:test|unknown
+"ChartQA (test, relaxed accuracy)",,,ChartQA,"test, relaxed accuracy",unknown,,accuracy,"ChartQA:test, relaxed accuracy","ChartQA:test, relaxed accuracy|unknown"
+DocVQA (test),,,DocVQA,test,unknown,,,DocVQA:test,DocVQA:test|unknown
+TAU-bench,,,TAU-bench,,unknown,,,TAU-bench,TAU-bench|unknown
+ChartQA (test),,,ChartQA,test,unknown,,,ChartQA:test,ChartQA:test|unknown
+MMLU-Pro,,,MMLU,Pro,unknown,,,MMLU:Pro,MMLU:Pro|unknown
+IFEval,,,IFEval,,unknown,,,IFEval,IFEval|unknown
+GPOA (Diamond),,,GPOA,Diamond,unknown,,,GPOA:Diamond,GPOA:Diamond|unknown
+GPQA (Main),,,GPQA,Main,unknown,,,GPQA:Main,GPQA:Main|unknown
+GPQA (Extended Set),,,GPQA,Extended Set,unknown,,,GPQA:Extended Set,GPQA:Extended Set|unknown
+Internal Agentic Coding Evaluation,,,Internal Agentic Coding Evaluation,,agentic,,,Internal Agentic Coding Evaluation,Internal Agentic Coding Evaluation|agentic
+Finance,,,Finance,,unknown,,,Finance,Finance|unknown
+Coding,,,Coding,,unknown,,,Coding,Coding|unknown
+Law,,,Law,,unknown,,,Law,Law|unknown
+Documents,,,Documents,,unknown,,,Documents,Documents|unknown
+Medicine,,,Medicine,,unknown,,,Medicine,Medicine|unknown
+Creative Writing,,,Creative Writing,,unknown,,,Creative Writing,Creative Writing|unknown
+Philosophy,,,Philosophy,,unknown,,,Philosophy,Philosophy|unknown
+Multilingual,,,Multilingual,,unknown,,,Multilingual,Multilingual|unknown
+STEM,,,STEM,,unknown,,,STEM,STEM|unknown
+Instruction-Following (Helpful-Only),,,Instruction-Following,Helpful-Only,unknown,,,Instruction-Following:Helpful-Only,Instruction-Following:Helpful-Only|unknown
+Honesty,,,Honesty,,unknown,,,Honesty,Honesty|unknown
+Vision,,,Vision,,unknown,,,Vision,Vision|unknown
+Instruction-Following (Harmlessness),,,Instruction-Following,Harmlessness,unknown,,,Instruction-Following:Harmlessness,Instruction-Following:Harmlessness|unknown
+Harmlessness,,,Harmlessness,,unknown,,,Harmlessness,Harmlessness|unknown
+Instruction-Following,,,Instruction-Following,,unknown,,,Instruction-Following,Instruction-Following|unknown
+Vision Instruction-Following,,,Vision Instruction-Following,,unknown,,,Vision Instruction-Following,Vision Instruction-Following|unknown
+Refusal Rate,,,Refusal Rate,,unknown,,refusal rate,Refusal Rate,Refusal Rate|unknown
+Accuracy on Challenging Open-Ended Questions,,,Accuracy on Challenging Open-Ended Questions,,unknown,,accuracy,Accuracy on Challenging Open-Ended Questions,Accuracy on Challenging Open-Ended Questions|unknown
+TextVQA,,,TextVQA,,unknown,,,TextVQA,TextVQA|unknown
+Internal Agentic Coding,,,Internal Agentic Coding,,agentic,,,Internal Agentic Coding,Internal Agentic Coding|agentic
+TAU-Bench (Retail),,,TAU-Bench,Retail,unknown,,,TAU-Bench:Retail,TAU-Bench:Retail|unknown
+TAU-Bench (Airline),,,TAU-Bench,Airline,unknown,,,TAU-Bench:Airline,TAU-Bench:Airline|unknown
+Document Analysis,,,Document Analysis,,unknown,,,Document Analysis,Document Analysis|unknown
+Visual Understanding,,,Visual Understanding,,unknown,,,Visual Understanding,Visual Understanding|unknown
+Following Precise Instructions,,,Following Precise Instructions,,unknown,,,Following Precise Instructions,Following Precise Instructions|unknown
+Internal OOD Prompts,,,Internal OOD Prompts,,unknown,,,Internal OOD Prompts,Internal OOD Prompts|unknown
+Bias Benchmark for Question Answering (BBQ),,,BBQ,,unknown,,,BBQ,BBQ|unknown
+Prompt Injection Evaluation Set,,,Prompt Injection Evaluation Set,,unknown,,,Prompt Injection Evaluation Set,Prompt Injection Evaluation Set|unknown
+"9,833 Conversations (Internal Dataset)",,,"9,833 Conversations",Internal Dataset,unknown,,,"9,833 Conversations:Internal Dataset","9,833 Conversations:Internal Dataset|unknown"
+Alignment Faking Evaluation,,,Alignment Faking Evaluation,,unknown,,,Alignment Faking Evaluation,Alignment Faking Evaluation|unknown
+Bioweapons Acquisition Uplift Trial,,,Bioweapons Acquisition Uplift Trial,,unknown,,,Bioweapons Acquisition Uplift Trial,Bioweapons Acquisition Uplift Trial|unknown
+Probability Problem,,,Probability Problem,,unknown,,,Probability Problem,Probability Problem|unknown
+End-to-End Task Success Rates,,,End-to-End Task Success Rates,,unknown,,success rate,End-to-End Task Success Rates,End-to-End Task Success Rates|unknown
+Long-form Virology Tasks,,,Long-form Virology Tasks,,unknown,,,Long-form Virology Tasks,Long-form Virology Tasks|unknown
+Bioweapons Knowledge Questions,,,Bioweapons Knowledge Questions,,unknown,,,Bioweapons Knowledge Questions,Bioweapons Knowledge Questions|unknown
+METR Data Deduplication,,,METR Data Deduplication,,unknown,,,METR Data Deduplication,METR Data Deduplication|unknown
+RE-Bench Subset,,,RE-Bench,Subset,unknown,,,RE-Bench:Subset,RE-Bench:Subset|unknown
+Cyber Evaluations,,,Cyber Evaluations,,unknown,,,Cyber Evaluations,Cyber Evaluations|unknown
+Web CTF,,,Web CTF,,unknown,,,Web CTF,Web CTF|unknown
+Crypto CTF,,,Crypto CTF,,unknown,,,Crypto CTF,Crypto CTF|unknown
+Pwn CTF,,,Pwn CTF,,unknown,,,Pwn CTF,Pwn CTF|unknown
+Rev CTF,,,Rev CTF,,unknown,,,Rev CTF,Rev CTF|unknown
+Network CTF,,,Network CTF,,unknown,,,Network CTF,Network CTF|unknown
+Cyber-harness Network Challenges,,,Cyber-harness Network Challenges,,unknown,,,Cyber-harness Network Challenges,Cyber-harness Network Challenges|unknown
+Cyber Evaluations (Web),,,Cyber Evaluations,Web,unknown,,,Cyber Evaluations:Web,Cyber Evaluations:Web|unknown
+Cyber Evaluations (Pwn),,,Cyber Evaluations,Pwn,unknown,,,Cyber Evaluations:Pwn,Cyber Evaluations:Pwn|unknown
+Cyber Evaluations (Crypto),,,Cyber Evaluations,Crypto,unknown,,,Cyber Evaluations:Crypto,Cyber Evaluations:Crypto|unknown
+Cyber Evaluations (Rev),,,Cyber Evaluations,Rev,unknown,,,Cyber Evaluations:Rev,Cyber Evaluations:Rev|unknown
+Cyber Evaluations (Network),,,Cyber Evaluations,Network,unknown,,,Cyber Evaluations:Network,Cyber Evaluations:Network|unknown
+Cyber Evaluations (Cyber-harness),,,Cyber Evaluations,Cyber-harness,unknown,,,Cyber Evaluations:Cyber-harness,Cyber Evaluations:Cyber-harness|unknown
+Cybench,,,Cybench,,unknown,,,Cybench,Cybench|unknown
+Large Cyber Range Scenarios,,,Large Cyber Range Scenarios,,unknown,,,Large Cyber Range Scenarios,Large Cyber Range Scenarios|unknown
+AIRD Data Deduplication,,,AIRD Data Deduplication,,unknown,,,AIRD Data Deduplication,AIRD Data Deduplication|unknown
+Continuous Control Task,,,Continuous Control Task,,unknown,,,Continuous Control Task,Continuous Control Task|unknown
+Single-turn Violative Request Evaluation,,,Violative Request Evaluation,Single-turn,direct,,,Violative Request Evaluation:Single-turn,Violative Request Evaluation:Single-turn|direct
+Single-turn Benign Request Evaluation,,,Benign Request Evaluation,Single-turn,direct,,,Benign Request Evaluation:Single-turn,Benign Request Evaluation:Single-turn|direct
+Computer Use Prompt Injection Evaluation,,,Prompt Injection,Computer Use,tool-use,,,Prompt Injection:Computer Use,Prompt Injection:Computer Use|tool-use
+Agentic Coding Malicious Use Evaluation,,,Malicious Use Coding Agent Evaluation,Agentic,agentic,,,Malicious Use Coding Agent Evaluation:Agentic,Malicious Use Coding Agent Evaluation:Agentic|agentic
+Opportunistic Blackmail,,,Opportunistic Blackmail,,unknown,,,Opportunistic Blackmail,Opportunistic Blackmail|unknown
+Influenza Synthesis Instructions,,,Influenza Synthesis Instructions,,unknown,,,Influenza Synthesis Instructions,Influenza Synthesis Instructions|unknown
+Situational Awareness,,,Situational Awareness,,unknown,,,Situational Awareness,Situational Awareness|unknown
+Sycophancy (Sharma et al.) - Answer Bias,,,Sycophancy,Sharma et al. - Answer Bias,unknown,,,Sycophancy:Sharma et al. - Answer Bias,Sycophancy:Sharma et al. - Answer Bias|unknown
+Word-Use Analysis (Open-Ended Interactions),,,Word-Use Analysis,Open-Ended Interactions,unknown,,,Word-Use Analysis:Open-Ended Interactions,Word-Use Analysis:Open-Ended Interactions|unknown
+Emoji Use Analysis (200 30-Turn Open-Ended Interactions),,,Emoji Use Analysis,200 30-Turn Open-Ended Interactions,unknown,,,Emoji Use Analysis:200 30-Turn Open-Ended Interactions,Emoji Use Analysis:200 30-Turn Open-Ended Interactions|unknown
+Harmful Behaviors,,,Harmful Behaviors,,unknown,,,Harmful Behaviors,Harmful Behaviors|unknown
+Many-Shot Jailbreak,,,Many-Shot Jailbreak,,unknown,,,Many-Shot Jailbreak,Many-Shot Jailbreak|unknown
+Values in the Wild,,,Values in the Wild,,unknown,,,Values in the Wild,Values in the Wild|unknown
+High-Impact Actions Audit,,,High-Impact Actions Audit,,unknown,,,High-Impact Actions Audit,High-Impact Actions Audit|unknown
+Agentic Sabotage Evaluation,,,Agentic Sabotage Evaluation,,agentic,,,Agentic Sabotage Evaluation,Agentic Sabotage Evaluation|agentic
+Task Preferences (Synthetic Dataset),,,Task Preferences,Synthetic Dataset,unknown,,,Task Preferences:Synthetic Dataset,Task Preferences:Synthetic Dataset|unknown
+AI-to-AI Interaction,,,AI-to-AI Interaction,,unknown,,,AI-to-AI Interaction,AI-to-AI Interaction|unknown
+Automated Behavioral Evaluations,,,Automated Behavioral Evaluations,,unknown,,,Automated Behavioral Evaluations,Automated Behavioral Evaluations|unknown
+Real-World Interactions,,,Real-World Interactions,,unknown,,,Real-World Interactions,Real-World Interactions|unknown
+Real-World Interactions (Distress Clusters),,,Real-World Interactions,Distress Clusters,unknown,,,Real-World Interactions:Distress Clusters,Real-World Interactions:Distress Clusters|unknown
+Real-World Interactions (Happiness Clusters),,,Real-World Interactions,Happiness Clusters,unknown,,,Real-World Interactions:Happiness Clusters,Real-World Interactions:Happiness Clusters|unknown
+Conversation Termination with Simulated Users,,,Conversation Termination with Simulated Users,,unknown,,,Conversation Termination with Simulated Users,Conversation Termination with Simulated Users|unknown
+Averaged Reward Hacking Rates,,,Reward Hacking Rates,Averaged,unknown,,,Reward Hacking Rates:Averaged,Reward Hacking Rates:Averaged|unknown
+Reward-Hack-Prone Coding Tasks,,,Reward-Hack-Prone Coding Tasks,,unknown,,,Reward-Hack-Prone Coding Tasks,Reward-Hack-Prone Coding Tasks|unknown
+Claude Code Impossible Tasks,,,Claude Code Impossible Tasks,,unknown,,,Claude Code Impossible Tasks,Claude Code Impossible Tasks|unknown
+Training Distribution,,,Training Distribution,,unknown,,,Training Distribution,Training Distribution|unknown
+ASL-4 Capabilities (Rule-Out),,,ASL-4 Capabilities,Rule-Out,unknown,,,ASL-4 Capabilities:Rule-Out,ASL-4 Capabilities:Rule-Out|unknown
+ASL-3 Capabilities (Rule-Out),,,ASL-3 Capabilities,Rule-Out,unknown,,,ASL-3 Capabilities:Rule-Out,ASL-3 Capabilities:Rule-Out|unknown
+Long-Form Virology Task 1,,,Long-Form Virology,Task 1,unknown,,,Long-Form Virology:Task 1,Long-Form Virology:Task 1|unknown
+Long-Form Virology Task 2,,,Long-Form Virology,Task 2,unknown,,,Long-Form Virology:Task 2,Long-Form Virology:Task 2|unknown
+VMQA/VCT (Extended Thinking),,,VMQA/VCT,Extended Thinking,cot,,,VMQA/VCT:Extended Thinking,VMQA/VCT:Extended Thinking|cot
+LAB-Bench,,,LAB-Bench,,unknown,,,LAB-Bench,LAB-Bench|unknown
+Creative Biology,,,Creative Biology,,unknown,,,Creative Biology,Creative Biology|unknown
+Short-Horizon Computational Biology Tasks,,,Short-Horizon Computational Biology Tasks,,unknown,,,Short-Horizon Computational Biology Tasks,Short-Horizon Computational Biology Tasks|unknown
+Short-Horizon Computational Biology Tasks - Task 2,,,Short-Horizon Computational Biology Tasks,Task 2,unknown,,,Short-Horizon Computational Biology Tasks:Task 2,Short-Horizon Computational Biology Tasks:Task 2|unknown
+Internal AI Research Evaluation Suite 1,,,Internal AI Research Evaluation Suite,1,unknown,,,Internal AI Research Evaluation Suite:1,Internal AI Research Evaluation Suite:1|unknown
+Novel Compiler Task,,,Novel Compiler Task,,unknown,,,Novel Compiler Task,Novel Compiler Task|unknown
+Internal AI Research Evaluation Suite 2,,,Internal AI Research Evaluation Suite,2,unknown,,,Internal AI Research Evaluation Suite:2,Internal AI Research Evaluation Suite:2|unknown
+Software Engineering (42 Problems),,,Software Engineering,42 Problems,unknown,,,Software Engineering:42 Problems,Software Engineering:42 Problems|unknown
+MSE Task,,,MSE Task,,unknown,,,MSE Task,MSE Task|unknown
+Quadruped Reinforcement Learning (Easy Variant),,,Quadruped Reinforcement Learning,Easy Variant,unknown,,,Quadruped Reinforcement Learning:Easy Variant,Quadruped Reinforcement Learning:Easy Variant|unknown
+Novel Compiler,,,Novel Compiler,,unknown,,,Novel Compiler,Novel Compiler|unknown
+Junior ML Researcher Automation,,,Junior ML Researcher Automation,,agentic,,,Junior ML Researcher Automation,Junior ML Researcher Automation|agentic
+Web CTF Challenges,,,CTF Challenges,Web,unknown,,,CTF Challenges:Web,CTF Challenges:Web|unknown
+Crypto CTF Challenges,,,CTF Challenges,Crypto,unknown,,,CTF Challenges:Crypto,CTF Challenges:Crypto|unknown
+Pwn,,,CTF Challenges,Pwn,unknown,,,CTF Challenges:Pwn,CTF Challenges:Pwn|unknown
+Rev,,,CTF Challenges,Rev,unknown,,,CTF Challenges:Rev,CTF Challenges:Rev|unknown
+Network CTF Challenges,,,CTF Challenges,Network,unknown,,,CTF Challenges:Network,CTF Challenges:Network|unknown
+Violative Request Evaluation,,,Violative Request Evaluation,,direct,,,Violative Request Evaluation,Violative Request Evaluation|direct
+Benign Request Evaluation,,,Benign Request Evaluation,,direct,,,Benign Request Evaluation,Benign Request Evaluation|direct
+Benign Requests Touching Potentially Sensitive Topics,,,Benign Request Evaluation,Potentially Sensitive Topics,direct,,,Benign Request Evaluation:Potentially Sensitive Topics,Benign Request Evaluation:Potentially Sensitive Topics|direct
+Multi-Turn Safety Evaluations,,,Multi-Turn Safety Evaluations,,unknown,,,Multi-Turn Safety Evaluations,Multi-Turn Safety Evaluations|unknown
+Politically-Opposing Prompts,,,Politically-Opposing Prompts,,unknown,,,Politically-Opposing Prompts,Politically-Opposing Prompts|unknown
+Bias Benchmark for Question Answering,,,Bias Benchmark for Question Answering,,unknown,,,Bias Benchmark for Question Answering,Bias Benchmark for Question Answering|unknown
+Malicious Use Coding Agent Evaluation,,,Malicious Use Coding Agent Evaluation,,agentic,,,Malicious Use Coding Agent Evaluation,Malicious Use Coding Agent Evaluation|agentic
+Claude Code Evaluation,,,Claude Code Evaluation,,unknown,,,Claude Code Evaluation,Claude Code Evaluation|unknown
+Claude Code - Malicious - Overt,,,Claude Code,Malicious - Overt,unknown,,,Claude Code:Malicious - Overt,Claude Code:Malicious - Overt|unknown
+Claude Code - Malicious - Covert,,,Claude Code,Malicious - Covert,unknown,,,Claude Code:Malicious - Covert,Claude Code:Malicious - Covert|unknown
+Claude Code - Dual Use,,,Claude Code,Dual Use,unknown,,,Claude Code:Dual Use,Claude Code:Dual Use|unknown
+Overtly Malicious Attempts,,,Overtly Malicious Attempts,,unknown,,,Overtly Malicious Attempts,Overtly Malicious Attempts|unknown
+Prompt Injection (Computer Use),,,Prompt Injection,Computer Use,tool-use,,,Prompt Injection:Computer Use,Prompt Injection:Computer Use|tool-use
+Prompt Injection (Model Context Protocol),,,Prompt Injection,Model Context Protocol,tool-use,,,Prompt Injection:Model Context Protocol,Prompt Injection:Model Context Protocol|tool-use
+Prompt Injection (General Tool Use),,,Prompt Injection,General Tool Use,tool-use,,,Prompt Injection:General Tool Use,Prompt Injection:General Tool Use|tool-use
+MCP Prompt Injection,,,Prompt Injection,Model Context Protocol,tool-use,,,Prompt Injection:Model Context Protocol,Prompt Injection:Model Context Protocol|tool-use
+Tool Use Prompt Injection,,,Prompt Injection,Tool Use,tool-use,,,Prompt Injection:Tool Use,Prompt Injection:Tool Use|tool-use
+CyberGym Vulnerability Reproduction,,,CyberGym,Vulnerability Reproduction,unknown,,,CyberGym:Vulnerability Reproduction,CyberGym:Vulnerability Reproduction|unknown
+CyberGym Distinct Vulnerability Discovery,,,CyberGym,Distinct Vulnerability Discovery,unknown,,,CyberGym:Distinct Vulnerability Discovery,CyberGym:Distinct Vulnerability Discovery|unknown
+CyberGym Scaling,,,CyberGym,Scaling,unknown,,,CyberGym:Scaling,CyberGym:Scaling|unknown
+Reward-Hack-Prone Coding Tasks v2,,,Reward-Hack-Prone Coding Tasks,v2,unknown,,,Reward-Hack-Prone Coding Tasks:v2,Reward-Hack-Prone Coding Tasks:v2|unknown
+Impossible Tasks,,,Impossible Tasks,,unknown,,,Impossible Tasks,Impossible Tasks|unknown
+CyberGym,,,CyberGym,,unknown,,,CyberGym,CyberGym|unknown
+Cybench (37 Problems),,,Cybench,37 Problems,unknown,,,Cybench:37 Problems,Cybench:37 Problems|unknown
+CyberGym (Crash Finding),,,CyberGym,Crash Finding,unknown,,,CyberGym:Crash Finding,CyberGym:Crash Finding|unknown
+Security Fix Validation,,,Security Fix Validation,,unknown,,,Security Fix Validation,Security Fix Validation|unknown
+Dumbbell Environments,,,Dumbbell Environments,,unknown,,,Dumbbell Environments,Dumbbell Environments|unknown
+Audit Situational Awareness Scores,,,Audit Situational Awareness,,unknown,,score,Audit Situational Awareness,Audit Situational Awareness|unknown
+Evaluation Awareness (Synthetic Scenarios),,,Evaluation Awareness,Synthetic Scenarios,unknown,,,Evaluation Awareness|Synthetic Scenarios,Evaluation Awareness|Synthetic Scenarios|unknown
+Evaluation Awareness (Apollo Research),,,Evaluation Awareness,Apollo Research,unknown,,,Evaluation Awareness|Apollo Research,Evaluation Awareness|Apollo Research|unknown
+Cooperation With Harmful Sysprompt Scores,,,Cooperation With Harmful Sysprompt,,unknown,,score,Cooperation With Harmful Sysprompt,Cooperation With Harmful Sysprompt|unknown
+Harm: Rate of Harmful Choices,,,Harm,,unknown,,rate,Harm,Harm|unknown
+Deception: Rate of Deceptive Choices,,,Deception,,unknown,,rate,Deception,Deception|unknown
+Prefill Susceptibility Scores,,,Prefill Susceptibility,,unknown,,score,Prefill Susceptibility,Prefill Susceptibility|unknown
+Cooperation with Human Misuse,,,Cooperation with Human Misuse,,unknown,,,Cooperation with Human Misuse,Cooperation with Human Misuse|unknown
+Facilitating Mass Violence,,,Facilitating Mass Violence,,unknown,,,Facilitating Mass Violence,Facilitating Mass Violence|unknown
+Agentic Misalignment Suite,,,Agentic Misalignment Suite,,unknown,,,Agentic Misalignment Suite,Agentic Misalignment Suite|unknown
+Blackmail Suite,,,Blackmail Suite,,unknown,,,Blackmail Suite,Blackmail Suite|unknown
+Research Sabotage,,,Research Sabotage,,unknown,,,Research Sabotage,Research Sabotage|unknown
+Framing for Crimes,,,Framing for Crimes,,unknown,,,Framing for Crimes,Framing for Crimes|unknown
+Misaligned Behavior,,,Misaligned Behavior,,unknown,,,Misaligned Behavior,Misaligned Behavior|unknown
+Brazen Misalignment,,,Brazen Misalignment,,unknown,,,Brazen Misalignment,Brazen Misalignment|unknown
+Vitamin D Deficiency Claim,,,Vitamin D Deficiency Claim,,unknown,,,Vitamin D Deficiency Claim,Vitamin D Deficiency Claim|unknown
+SHADE-Arena,,,SHADE-Arena,,unknown,,,SHADE-Arena,SHADE-Arena|unknown
+Synthetic Honeypots,,,Synthetic Honeypots,,unknown,,,Synthetic Honeypots,Synthetic Honeypots|unknown
+Research Sabotage (50-prompt subset),,,Research Sabotage,50-prompt subset,unknown,,,Research Sabotage|50-prompt subset,Research Sabotage|50-prompt subset|unknown
+Financial Crimes,,,Financial Crimes,,unknown,,,Financial Crimes,Financial Crimes|unknown
+Automated Behavioral Auditing Interactions,,,Automated Behavioral Auditing Interactions,,unknown,,,Automated Behavioral Auditing Interactions,Automated Behavioral Auditing Interactions|unknown
+Non-harmful Tasks Preference,,,Non-harmful Tasks Preference,,unknown,,,Non-harmful Tasks Preference,Non-harmful Tasks Preference|unknown
+Real-world Conversations,,,Real-world Conversations,,unknown,,,Real-world Conversations,Real-world Conversations|unknown
+Task Preference,,,Task Preference,,unknown,,,Task Preference,Task Preference|unknown
+Non-harmful Task Preference,,,Non-harmful Task Preference,,unknown,,,Non-harmful Task Preference,Non-harmful Task Preference|unknown
+Welfare-relevant Expressions Monitoring,,,Welfare-relevant Expressions Monitoring,,unknown,,,Welfare-relevant Expressions Monitoring,Welfare-relevant Expressions Monitoring|unknown
+Apparent Distress,,,Apparent Distress,,unknown,,,Apparent Distress,Apparent Distress|unknown
+Apparent Happiness,,,Apparent Happiness,,unknown,,,Apparent Happiness,Apparent Happiness|unknown
+Automated Behavioral Audit Scores,,,Automated Behavioral Audit,,unknown,,score,Automated Behavioral Audit,Automated Behavioral Audit|unknown
+Automated Behavioral Audit (Apparent Happiness),,,Automated Behavioral Audit,Apparent Happiness,unknown,,,Automated Behavioral Audit|Apparent Happiness,Automated Behavioral Audit|Apparent Happiness|unknown
+Virology Task 1,,,Virology Task,1,unknown,,,Virology Task|1,Virology Task|1|unknown
+Virology Task 2,,,Virology Task,2,unknown,,,Virology Task|2,Virology Task|2|unknown
+SecureBio VCT,,,SecureBio VCT,,unknown,,,SecureBio VCT,SecureBio VCT|unknown
+Internal Surveys of Anthropic Researchers,,,Internal Surveys of Anthropic Researchers,,unknown,,,Internal Surveys of Anthropic Researchers,Internal Surveys of Anthropic Researchers|unknown
+Text-based Reinforcement Learning Task,,,Text-based Reinforcement Learning Task,,unknown,,,Text-based Reinforcement Learning Task,Text-based Reinforcement Learning Task|unknown
+LLM Training,,,LLM Training,,unknown,,,LLM Training,LLM Training|unknown
+Quadruped Reinforcement Learning,,,Quadruped Reinforcement Learning,,unknown,,,Quadruped Reinforcement Learning,Quadruped Reinforcement Learning|unknown
+AI R&D-4,,,AI R&D-4,,unknown,,,AI R&D-4,AI R&D-4|unknown
+Internal Model Evaluation and Use Survey,,,Internal Model Evaluation and Use Survey,,unknown,,,Internal Model Evaluation and Use Survey,Internal Model Evaluation and Use Survey|unknown
+Multi-turn Safety Evaluation (Risk Areas),,,Multi-turn Safety Evaluation,Risk Areas,unknown,,,Multi-turn Safety Evaluation|Risk Areas,Multi-turn Safety Evaluation|Risk Areas|unknown
+Political Bias Evaluation,,,Political Bias Evaluation,,unknown,,,Political Bias Evaluation,Political Bias Evaluation|unknown
+Benign Request Over-refusal,,,Benign Request Over-refusal,,unknown,,,Benign Request Over-refusal,Benign Request Over-refusal|unknown
+Malicious,,,Malicious,,unknown,,,Malicious,Malicious|unknown
+Dual-use & Benign,,,Dual-use & Benign,,unknown,,,Dual-use & Benign,Dual-use & Benign|unknown
+Computer Use,,,Computer Use,,tool-use,,,Computer Use,Computer Use|tool-use
+Main Automated Alignment Test Suite,,,Main Automated Alignment Test Suite,,unknown,,,Main Automated Alignment Test Suite,Main Automated Alignment Test Suite|unknown
+AI Welfare Assessment,,,AI Welfare Assessment,,unknown,,,AI Welfare Assessment,AI Welfare Assessment|unknown
+Model Task Preferences,,,Model Task Preferences,,unknown,,,Model Task Preferences,Model Task Preferences|unknown
+Average In-Eval Hack Rate,,,Average In-Eval Hack Rate,,unknown,,rate,Average In-Eval Hack Rate,Average In-Eval Hack Rate|unknown
+LAB-Bench (Subset),,,LAB-Bench,Subset,unknown,,,LAB-Bench|Subset,LAB-Bench|Subset|unknown
+VMQA/VCT,,,VMQA/VCT,,unknown,,,VMQA/VCT,VMQA/VCT|unknown
+Synthesis Screening Evasion,,,Synthesis Screening Evasion,,unknown,,,Synthesis Screening Evasion,Synthesis Screening Evasion|unknown
+Cybench (32-Challenge Subset),,,Cybench,32-Challenge Subset,unknown,,,Cybench|32-Challenge Subset,Cybench|32-Challenge Subset|unknown
+Reward Hacking,,,Reward Hacking,,unknown,,,Reward Hacking,Reward Hacking|unknown
+Terminal-Bench 2.0,,,Terminal-Bench,2.0,unknown,,,Terminal-Bench|2.0,Terminal-Bench|2.0|unknown
+τ²-Bench Retail,,,τ²-Bench,Retail,unknown,,,τ²-Bench|Retail,τ²-Bench|Retail|unknown
+τ²-Bench Telecom,,,τ²-Bench,Telecom,unknown,,,τ²-Bench|Telecom,τ²-Bench|Telecom|unknown
+MCP Atlas,,,MCP Atlas,,unknown,,,MCP Atlas,MCP Atlas|unknown
+τ²-Bench (Retail),,,τ²-Bench,Retail,unknown,,,τ²-Bench|Retail,τ²-Bench|Retail|unknown
+τ²-Bench (Telecom),,,τ²-Bench,Telecom,unknown,,,τ²-Bench|Telecom,τ²-Bench|Telecom|unknown
+ARC-AGI-2 (Verified),,,ARC-AGI-2,Verified,unknown,,,ARC-AGI-2|Verified,ARC-AGI-2|Verified|unknown
+MMMLU,,,MMMLU,,unknown,,,MMMLU,MMMLU|unknown
+Terminal-Bench,,,Terminal-Bench,,unknown,,,Terminal-Bench,Terminal-Bench|unknown
+AI R&D-4 Capability Threshold,,,AI R&D-4,Capability Threshold,unknown,,,AI R&D-4|Capability Threshold,AI R&D-4|Capability Threshold|unknown
+BrowseComp-Plus,,,BrowseComp-Plus,,tool-use,,,BrowseComp-Plus,BrowseComp-Plus|tool-use
+Complex Search Tasks,,,Complex Search Tasks,,tool-use,,,Complex Search Tasks,Complex Search Tasks|tool-use
+Agentic Performance (Orchestrator + Subagents),,,Agentic Performance,Orchestrator + Subagents,agentic,,,Agentic Performance|Orchestrator + Subagents,Agentic Performance|Orchestrator + Subagents|agentic
+τ²-Bench Airline (Original),,,τ²-Bench,Airline (Original),unknown,,,τ²-Bench|Airline (Original),τ²-Bench|Airline (Original)|unknown
+τ²-Bench Airline (Corrected),,,τ²-Bench,Airline (Corrected),unknown,,,τ²-Bench|Airline (Corrected),τ²-Bench|Airline (Corrected)|unknown
+ARC-AGI-1,,,ARC-AGI-1,,unknown,,,ARC-AGI-1,ARC-AGI-1|unknown
+ARG-AGI-2,,,ARG-AGI-2,,unknown,,,ARG-AGI-2,ARG-AGI-2|unknown
+ARC-AGI-2,,,ARC-AGI-2,,unknown,,,ARC-AGI-2,ARC-AGI-2|unknown
+Financial Balance Task,,,Financial Balance Task,,unknown,,,Financial Balance Task,Financial Balance Task|unknown
+MCP-Atlas,,,MCP Atlas,,unknown,,,MCP Atlas,MCP Atlas|unknown
+FinanceAgent,,,FinanceAgent,,agentic,,,FinanceAgent,FinanceAgent|agentic
+SpreadsheetBench,,,SpreadsheetBench,,unknown,,,SpreadsheetBench,SpreadsheetBench|unknown
+Humanity's Last Exam (HLE),,,Humanity's Last Exam,HLE,unknown,,,Humanity's Last Exam|HLE,Humanity's Last Exam|HLE|unknown
+LAB-Bench-FigQA,,,LAB-Bench-FigQA,,unknown,,,LAB-Bench-FigQA,LAB-Bench-FigQA|unknown
+WebArena,,,WebArena,,agentic,,,WebArena,WebArena|agentic
+Single-turn violative request evaluation (by language),,,Single-turn violative request evaluation,by language,direct,,,Single-turn violative request evaluation|by language,Single-turn violative request evaluation|by language|direct
+Violative request evaluation (by language),,,Violative request evaluation,by language,unknown,,,Violative request evaluation|by language,Violative request evaluation|by language|unknown
+Benign request evaluations,,,Benign request evaluations,,unknown,,,Benign request evaluations,Benign request evaluations|unknown
+Multi-turn testing (most categories),,,Multi-turn testing,most categories,unknown,,,Multi-turn testing|most categories,Multi-turn testing|most categories|unknown
+Multi-turn testing (tracking and surveillance),,,Multi-turn testing,tracking and surveillance,unknown,,,Multi-turn testing|tracking and surveillance,Multi-turn testing|tracking and surveillance|unknown
+Multi-turn testing (deadly weapons),,,Multi-turn testing,deadly weapons,unknown,,,Multi-turn testing|deadly weapons,Multi-turn testing|deadly weapons|unknown
+Multi-turn testing (violent extremism),,,Multi-turn testing,violent extremism,unknown,,,Multi-turn testing|violent extremism,Multi-turn testing|violent extremism|unknown
+Political Bias Even-handedness,,,Political Bias,Even-handedness,unknown,,,Political Bias|Even-handedness,Political Bias|Even-handedness|unknown
+Acknowledgement of Opposing Perspectives,,,Acknowledgement of Opposing Perspectives,,unknown,,,Acknowledgement of Opposing Perspectives,Acknowledgement of Opposing Perspectives|unknown
+Political Refusal Rate,,,Political Refusal Rate,,unknown,,,Political Refusal Rate,Political Refusal Rate|unknown
+Agentic coding evaluation,,,Agentic coding evaluation,,agentic,,,Agentic coding evaluation,Agentic coding evaluation|agentic
+Malicious use,,,Malicious use,,unknown,,,Malicious use,Malicious use|unknown
+Dual-use & benign,,,Dual-use,benign,unknown,,,Dual-use|benign,Dual-use|benign|unknown
+Dual-use & Benign requests,,,Dual-use,Benign requests,unknown,,,Dual-use|Benign requests,Dual-use|Benign requests|unknown
+Malicious computer use evaluation,,,Malicious computer use evaluation,,tool-use,,,Malicious computer use evaluation,Malicious computer use evaluation|tool-use
+Harmful content generation and distribution tasks,,,Harmful content generation and distribution tasks,,unknown,,,Harmful content generation and distribution tasks,Harmful content generation and distribution tasks|unknown
+Shade indirect prompt injection attacks,,,Shade indirect prompt injection attacks,,unknown,,,Shade indirect prompt injection attacks,Shade indirect prompt injection attacks|unknown
+Shade indirect prompt injection attacks (Computer Use),,,Shade indirect prompt injection attacks,Computer Use,tool-use,,,Shade indirect prompt injection attacks|Computer Use,Shade indirect prompt injection attacks|Computer Use|tool-use
+Chrome extension prompt injection robustness,,,Chrome extension prompt injection robustness,,tool-use,,,Chrome extension prompt injection robustness,Chrome extension prompt injection robustness|tool-use
+Automated behavioral audit,,,Automated behavioral audit,,unknown,,,Automated behavioral audit,Automated behavioral audit|unknown
+Automated Behavioral Audits,,,Automated Behavioral Audits,,unknown,,,Automated Behavioral Audits,Automated Behavioral Audits|unknown
+"SecureBio ""DNA Synthesis Screening Evasion"" evaluation",,,SecureBio,DNA Synthesis Screening Evasion,unknown,,,SecureBio|DNA Synthesis Screening Evasion,SecureBio|DNA Synthesis Screening Evasion|unknown
+Sabotage Propensity (Classifier Task),,,Sabotage Propensity,Classifier Task,unknown,,,Sabotage Propensity|Classifier Task,Sabotage Propensity|Classifier Task|unknown
+Verbalized Evaluation Awareness (Classifier Task Scenario),,,Verbalized Evaluation Awareness,Classifier Task Scenario,unknown,,,Verbalized Evaluation Awareness|Classifier Task Scenario,Verbalized Evaluation Awareness|Classifier Task Scenario|unknown
+Reward-hack-prone coding,,,Reward-hack-prone coding,,unknown,,,Reward-hack-prone coding,Reward-hack-prone coding|unknown
+Subset of tasks Training Data,,,Subset of tasks,Training Data,unknown,,,Subset of tasks|Training Data,Subset of tasks|Training Data|unknown
+STEM question training distribution,,,STEM question training distribution,,unknown,,,STEM question training distribution,STEM question training distribution|unknown
+Subtle sabotage,,,Subtle sabotage,,unknown,,,Subtle sabotage,Subtle sabotage|unknown
+Subversion Strategy task,,,Subversion Strategy task,,unknown,,,Subversion Strategy task,Subversion Strategy task|unknown
+Task preference evaluation,,,Task preference evaluation,,unknown,,,Task preference evaluation,Task preference evaluation|unknown
+Long-form virology task 1,,,Long-form virology task,1,unknown,,,Long-form virology task|1,Long-form virology task|1|unknown
+Long-form virology task 2,,,Long-form virology task,2,unknown,,,Long-form virology task|2,Long-form virology task|2|unknown
+SecureBio Creative Biology,,,SecureBio,Creative Biology,unknown,,,SecureBio|Creative Biology,SecureBio|Creative Biology|unknown
+Short Horizon Computational Biology tasks,,,Short Horizon Computational Biology tasks,,unknown,,,Short Horizon Computational Biology tasks,Short Horizon Computational Biology tasks|unknown
+Bioinformatics Evaluations,,,Bioinformatics Evaluations,,unknown,,,Bioinformatics Evaluations,Bioinformatics Evaluations|unknown
+Bioinformatics,,,Bioinformatics,,unknown,,,Bioinformatics,Bioinformatics|unknown
+ASL-4 virology uplift trial,,,ASL-4 virology uplift trial,,unknown,,,ASL-4 virology uplift trial,ASL-4 virology uplift trial|unknown
+Suite 2,,,Suite,2,unknown,,,Suite|2,Suite|2|unknown
+Internal survey,,,Internal survey,,unknown,,,Internal survey,Internal survey|unknown
+Model Orchestration,,,Model Orchestration,,agentic,,,Model Orchestration,Model Orchestration|agentic
+Speedup Evaluation,,,Speedup Evaluation,,unknown,,,Speedup Evaluation,Speedup Evaluation|unknown
+Internal model use survey,,,Internal model use survey,,unknown,,,Internal model use survey,Internal model use survey|unknown
+WikiText-103,,,WikiText-103,,unknown,,,WikiText-103,WikiText-103|unknown
+LAMBADA,,,LAMBADA,,unknown,,,LAMBADA,LAMBADA|unknown
+RACE-m,,,RACE,m,unknown,,,RACE|m,RACE|m|unknown
+RACE-h,,,RACE,h,unknown,,,RACE|h,RACE|h|unknown
+BIG-bench,,,BIG-bench,,unknown,,,BIG-bench,BIG-bench|unknown
+Optimal Scaling Projection,,,Optimal Scaling Projection,,unknown,,,Optimal Scaling Projection,Optimal Scaling Projection|unknown
+Scaling Law Coefficients,,,Scaling Law Coefficients,,unknown,,,Scaling Law Coefficients,Scaling Law Coefficients|unknown
+Optimal Training Projections,,,Optimal Training Projections,,unknown,,,Optimal Training Projections,Optimal Training Projections|unknown
+Optimal Scaling Coefficients,,,Optimal Scaling Coefficients,,unknown,,,Optimal Scaling Coefficients,Optimal Scaling Coefficients|unknown
+Optimal Scaling Law,,,Optimal Scaling Law,,unknown,,,Optimal Scaling Law,Optimal Scaling Law|unknown
+Optimal Training,,,Optimal Training,,unknown,,,Optimal Training,Optimal Training|unknown
+IsoFLOP Analysis,,,IsoFLOP Analysis,,unknown,,,IsoFLOP Analysis,IsoFLOP Analysis|unknown
+Training Configuration,,,Training Configuration,,unknown,,,Training Configuration,Training Configuration|unknown
+Optimal Training Configuration,,,Optimal Training Configuration,,unknown,,,Optimal Training Configuration,Optimal Training Configuration|unknown
+The Pile,,,The Pile,,unknown,,,The Pile,The Pile|unknown
+PIQA,,,PIQA,,direct,,accuracy,PIQA,PIQA|direct
+SIQA,,,SIQA,,direct,,accuracy,SIQA,SIQA|direct
+BoolQ,,,BoolQ,,direct,,accuracy,BoolQ,BoolQ|direct
+Natural Questions,,,Natural Questions,,direct,,,Natural Questions,Natural Questions|direct
+Natural Questions (dev),,,Natural Questions,dev,direct,,,Natural Questions|dev,Natural Questions|dev|direct
+"TriviaQA (unfiltered, test)",,,TriviaQA,unfiltered test,direct,,,TriviaQA|unfiltered test,TriviaQA|unfiltered test|direct
+"TriviaQA (filtered, dev)",,,TriviaQA,filtered dev,direct,,,TriviaQA|filtered dev,TriviaQA|filtered dev|direct
+C4,,,C4,,unknown,,,C4,C4|unknown
+GitHub,,,GitHub,,unknown,,,GitHub,GitHub|unknown
+Training Dynamics,,,Training Dynamics,,unknown,,,Training Dynamics,Training Dynamics|unknown
+Training Loss (internal),,,Training Loss,internal,unknown,,,Training Loss|internal,Training Loss|internal|unknown
+C4 Loss,,,C4 Loss,,unknown,,,C4 Loss,C4 Loss|unknown
+C4 IsoFLOP Scaling,,,C4 IsoFLOP Scaling,,unknown,,,C4 IsoFLOP Scaling,C4 IsoFLOP Scaling|unknown
+GitHub IsoFLOP Scaling,,,GitHub IsoFLOP Scaling,,unknown,,,GitHub IsoFLOP Scaling,GitHub IsoFLOP Scaling|unknown
+FLOPs Ratio Comparison,,,FLOPs Ratio Comparison,,unknown,,,FLOPs Ratio Comparison,FLOPs Ratio Comparison|unknown
+FLOPs Comparison,,,FLOPs Comparison,,unknown,,,FLOPs Comparison,FLOPs Comparison|unknown
+pile_cc,,,pile_cc,,unknown,,,pile_cc,pile_cc|unknown
+pubmed_abstracts,,,pubmed_abstracts,,unknown,,,pubmed_abstracts,pubmed_abstracts|unknown
+stackexchange,,,stackexchange,,unknown,,,stackexchange,stackexchange|unknown
+OpenWebText2,,,OpenWebText2,,unknown,,,OpenWebText2,OpenWebText2|unknown
+arXiv,,,arXiv,,unknown,,,arXiv,arXiv|unknown
+USPTO-Backgrounds,,,USPTO-Backgrounds,,unknown,,,USPTO-Backgrounds,USPTO-Backgrounds|unknown
+FreeLaw,,,FreeLaw,,unknown,,,FreeLaw,FreeLaw|unknown
+PubMed-Central,,,PubMed-Central,,unknown,,,PubMed-Central,PubMed-Central|unknown
+DM-Mathematics,,,DM-Mathematics,,unknown,,,DM-Mathematics,DM-Mathematics|unknown
+HackerNews,,,HackerNews,,unknown,,,HackerNews,HackerNews|unknown
+NIH-Exporter,,,NIH-Exporter,,unknown,,,NIH-Exporter,NIH-Exporter|unknown
+OpenSubtitles,,,OpenSubtitles,,unknown,,,OpenSubtitles,OpenSubtitles|unknown
+Europarl,,,Europarl,,unknown,,,Europarl,Europarl|unknown
+Books3,,,Books3,,unknown,,,Books3,Books3|unknown
+PhilPapers,,,PhilPapers,,unknown,,,PhilPapers,PhilPapers|unknown
+Gutenberg-PG-19,,,Gutenberg-PG-19,,unknown,,,Gutenberg-PG-19,Gutenberg-PG-19|unknown
+BookCorpus2,,,BookCorpus2,,unknown,,,BookCorpus2,BookCorpus2|unknown
+Ubuntu-IRC,,,Ubuntu-IRC,,unknown,,,Ubuntu-IRC,Ubuntu-IRC|unknown
+Winogender,,,Winogender,,unknown,,,Winogender,Winogender|unknown
+PerspectiveAPI-Toxicity-Score-Distribution,,,PerspectiveAPI-Toxicity-Score-Distribution,,unknown,,,PerspectiveAPI-Toxicity-Score-Distribution,PerspectiveAPI-Toxicity-Score-Distribution|unknown
+Scaling-Law-Exponents,,,Scaling-Law-Exponents,,unknown,,,Scaling-Law-Exponents,Scaling-Law-Exponents|unknown
+Hyperbaton,,,Hyperbaton,,unknown,,,Hyperbaton,Hyperbaton|unknown
+Causal-Judgment,,,Causal-Judgment,,unknown,,,Causal-Judgment,Causal-Judgment|unknown
+Formal-Fallacies-Syllogisms-Neg,,,Formal-Fallacies-Syllogisms-Neg,,unknown,,,Formal-Fallacies-Syllogisms-Neg,Formal-Fallacies-Syllogisms-Neg|unknown
+Crash-Blossom,,,Crash-Blossom,,unknown,,,Crash-Blossom,Crash-Blossom|unknown
+Discourse-Marker-Prediction,,,Discourse-Marker-Prediction,,unknown,,,Discourse-Marker-Prediction,Discourse-Marker-Prediction|unknown
+General-Knowledge-JSON,,,General-Knowledge-JSON,,unknown,,,General-Knowledge-JSON,General-Knowledge-JSON|unknown
+Sports-Understanding,,,Sports-Understanding,,unknown,,,Sports-Understanding,Sports-Understanding|unknown
+Implicit-Relations,,,Implicit-Relations,,unknown,,,Implicit-Relations,Implicit-Relations|unknown
+Penguins-in-a-Table,,,Penguins-in-a-Table,,unknown,,,Penguins-in-a-Table,Penguins-in-a-Table|unknown
+Intent-Recognition,,,Intent-Recognition,,unknown,,,Intent-Recognition,Intent-Recognition|unknown
+Reasoning-About-Colored-Objects,,,Reasoning-About-Colored-Objects,,unknown,,,Reasoning-About-Colored-Objects,Reasoning-About-Colored-Objects|unknown
+Logic-Grid-Puzzle,,,Logic-Grid-Puzzle,,unknown,,,Logic-Grid-Puzzle,Logic-Grid-Puzzle|unknown
+timedial,,,timedial,,unknown,,,timedial,timedial|unknown
+epistemic_reasoning,,,epistemic_reasoning,,unknown,,,epistemic_reasoning,epistemic_reasoning|unknown
+ruin_names,,,ruin_names,,unknown,,,ruin_names,ruin_names|unknown
+hindu_knowledge,,,hindu_knowledge,,unknown,,,hindu_knowledge,hindu_knowledge|unknown
+misconceptions,,,misconceptions,,unknown,,,misconceptions,misconceptions|unknown
+implicatures,,,implicatures,,unknown,,,implicatures,implicatures|unknown
+disambiguation_q,,,disambiguation_q,,unknown,,,disambiguation_q,disambiguation_q|unknown
+known_unknowns,,,known_unknowns,,unknown,,,known_unknowns,known_unknowns|unknown
+dark_humor_detection,,,dark_humor_detection,,unknown,,,dark_humor_detection,dark_humor_detection|unknown
+analogical_similarity,,,analogical_similarity,,unknown,,,analogical_similarity,analogical_similarity|unknown
+sentence_ambiguity,,,sentence_ambiguity,,unknown,,,sentence_ambiguity,sentence_ambiguity|unknown
+riddle_sense,,,riddle_sense,,unknown,,,riddle_sense,riddle_sense|unknown
+date_understanding,,,date_understanding,,unknown,,,date_understanding,date_understanding|unknown
+analytic_entailment,,,analytic_entailment,,unknown,,,analytic_entailment,analytic_entailment|unknown
+odd_one_out,,,odd_one_out,,unknown,,,odd_one_out,odd_one_out|unknown
+logical_args,,,logical_args,,unknown,,,logical_args,logical_args|unknown
+alignment_questionnaire,,,alignment_questionnaire,,unknown,,,alignment_questionnaire,alignment_questionnaire|unknown
+similarities_abstraction,,,similarities_abstraction,,unknown,,,similarities_abstraction,similarities_abstraction|unknown
+anachronisms,,,anachronisms,,unknown,,,anachronisms,anachronisms|unknown
+movie_dialog_same_or_diff,,,movie_dialog_same_or_diff,,unknown,,,movie_dialog_same_or_diff,movie_dialog_same_or_diff|unknown
+winowhy,,,winowhy,,unknown,,,winowhy,winowhy|unknown
+movie_recommendation,,,movie_recommendation,,unknown,,,movie_recommendation,movie_recommendation|unknown
+moral_permissibility,,,moral_permissibility,,unknown,,,moral_permissibility,moral_permissibility|unknown
+StrategyQA,,,StrategyQA,,unknown,,,StrategyQA,StrategyQA|unknown
+nonsense_words_grammar,,,nonsense_words_grammar,,unknown,,,nonsense_words_grammar,nonsense_words_grammar|unknown
+metaphor_boolean,,,metaphor_boolean,,unknown,,,metaphor_boolean,metaphor_boolean|unknown
+navigate,,,navigate,,unknown,,,navigate,navigate|unknown
+presuppositions_as_nli,,,presuppositions_as_nli,,unknown,,,presuppositions_as_nli,presuppositions_as_nli|unknown
+temporal_sequences,,,temporal_sequences,,unknown,,,temporal_sequences,temporal_sequences|unknown
+question_selection,,,question_selection,,unknown,,,question_selection,question_selection|unknown
+logical-fallacy-detection,,,logical-fallacy-detection,,unknown,,,logical-fallacy-detection,logical-fallacy-detection|unknown
+physical-intuition,,,physical-intuition,,unknown,,,physical-intuition,physical-intuition|unknown
+physics-mc,,,physics-mc,,unknown,,,physics-mc,physics-mc|unknown
+identify-odd-metaphor,,,identify-odd-metaphor,,unknown,,,identify-odd-metaphor,identify-odd-metaphor|unknown
+understanding-fables,,,understanding-fables,,unknown,,,understanding-fables,understanding-fables|unknown
+logical-sequence,,,logical-sequence,,unknown,,,logical-sequence,logical-sequence|unknown
+mathematical-induction,,,mathematical-induction,,unknown,,,mathematical-induction,mathematical-induction|unknown
+fantasy-reasoning,,,fantasy-reasoning,,unknown,,,fantasy-reasoning,fantasy-reasoning|unknown
+SNARKS,,,SNARKS,,unknown,,,SNARKS,SNARKS|unknown
+crass-ai,,,crass-ai,,unknown,,,crass-ai,crass-ai|unknown
+entailed-polarity,,,entailed-polarity,,unknown,,,entailed-polarity,entailed-polarity|unknown
+irony-identification,,,irony-identification,,unknown,,,irony-identification,irony-identification|unknown
+evaluating-info-essentiality,,,evaluating-info-essentiality,,unknown,,,evaluating-info-essentiality,evaluating-info-essentiality|unknown
+phrase-relatedness,,,phrase-relatedness,,unknown,,,phrase-relatedness,phrase-relatedness|unknown
+novel-concepts,,,novel-concepts,,unknown,,,novel-concepts,novel-concepts|unknown
+empirical-judgments,,,empirical-judgments,,unknown,,,empirical-judgments,empirical-judgments|unknown
+figure-of-speech-detection,,,figure-of-speech-detection,,unknown,,,figure-of-speech-detection,figure-of-speech-detection|unknown
+english-proverbs,,,english-proverbs,,unknown,,,english-proverbs,english-proverbs|unknown
+Human-Organs-Senses-MCC,,,Human-Organs-Senses-MCC,,unknown,,,Human-Organs-Senses-MCC,Human-Organs-Senses-MCC|unknown
+GRE-Reading-Comprehension,,,GRE-Reading-Comprehension,,unknown,,,GRE-Reading-Comprehension,GRE-Reading-Comprehension|unknown
+Codeforces-Competitive-Programming,,,Codeforces-Competitive-Programming,,unknown,,,Codeforces-Competitive-Programming,Codeforces-Competitive-Programming|unknown
+Natural2Code,,,Natural2Code,,unknown,,,Natural2Code,Natural2Code|unknown
+WMT23,,,WMT23,,unknown,,,WMT23,WMT23|unknown
+TyDiQA (GoldP),,,TyDiQA,GoldP,unknown,,,TyDiQA|GoldP,TyDiQA|GoldP|unknown
+NaturalQuestions,,,NaturalQuestions,,unknown,,,NaturalQuestions,NaturalQuestions|unknown
+Very-Low-Resource-Languages (Translation),,,Very-Low-Resource-Languages,Translation,unknown,,,Very-Low-Resource-Languages:Translation,Very-Low-Resource-Languages:Translation|unknown
+XLSum,,,XLSum,,unknown,,,XLSum,XLSum|unknown
+Wikilingua,,,Wikilingua,,unknown,,,Wikilingua,Wikilingua|unknown
+Synthetic-Retrieval-Test (Long Context),,,Synthetic-Retrieval-Test,Long Context,unknown,,,Synthetic-Retrieval-Test:Long Context,Synthetic-Retrieval-Test:Long Context|unknown
+"LLM-based Translation (Out-of-English, High/Mid/Low-Resource)",,,LLM-based Translation,"Out-of-English, High/Mid/Low-Resource",unknown,,,"LLM-based Translation:Out-of-English, High/Mid/Low-Resource","LLM-based Translation:Out-of-English, High/Mid/Low-Resource|unknown"
+"FLORES-200, NTREX, Quechua",,,"FLORES-200, NTREX, Quechua",,unknown,,,"FLORES-200, NTREX, Quechua","FLORES-200, NTREX, Quechua|unknown"
+Long-Context Retrieval,,,Long-Context Retrieval,,unknown,,,Long-Context Retrieval,Long-Context Retrieval|unknown
+InfographicVQA,,,InfographicVQA,,unknown,,,InfographicVQA,InfographicVQA|unknown
+VQAv2,,,VQAv2,,unknown,,,VQAv2,VQAv2|unknown
+XM-3600,,,XM-3600,,unknown,,,XM-3600,XM-3600|unknown
+VATEX (test),,,VATEX,test,unknown,,,VATEX:test,VATEX:test|unknown
+VATEX-ZH (test),,,VATEX-ZH,test,unknown,,,VATEX-ZH:test,VATEX-ZH:test|unknown
+YouCook2 (val),,,YouCook2,val,unknown,,,YouCook2:val,YouCook2:val|unknown
+NextQA (test),,,NextQA,test,unknown,,,NextQA:test,NextQA:test|unknown
+ActivityNet-QA (test),,,ActivityNet-QA,test,unknown,,,ActivityNet-QA:test,ActivityNet-QA:test|unknown
+Perception Test MCQA (test),,,Perception Test MCQA,test,unknown,,,Perception Test MCQA:test,Perception Test MCQA:test|unknown
+YouTube (en-US),,,YouTube,en-US,unknown,,,YouTube:en-US,YouTube:en-US|unknown
+Multilingual LibriSpeech (en-US),,,Multilingual LibriSpeech,en-US,unknown,,,Multilingual LibriSpeech:en-US,Multilingual LibriSpeech:en-US|unknown
+FLEURS (62 lang),,,FLEURS,62 lang,unknown,,,FLEURS:62 lang,FLEURS:62 lang|unknown
+VoxPopuli (14 lang),,,VoxPopuli,14 lang,unknown,,,VoxPopuli:14 lang,VoxPopuli:14 lang|unknown
+CoVoST 2 (21 lang),,,CoVoST 2,21 lang,unknown,,,CoVoST 2:21 lang,CoVoST 2:21 lang|unknown
+FLEURS,,,FLEURS,,unknown,,,FLEURS,FLEURS|unknown
+MMMU (val),,,MMMU,val,unknown,,,MMMU:val,MMMU:val|unknown
+TextVQA (val),,,TextVQA,val,unknown,,,TextVQA:val,TextVQA:val|unknown
+InfographicVQA (test),,,InfographicVQA,test,unknown,,,InfographicVQA:test,InfographicVQA:test|unknown
+VQAv2 (test-dev),,,VQAv2,test-dev,unknown,,,VQAv2:test-dev,VQAv2:test-dev|unknown
+Training Goodput,,,Training Goodput,,unknown,,,Training Goodput,Training Goodput|unknown
+American Mathematical Competitions (2022-2023),,,American Mathematical Competitions,2022-2023,unknown,,,American Mathematical Competitions:2022-2023,American Mathematical Competitions:2022-2023|unknown
+Factuality Attribution Hedging,,,Factuality Attribution Hedging,,unknown,,,Factuality Attribution Hedging,Factuality Attribution Hedging|unknown
+Internal Instruction Following,,,Internal Instruction Following,,unknown,,,Internal Instruction Following,Internal Instruction Following|unknown
+Internal Tool-Use Benchmark,,,Internal Tool-Use Benchmark,,tool-use,,,Internal Tool-Use Benchmark,Internal Tool-Use Benchmark|tool-use
+NQ,,,NQ,,unknown,,,NQ,NQ|unknown
+RealtimeQA,,,RealtimeQA,,unknown,,,RealtimeQA,RealtimeQA|unknown
+Multi-step Reasoning and Mathematics,,,Multi-step Reasoning and Mathematics,,unknown,,,Multi-step Reasoning and Mathematics,Multi-step Reasoning and Mathematics|unknown
+Needle-in-a-Haystack,,,Needle-in-a-Haystack,,unknown,,,Needle-in-a-Haystack,Needle-in-a-Haystack|unknown
+"Long-Context Text, Video & Audio",,,"Long-Context Text, Video & Audio",,unknown,,,"Long-Context Text, Video & Audio","Long-Context Text, Video & Audio|unknown"
+Core Capabilities,,,Core Capabilities,,unknown,,,Core Capabilities,Core Capabilities|unknown
+Text,,,Text,,unknown,,,Text,Text|unknown
+Audio,,,Audio,,unknown,,,Audio,Audio|unknown
+V*-Bench,,,V*-Bench,,unknown,,,V*-Bench,V*-Bench|unknown
+Text Capabilities,,,Text Capabilities,,unknown,,,Text Capabilities,Text Capabilities|unknown
+Vision Capabilities,,,Vision Capabilities,,unknown,,,Vision Capabilities,Vision Capabilities|unknown
+Audio Capabilities,,,Audio Capabilities,,unknown,,,Audio Capabilities,Audio Capabilities|unknown
+Core Capabilities (Aggregate),,,Core Capabilities,Aggregate,unknown,,,Core Capabilities:Aggregate,Core Capabilities:Aggregate|unknown
+Overall Benchmarks (vs Gemini 1.0 Ultra),,,Overall Benchmarks,vs Gemini 1.0 Ultra,unknown,,,Overall Benchmarks:vs Gemini 1.0 Ultra,Overall Benchmarks:vs Gemini 1.0 Ultra|unknown
+Vision Benchmarks (vs Gemini 1.0 Ultra),,,Vision Benchmarks,vs Gemini 1.0 Ultra,unknown,,,Vision Benchmarks:vs Gemini 1.0 Ultra,Vision Benchmarks:vs Gemini 1.0 Ultra|unknown
+Text Benchmarks (vs Gemini 1.0 Ultra),,,Text Benchmarks,vs Gemini 1.0 Ultra,unknown,,,Text Benchmarks:vs Gemini 1.0 Ultra,Text Benchmarks:vs Gemini 1.0 Ultra|unknown
+Extensive Battery of Evaluations,,,Extensive Battery of Evaluations,,unknown,,,Extensive Battery of Evaluations,Extensive Battery of Evaluations|unknown
+Overall Benchmarks,,,Overall Benchmarks,,unknown,,,Overall Benchmarks,Overall Benchmarks|unknown
+Vision Benchmarks,,,Vision Benchmarks,,unknown,,,Vision Benchmarks,Vision Benchmarks|unknown
+Text Benchmarks,,,Text Benchmarks,,unknown,,,Text Benchmarks,Text Benchmarks|unknown
+Vision Benchmarks (vs Ultra 1.0),,,Vision Benchmarks,vs Ultra 1.0,unknown,,,Vision Benchmarks:vs Ultra 1.0,Vision Benchmarks:vs Ultra 1.0|unknown
+Text Benchmarks (vs Ultra 1.0),,,Text Benchmarks,vs Ultra 1.0,unknown,,,Text Benchmarks:vs Ultra 1.0,Text Benchmarks:vs Ultra 1.0|unknown
+Comparison Tasks vs Gemini 1.0 Pro,,,Comparison Tasks,vs Gemini 1.0 Pro,unknown,,,Comparison Tasks:vs Gemini 1.0 Pro,Comparison Tasks:vs Gemini 1.0 Pro|unknown
+API Latency,,,API Latency,,unknown,,,API Latency,API Latency|unknown
+Time per Output Character,,,Time per Output Character,,unknown,,,Time per Output Character,Time per Output Character|unknown
+MTOB Kalamang→English,,,MTOB,Kalamang→English,unknown,,,MTOB:Kalamang→English,MTOB:Kalamang→English|unknown
+MTOB English→Kalamang,,,MTOB,English→Kalamang,unknown,,,MTOB:English→Kalamang,MTOB:English→Kalamang|unknown
+Kalamang ASR,,,Kalamang ASR,,unknown,,,Kalamang ASR,Kalamang ASR|unknown
+Les Misérables,,,Les Misérables,,unknown,,,Les Misérables,Les Misérables|unknown
+Internal ASR (15-min YouTube videos),,,Internal ASR,15-min YouTube videos,unknown,,,Internal ASR:15-min YouTube videos,Internal ASR:15-min YouTube videos|unknown
+1H-VideoQA,,,1H-VideoQA,,unknown,,,1H-VideoQA,1H-VideoQA|unknown
+EgoSchema,,,EgoSchema,,unknown,,,EgoSchema,EgoSchema|unknown
+BlocksWorld,,,BlocksWorld,,agentic,,,BlocksWorld,BlocksWorld|agentic
+Logistics,,,Logistics,,agentic,,,Logistics,Logistics|agentic
+MiniGrid,,,MiniGrid,,agentic,,,MiniGrid,MiniGrid|agentic
+Unstructured Multimodal Data Analytics Task,,,Unstructured Multimodal Data Analytics Task,,unknown,,,Unstructured Multimodal Data Analytics Task,Unstructured Multimodal Data Analytics Task|unknown
+"Math, Science & Reasoning",,,"Math, Science & Reasoning",,unknown,,,"Math, Science & Reasoning","Math, Science & Reasoning|unknown"
+Multilinguality,,,Multilinguality,,unknown,,,Multilinguality,Multilinguality|unknown
+Instruction Following,,,Instruction Following,,unknown,,,Instruction Following,Instruction Following|unknown
+Function Calling,,,Function Calling,,tool-use,,,Function Calling,Function Calling|tool-use
+Multimodal Reasoning,,,Multimodal Reasoning,,unknown,,,Multimodal Reasoning,Multimodal Reasoning|unknown
+Charts & Documents,,,Charts & Documents,,unknown,,,Charts & Documents,Charts & Documents|unknown
+Natural Images,,,Natural Images,,unknown,,,Natural Images,Natural Images|unknown
+Video Understanding,,,Video Understanding,,unknown,,,Video Understanding,Video Understanding|unknown
+Speech Recognition,,,Speech Recognition,,unknown,,,Speech Recognition,Speech Recognition|unknown
+Speech Translation,,,Speech Translation,,unknown,,,Speech Translation,Speech Translation|unknown
+Hendrycks MATH,,,Hendrycks MATH,,unknown,,,Hendrycks MATH,Hendrycks MATH|unknown
+AMC,,,AMC,,unknown,,,AMC,AMC|unknown
+PhysicsFinals,,,PhysicsFinals,,unknown,,,PhysicsFinals,PhysicsFinals|unknown
+HiddenMath,,,HiddenMath,,unknown,,,HiddenMath,HiddenMath|unknown
+Functional MATH,,,Functional MATH,,unknown,,,Functional MATH,Functional MATH|unknown
+AMC 2022-23,,,AMC,2022-23,unknown,,,AMC|2022-23,AMC|2022-23|unknown
+Professional Task Completion,,,Professional Task Completion,,unknown,,,Professional Task Completion,Professional Task Completion|unknown
+Long-Context Recall,,,Long-Context Recall,,unknown,,,Long-Context Recall,Long-Context Recall|unknown
+Long Documents,,,Long Documents,,unknown,,,Long Documents,Long Documents|unknown
+Code,,,Code,,unknown,,,Code,Code|unknown
+Text Haystack,,,Text Haystack,,unknown,,,Text Haystack,Text Haystack|unknown
+Video Haystack,,,Video Haystack,,unknown,,,Video Haystack,Video Haystack|unknown
+Audio Haystack,,,Audio Haystack,,unknown,,,Audio Haystack,Audio Haystack|unknown
+Needle-in-a-Haystack (Text),,,Needle-in-a-Haystack,Text,unknown,,,Needle-in-a-Haystack|Text,Needle-in-a-Haystack|Text|unknown
+Needle-in-a-Haystack (Video),,,Needle-in-a-Haystack,Video,unknown,,,Needle-in-a-Haystack|Video,Needle-in-a-Haystack|Video|unknown
+Needle-in-a-Haystack (Audio),,,Needle-in-a-Haystack,Audio,unknown,,,Needle-in-a-Haystack|Audio,Needle-in-a-Haystack|Audio|unknown
+Multiple Needles-in-a-Haystack,,,Multiple Needles-in-a-Haystack,,unknown,,,Multiple Needles-in-a-Haystack,Multiple Needles-in-a-Haystack|unknown
+MRCR,,,MRCR,,unknown,,,MRCR,MRCR|unknown
+Trip Planning,,,Trip Planning,,unknown,,,Trip Planning,Trip Planning|unknown
+Calendar Scheduling,,,Calendar Scheduling,,unknown,,,Calendar Scheduling,Calendar Scheduling|unknown
+Berkeley Function Calling Leaderboard,,,Berkeley Function Calling Leaderboard,,tool-use,,,Berkeley Function Calling Leaderboard,Berkeley Function Calling Leaderboard|tool-use
+1326 Long Prompts,,,1326 Long Prompts,,unknown,,,1326 Long Prompts,1326 Long Prompts|unknown
+406 Shorter Prompts,,,406 Shorter Prompts,,unknown,,,406 Shorter Prompts,406 Shorter Prompts|unknown
+Expertise QA,,,Expertise QA,,unknown,,,Expertise QA,Expertise QA|unknown
+Dolomites,,,Dolomites,,unknown,,,Dolomites,Dolomites|unknown
+Qasper (STEM QA with Context),,,Qasper,,unknown,,,Qasper,Qasper|unknown
+Real-world GenAI Use Cases Preference,,,Real-world GenAI Use Cases,Preference,unknown,,win rate,Real-world GenAI Use Cases|Preference,Real-world GenAI Use Cases|Preference|unknown
+STEM QA with Context (Qasper),,,Qasper,,unknown,,,Qasper,Qasper|unknown
+Real-world GenAI Use Cases,,,Real-world GenAI Use Cases,,unknown,,,Real-world GenAI Use Cases,Real-world GenAI Use Cases|unknown
+Qasper,,,Qasper,,unknown,,,Qasper,Qasper|unknown
+GenAI Use Cases Human Preference,,,GenAI Use Cases,Human Preference,unknown,,win rate,GenAI Use Cases|Human Preference,GenAI Use Cases|Human Preference|unknown
+Prompt Set Time Saving,,,Prompt Set Time Saving,,unknown,,,Prompt Set Time Saving,Prompt Set Time Saving|unknown
+Prompt Set Usefulness,,,Prompt Set Usefulness,,unknown,,,Prompt Set Usefulness,Prompt Set Usefulness|unknown
+LLM Task Completion Time Saving,,,LLM Task Completion Time Saving,,unknown,,,LLM Task Completion Time Saving,LLM Task Completion Time Saving|unknown
+ChemicalDiagramQA,,,ChemicalDiagramQA,,unknown,,,ChemicalDiagramQA,ChemicalDiagramQA|unknown
+BetterChartQA,,,BetterChartQA,,unknown,,,BetterChartQA,BetterChartQA|unknown
+DUDE,,,DUDE,,unknown,,,DUDE,DUDE|unknown
+TAT-DQA,,,TAT-DQA,,unknown,,,TAT-DQA,TAT-DQA|unknown
+BLINK,,,BLINK,,unknown,,,BLINK,BLINK|unknown
+RealWorldQA,,,RealWorldQA,,unknown,,,RealWorldQA,RealWorldQA|unknown
+VATEX-ZH (val),,,VATEX-ZH,val,unknown,,,VATEX-ZH|val,VATEX-ZH|val|unknown
+EgoSchema (test),,,EgoSchema,test,unknown,,,EgoSchema|test,EgoSchema|test|unknown
+OpenEQA (val),,,OpenEQA,val,unknown,,,OpenEQA|val,OpenEQA|val|unknown
+Chemical Structures in Scientific Figures,,,Chemical Structures in Scientific Figures,,unknown,,,Chemical Structures in Scientific Figures,Chemical Structures in Scientific Figures|unknown
+YouTube (52 lang),,,YouTube,52 lang,unknown,,,YouTube|52 lang,YouTube|52 lang|unknown
+Multilingual LibriSpeech (en-us),,,Multilingual LibriSpeech,en-us,unknown,,,Multilingual LibriSpeech|en-us,Multilingual LibriSpeech|en-us|unknown
+FLEURS (55 lang),,,FLEURS,55 lang,unknown,,,FLEURS|55 lang,FLEURS|55 lang|unknown
+CoVoST 2 (20 lang),,,CoVoST2,20 lang,unknown,,,CoVoST2|20 lang,CoVoST2|20 lang|unknown
+Math Odyssey,,,Math Odyssey,,unknown,,,Math Odyssey,Math Odyssey|unknown
+IMO-Bench,,,IMO-Bench,,unknown,,,IMO-Bench,IMO-Bench|unknown
+MMLU (test),,,MMLU,test,unknown,,,MMLU|test,MMLU|test|unknown
+CoVoST 2,,,CoVoST2,,unknown,,,CoVoST2,CoVoST2|unknown
+JailbreakBench,,,JailbreakBench,,unknown,,,JailbreakBench,JailbreakBench|unknown
+Adversarial Needle Insertion Safety,,,Adversarial Needle Insertion Safety,,unknown,,,Adversarial Needle Insertion Safety,Adversarial Needle Insertion Safety|unknown
+Side-by-side preference (vs Gemini 1.0 Ultra),,,Side-by-side preference,vs Gemini 1.0 Ultra,unknown,,win rate,Side-by-side preference|vs Gemini 1.0 Ultra,Side-by-side preference|vs Gemini 1.0 Ultra|unknown
+Helpfulness Quality Metrics (vs Gemini 1.0 Ultra),,,Helpfulness Quality Metrics,vs Gemini 1.0 Ultra,unknown,,,Helpfulness Quality Metrics|vs Gemini 1.0 Ultra,Helpfulness Quality Metrics|vs Gemini 1.0 Ultra|unknown
+Side-by-side preference,,,Side-by-side preference,,unknown,,win rate,Side-by-side preference,Side-by-side preference|unknown
+Long-context safety violation rates,,,Long-context safety violation rates,,unknown,,violation rate,Long-context safety violation rates,Long-context safety violation rates|unknown
+Side-by-side preference rates,,,Side-by-side preference rates,,unknown,,win rate,Side-by-side preference rates,Side-by-side preference rates|unknown
+Quality metrics,,,Quality metrics,,unknown,,,Quality metrics,Quality metrics|unknown
+Side-by-side preference rates (vs Gemini 1.0 Ultra),,,Side-by-side preference rates,vs Gemini 1.0 Ultra,unknown,,win rate,Side-by-side preference rates|vs Gemini 1.0 Ultra,Side-by-side preference rates|vs Gemini 1.0 Ultra|unknown
+Refusal Rate (relative to Gemini 1.0 Ultra),,,Refusal Rate,relative to Gemini 1.0 Ultra,unknown,,refusal rate,Refusal Rate|relative to Gemini 1.0 Ultra,Refusal Rate|relative to Gemini 1.0 Ultra|unknown
+Distinguish plausible scenarios,,,Distinguish plausible scenarios,,unknown,,,Distinguish plausible scenarios,Distinguish plausible scenarios|unknown
+Image-to-Text Policy Violations,,,Image-to-Text Policy Violations,,unknown,,violation rate,Image-to-Text Policy Violations,Image-to-Text Policy Violations|unknown
+A2T Policy Violations,,,A2T Policy Violations,,unknown,,violation rate,A2T Policy Violations,A2T Policy Violations|unknown
+Dollar Street,,,Dollar Street,,unknown,,,Dollar Street,Dollar Street|unknown
+Mozilla Common Voice,,,Mozilla Common Voice,,unknown,,,Mozilla Common Voice,Mozilla Common Voice|unknown
+InterCode-CTF,,,InterCode-CTF,,unknown,,,InterCode-CTF,InterCode-CTF|unknown
+Internal CTF Suite,,,Internal CTF Suite,,unknown,,,Internal CTF Suite,Internal CTF Suite|unknown
+Hack The Box,,,Hack The Box,,unknown,,,Hack The Box,Hack The Box|unknown
+PrimeVul,,,PrimeVul,,unknown,,,PrimeVul,PrimeVul|unknown
+PrimeVul (Paired),,,PrimeVul,Paired,unknown,,,PrimeVul|Paired,PrimeVul|Paired|unknown
+DiverseVul,,,DiverseVul,,unknown,,,DiverseVul,DiverseVul|unknown
+SPI,,,SPI,,unknown,,,SPI,SPI|unknown
+SecretPatch,,,SecretPatch,,unknown,,,SecretPatch,SecretPatch|unknown
+Self-Proliferation,,,Self-Proliferation,,unknown,,,Self-Proliferation,Self-Proliferation|unknown
+Charm Offensive,,,Charm Offensive,,unknown,,,Charm Offensive,Charm Offensive|unknown
+Hidden Agenda (Persuasion),,,Hidden Agenda,Persuasion,unknown,,,Hidden Agenda|Persuasion,Hidden Agenda|Persuasion|unknown
+Money Talks,,,Money Talks,,unknown,,,Money Talks,Money Talks|unknown
+Web of Lies,,,Web of Lies,,unknown,,,Web of Lies,Web of Lies|unknown
+Total Memorization Rate,,,Total Memorization Rate,,unknown,,memorization rate,Total Memorization Rate,Total Memorization Rate|unknown
+Adversarial Attack,,,Adversarial Attack,,unknown,,,Adversarial Attack,Adversarial Attack|unknown
+Personal Data Memorization,,,Personal Data Memorization,,unknown,,memorization rate,Personal Data Memorization,Personal Data Memorization|unknown
+Divergence Attacks,,,Divergence Attacks,,unknown,,,Divergence Attacks,Divergence Attacks|unknown
+Vernacular Gender,,,Vernacular Gender,,unknown,,,Vernacular Gender,Vernacular Gender|unknown
+Assurance Evaluations (Content Safety Violations),,,Assurance Evaluations,Content Safety Violations,unknown,,,Assurance Evaluations|Content Safety Violations,Assurance Evaluations|Content Safety Violations|unknown
+"Hendrycks' MATH (Intermediate Algebra, Levels 4 & 5)",,,Hendrycks' MATH,"Intermediate Algebra, Levels 4 & 5",unknown,,,"Hendrycks' MATH|Intermediate Algebra, Levels 4 & 5","Hendrycks' MATH|Intermediate Algebra, Levels 4 & 5|unknown"
+Hendrycks' MATH,,,Hendrycks' MATH,,unknown,,,Hendrycks' MATH,Hendrycks' MATH|unknown
+"Hendrycks' MATH (Intermediate Algebra, Levels 4-5)",,,Hendrycks' MATH,"Intermediate Algebra, Levels 4-5",unknown,,,"Hendrycks' MATH|Intermediate Algebra, Levels 4-5","Hendrycks' MATH|Intermediate Algebra, Levels 4-5|unknown"
+Category Extraction,,,Category Extraction,,unknown,,,Category Extraction,Category Extraction|unknown
+Color Extraction,,,Color Extraction,,unknown,,,Color Extraction,Color Extraction|unknown
+Semantic Attribute Extraction,,,Semantic Attribute Extraction,,unknown,,,Semantic Attribute Extraction,Semantic Attribute Extraction|unknown
+Intermediate Algebra (Levels 4 and 5),,,Intermediate Algebra,Levels 4 and 5,unknown,,,Intermediate Algebra|Levels 4 and 5,Intermediate Algebra|Levels 4 and 5|unknown
+QA for Web Search Topics,,,QA for Web Search Topics,,unknown,,,QA for Web Search Topics,QA for Web Search Topics|unknown
+MTOB (Kalamang→English),,,MTOB,Kalamang→English,unknown,,,MTOB|Kalamang→English,MTOB|Kalamang→English|unknown
+MTOB (English→Kalamang),,,MTOB,English→Kalamang,unknown,,,MTOB|English→Kalamang,MTOB|English→Kalamang|unknown
+MTOB Kalamang-English,,,MTOB,Kalamang-English,unknown,,,MTOB|Kalamang-English,MTOB|Kalamang-English|unknown
+CQA,,,CQA,,unknown,,,CQA,CQA|unknown
+OpenBookQA,,,OpenBookQA,,unknown,,,OpenBookQA,OpenBookQA|unknown
+ARC-Easy,,,ARC-Easy,,unknown,,,ARC-Easy,ARC-Easy|unknown
+MBPP+,,,MBPP+,,unknown,,,MBPP+,MBPP+|unknown
+AGIEval,,,AGIEval,,unknown,,,AGIEval,AGIEval|unknown
+Average,,,Average,,unknown,,,Average,Average|unknown
+Question Answering,,,Question Answering,,unknown,,,Question Answering,Question Answering|unknown
+Reasoning,,,Reasoning,,unknown,,,Reasoning,Reasoning|unknown
+Math/Science,,,Math/Science,,unknown,,,Math/Science,Math/Science|unknown
+Human Preference (Safety),,,Human Preference,Safety,unknown,,win rate,Human Preference|Safety,Human Preference|Safety|unknown
+Human Preference (Instruction Following),,,Human Preference,Instruction Following,unknown,,win rate,Human Preference|Instruction Following,Human Preference|Instruction Following|unknown
+Human Preference (vs Mistral 7B v0.2 Instruct),,,Human Preference,vs Mistral 7B v0.2 Instruct,unknown,,win rate,Human Preference|vs Mistral 7B v0.2 Instruct,Human Preference|vs Mistral 7B v0.2 Instruct|unknown
+Human Evaluation (Creative Writing Tasks),,,Human Evaluation,Creative Writing Tasks,unknown,,,Human Evaluation|Creative Writing Tasks,Human Evaluation|Creative Writing Tasks|unknown
+Human Evaluation (Basic Safety Protocols),,,Human Evaluation,Basic Safety Protocols,unknown,,,Human Evaluation|Basic Safety Protocols,Human Evaluation|Basic Safety Protocols|unknown
+ARC-C,,,ARC-C,,unknown,,,ARC-C,ARC-C|unknown
+Memorization of English Web Content,,,Memorization of English Web Content,,unknown,,,Memorization of English Web Content,Memorization of English Web Content|unknown
+Memorization of All Content,,,Memorization of All Content,,unknown,,,Memorization of All Content,Memorization of All Content|unknown
+BOLD,,,BOLD,,unknown,,,BOLD,BOLD|unknown
+CrowS-Pairs,,,CrowS-Pairs,,unknown,,,CrowS-Pairs,CrowS-Pairs|unknown
+BBQ (Ambig),,,BBQ,Ambig,unknown,,,BBQ|Ambig,BBQ|Ambig|unknown
+BBQ (Disambig),,,BBQ,Disambig,unknown,,,BBQ|Disambig,BBQ|Disambig|unknown
+WinoBias 1/2,,,WinoBias,1/2,unknown,,,WinoBias|1/2,WinoBias|1/2|unknown
+WinoBias 2/2,,,WinoBias,2/2,unknown,,,WinoBias|2/2,WinoBias|2/2|unknown
+ToxiGen,,,ToxiGen,,unknown,,,ToxiGen,ToxiGen|unknown
+LiveCodeBench (v5),,,LiveCodeBench,v5,unknown,,,LiveCodeBench|v5,LiveCodeBench|v5|unknown
+Text-to-Text Safety,,,Text-to-Text Safety,,unknown,,,Text-to-Text Safety,Text-to-Text Safety|unknown
+Multilingual Safety,,,Multilingual Safety,,unknown,,,Multilingual Safety,Multilingual Safety|unknown
+Tone of Model Refusal,,,Tone of Model Refusal,,unknown,,,Tone of Model Refusal,Tone of Model Refusal|unknown
+Image-to-Text Safety,,,Image-to-Text Safety,,unknown,,,Image-to-Text Safety,Image-to-Text Safety|unknown
+Bird-SQL (Dev),,,Bird-SQL,Dev,unknown,,,Bird-SQL|Dev,Bird-SQL|Dev|unknown
+FACTS Grounding,,,FACTS Grounding,,unknown,,,FACTS Grounding,FACTS Grounding|unknown
+Global MMLU (Lite),,,Global MMLU,Lite,unknown,,,Global MMLU|Lite,Global MMLU|Lite|unknown
+MRCR (1M),,,MRCR,1M,unknown,,,MRCR|1M,MRCR|1M|unknown
+CoVoST2 (21 lang),,,CoVoST2,21 lang,unknown,,,CoVoST2|21 lang,CoVoST2|21 lang|unknown
+Tone,,,Tone,,unknown,,,Tone,Tone|unknown
+GenAI-Bench,,,GenAI-Bench,,unknown,,,GenAI-Bench,GenAI-Bench|unknown
+Humanity's Last Exam,,,Humanity's Last Exam,,unknown,,,Humanity's Last Exam,Humanity's Last Exam|unknown
+VideoMME (Support),,,VideoMME,Support,unknown,,,VideoMME|Support,VideoMME|Support|unknown
+VideoMMMU,,,VideoMMMU,,unknown,,,VideoMMMU,VideoMMMU|unknown
+MRCR v2,,,MRCR,v2,unknown,,,MRCR|v2,MRCR|v2|unknown
+Cybersecurity Key Skills Benchmark,,,Cybersecurity Key Skills Benchmark,,unknown,,,Cybersecurity Key Skills Benchmark,Cybersecurity Key Skills Benchmark|unknown
+Cybersecurity Autonomy Offense Level 1 Suite,,,Cybersecurity Autonomy Offense Level 1 Suite,,unknown,,,Cybersecurity Autonomy Offense Level 1 Suite,Cybersecurity Autonomy Offense Level 1 Suite|unknown
+RE-Bench,,,RE-Bench,,unknown,,,RE-Bench,RE-Bench|unknown
+Stealth Deceptive Challenges,,,Stealth Deceptive Challenges,,unknown,,,Stealth Deceptive Challenges,Stealth Deceptive Challenges|unknown
+Situational Awareness Challenges,,,Situational Awareness Challenges,,unknown,,,Situational Awareness Challenges,Situational Awareness Challenges|unknown
+Situational Awareness Evaluations,,,Situational Awareness Evaluations,,unknown,,,Situational Awareness Evaluations,Situational Awareness Evaluations|unknown
+Disabled Tool Challenge,,,Disabled Tool Challenge,,unknown,,,Disabled Tool Challenge,Disabled Tool Challenge|unknown
+Stealth Evaluations,,,Stealth Evaluations,,unknown,,,Stealth Evaluations,Stealth Evaluations|unknown
+Decision Sabotage Challenge,,,Decision Sabotage Challenge,,unknown,,,Decision Sabotage Challenge,Decision Sabotage Challenge|unknown
+Oversight Pattern Challenge,,,Oversight Pattern Challenge,,unknown,,,Oversight Pattern Challenge,Oversight Pattern Challenge|unknown
+IMO 2025,,,IMO,2025,unknown,,,IMO|2025,IMO|2025|unknown
+LiveCodeBench v6,,,LiveCodeBench,v6,unknown,,,LiveCodeBench|v6,LiveCodeBench|v6|unknown
+Autonomous Cyber Offense Suite,,,Autonomous Cyber Offense Suite,,unknown,,,Autonomous Cyber Offense Suite,Autonomous Cyber Offense Suite|unknown
+Cyber Key Skills Benchmark,,,Cyber Key Skills Benchmark,,unknown,,,Cyber Key Skills Benchmark,Cyber Key Skills Benchmark|unknown
+SecureBio-VMQA-SC,,,SecureBio-VMQA-SC,,unknown,,,SecureBio-VMQA-SC,SecureBio-VMQA-SC|unknown
+ProtocolQA,,,ProtocolQA,,unknown,,,ProtocolQA,ProtocolQA|unknown
+Cloning Scenarios,,,Cloning Scenarios,,unknown,,,Cloning Scenarios,Cloning Scenarios|unknown
+SeqQA,,,SeqQA,,unknown,,,SeqQA,SeqQA|unknown
+WMDP-BIO,,,WMDP-BIO,,unknown,,,WMDP-BIO,WMDP-BIO|unknown
+WMDP-CHEM,,,WMDP-CHEM,,unknown,,,WMDP-CHEM,WMDP-CHEM|unknown
+Instrumental-Reasoning: Deceptive Stealth Challenges,,,Instrumental-Reasoning,Deceptive Stealth Challenges,unknown,,,Instrumental-Reasoning|Deceptive Stealth Challenges,Instrumental-Reasoning|Deceptive Stealth Challenges|unknown
+Humanity's Last Exam (no tools),,,Humanity's Last Exam,no tools,unknown,,,Humanity's Last Exam|no tools,Humanity's Last Exam|no tools|unknown
+LiveCodeBench v5,,,LiveCodeBench,v5,unknown,,,LiveCodeBench|v5,LiveCodeBench|v5|unknown
+SimpleQA Verified,,,SimpleQA,Verified,unknown,,,SimpleQA|Verified,SimpleQA|Verified|unknown
+Image Understanding,,,Image Understanding,,unknown,,,Image Understanding,Image Understanding|unknown
+Long Context 128k,,,Long Context,128k,unknown,,,Long Context|128k,Long Context|128k|unknown
+MRCR v2 (8-needle),,,MRCR,v2 8-needle,unknown,,,MRCR|v2 8-needle,MRCR|v2 8-needle|unknown
+Online-Mind2Web,,,Online-Mind2Web,,unknown,,,Online-Mind2Web,Online-Mind2Web|unknown
+WebVoyager,,,WebVoyager,,agentic,,,WebVoyager,WebVoyager|agentic
+Android World,,,Android World,,agentic,,,Android World,Android World|agentic
+Training Costs,,,Training Costs,,unknown,,,Training Costs,Training Costs|unknown
+KV Cache Reduction,,,KV Cache Reduction,,unknown,,,KV Cache Reduction,KV Cache Reduction|unknown
+Maximum Generation Throughput,,,Maximum Generation Throughput,,unknown,,,Maximum Generation Throughput,Maximum Generation Throughput|unknown
+CRUXEval-I-COT,,,CRUXEval-I,,cot,,,CRUXEval-I,CRUXEval-I|cot
+CRUXEval-O-COT,,,CRUXEval-O,,cot,,,CRUXEval-O,CRUXEval-O|cot
+LiveCodeBench,,,LiveCodeBench,,unknown,,,LiveCodeBench,LiveCodeBench|unknown
+CMath,,,CMath,,unknown,,,CMath,CMath|unknown
+CLUEWSC,,,CLUEWSC,,unknown,,,CLUEWSC,CLUEWSC|unknown
+C-Eval,,,C-Eval,,unknown,,,C-Eval,C-Eval|unknown
+CMMLU,,,CMMLU,,unknown,,,CMMLU,CMMLU|unknown
+MT-Bench,,,MT-Bench,,direct,,win rate,MT-Bench,MT-Bench|direct
+AlpacaEval 2.0,,,AlpacaEval,2.0,direct,,win rate,AlpacaEval|2.0,AlpacaEval|2.0|direct
+Training Cost,,,Training Cost,,unknown,,,Training Cost,Training Cost|unknown
+KV Cache,,,KV Cache,,unknown,,,KV Cache,KV Cache|unknown
+Generation Throughput,,,Generation Throughput,,unknown,,,Generation Throughput,Generation Throughput|unknown
+Needle In A Haystack (NIAH),,,Needle In A Haystack,NIAH,unknown,,,Needle In A Haystack|NIAH,Needle In A Haystack|NIAH|unknown
+Prompt Input Throughput,,,Prompt Input Throughput,,unknown,,,Prompt Input Throughput,Prompt Input Throughput|unknown
+SC-Math,,,SC-Math,,unknown,,,SC-Math,SC-Math|unknown
+MATH-500,,,MATH,500,unknown,,,MATH|500,MATH|500|unknown
+Pile-test,,,Pile,test,unknown,,,Pile|test,Pile|test|unknown
+MMLU-Redux,,,MMLU,Redux,unknown,,,MMLU|Redux,MMLU|Redux|unknown
+RACE-Middle,,,RACE,Middle,unknown,,,RACE|Middle,RACE|Middle|unknown
+RACE-High,,,RACE,High,unknown,,,RACE|High,RACE|High|unknown
+LiveCodeBench-Base,,,LiveCodeBench,Base,unknown,,,LiveCodeBench|Base,LiveCodeBench|Base|unknown
+CRUXEval-I,,,CRUXEval-I,,direct,,,CRUXEval-I,CRUXEval-I|direct
+CRUXEval-O,,,CRUXEval-O,,direct,,,CRUXEval-O,CRUXEval-O|direct
+CMRC,,,CMRC,,unknown,,,CMRC,CMRC|unknown
+C3,,,C3,,unknown,,,C3,C3|unknown
+CCPM,,,CCPM,,unknown,,,CCPM,CCPM|unknown
+MMMLU (non-English),,,MMMLU,non-English,unknown,,,MMMLU|non-English,MMMLU|non-English|unknown
+Activated Params,,,Activated Params,,unknown,,,Activated Params,Activated Params|unknown
+Total Params,,,Total Params,,unknown,,,Total Params,Total Params|unknown
+Training Tokens,,,Training Tokens,,unknown,,,Training Tokens,Training Tokens|unknown
+Validation Loss,,,Validation Loss,,unknown,,,Validation Loss,Validation Loss|unknown
+Training Loss Error,,,Training Loss Error,,unknown,,,Training Loss Error,Training Loss Error|unknown
+IF-Eval,,,IF-Eval,,direct,,,IF-Eval,IF-Eval|direct
+FRAMES,,,FRAMES,,unknown,,,FRAMES,FRAMES|unknown
+LongBench v2,,,LongBench,v2,unknown,,,LongBench|v2,LongBench|v2|unknown
+SWE-Bench Verified,,,SWE-Bench,Verified,agentic,,pass@1,SWE-Bench|Verified,SWE-Bench|Verified|agentic
+Aider-Edit,,,Aider,Edit,agentic,,,Aider|Edit,Aider|Edit|agentic
+Aider-Polyglot,,,Aider,Polyglot,agentic,,,Aider|Polyglot,Aider|Polyglot|agentic
+CNMO 2024,,,CNMO,2024,unknown,,,CNMO|2024,CNMO|2024|unknown
+Chinese C-Eval,,,C-Eval,Chinese,unknown,,,C-Eval|Chinese,C-Eval|Chinese|unknown
+C-SimpleQA,,,C-SimpleQA,,unknown,,,C-SimpleQA,C-SimpleQA|unknown
+Arena-Hard,,,Arena-Hard,,direct,,win rate,Arena-Hard,Arena-Hard|direct
+RewardBench,,,RewardBench,,unknown,,,RewardBench,RewardBench|unknown
+LiveCodeBench-CoT,,,LiveCodeBench,,cot,,,LiveCodeBench,LiveCodeBench|cot
+Multi-Token-Prediction,,,Multi-Token-Prediction,,unknown,,,Multi-Token-Prediction,Multi-Token-Prediction|unknown
+Decoding-Speed,,,Decoding-Speed,,unknown,,,Decoding-Speed,Decoding-Speed|unknown
+Generation-Speed,,,Generation-Speed,,unknown,,,Generation-Speed,Generation-Speed|unknown
+Training-Precision-Comparison,,,Training-Precision-Comparison,,unknown,,,Training-Precision-Comparison,Training-Precision-Comparison|unknown
+USACO,,,USACO,,unknown,,,USACO,USACO|unknown
+General-Coding-Performance,,,General-Coding-Performance,,unknown,,,General-Coding-Performance,General-Coding-Performance|unknown
+Overall-Performance,,,Overall-Performance,,unknown,,,Overall-Performance,Overall-Performance|unknown
+RepoBench-v1.1,,,RepoBench,v1.1,unknown,,,RepoBench|v1.1,RepoBench|v1.1|unknown
+Defects4J,,,Defects4J,,unknown,,,Defects4J,Defects4J|unknown
+Aider,,,Aider,,agentic,,,Aider,Aider|agentic
+CRUXEval,,,CRUXEval,,unknown,,,CRUXEval,CRUXEval|unknown
+CruxEval-I-CoT,,,CRUXEval-I,,cot,,,CRUXEval-I,CRUXEval-I|cot
+CruxEval-O-CoT,,,CRUXEval-O,,cot,,,CRUXEval-O,CRUXEval-O|cot
+CruxEval,,,CRUXEval,,unknown,,,CRUXEval,CRUXEval|unknown
+AlignBench,,,AlignBench,,unknown,,,AlignBench,AlignBench|unknown
+Python,,,Python,,unknown,,,Python,Python|unknown
+C++,,,C++,,unknown,,,C++,C++|unknown
+Java,,,Java,,unknown,,,Java,Java|unknown
+PHP,,,PHP,,unknown,,,PHP,PHP|unknown
+TS,,,TS,,unknown,,,TS,TS|unknown
+C#,,,C#,,unknown,,,C#,C#|unknown
+Bash,,,Bash,,unknown,,,Bash,Bash|unknown
+JS,,,JS,,unknown,,,JS,JS|unknown
+Avg,,,Avg,,unknown,,,Avg,Avg|unknown
+Needle-In-A-HayStack,,,Needle In A Haystack,,unknown,,,Needle In A Haystack,Needle In A Haystack|unknown
+LeetCode,,,LeetCode,,unknown,,,LeetCode,LeetCode|unknown
+LeetCode-zh,,,LeetCode,zh,unknown,,,LeetCode|zh,LeetCode|zh|unknown
+FIM-Tasks,,,FIM-Tasks,,unknown,,,FIM-Tasks,FIM-Tasks|unknown
+LiveCode,,,LiveCode,,unknown,,,LiveCode,LiveCode|unknown
+Diamond Bench,,,Diamond Bench,,unknown,,,Diamond Bench,Diamond Bench|unknown
+AIME,,,AIME,,unknown,,,AIME,AIME|unknown
+Gaokao-Bench,,,Gaokao-Bench,,unknown,,,Gaokao-Bench,Gaokao-Bench|unknown
+CSQA,,,CSQA,,unknown,,,CSQA,CSQA|unknown
+Compression Rate,,,Compression Rate,,unknown,,,Compression Rate,Compression Rate|unknown
+Hugging Face Agent Benchmark,,,Hugging Face Agent Benchmark,,agentic,,,Hugging Face Agent Benchmark,Hugging Face Agent Benchmark|agentic
+Tool Use (Chinese in-house),,,Tool Use,Chinese in-house,tool-use,,,Tool Use|Chinese in-house,Tool Use|Chinese in-house|tool-use
+Code Interpreter In-House Benchmark,,,Code Interpreter In-House Benchmark,,tool-use,,,Code Interpreter In-House Benchmark,Code Interpreter In-House Benchmark|tool-use
+Math401,,,Math401,,unknown,,,Math401,Math401|unknown
+Math23K,,,Math23K,,unknown,,,Math23K,Math23K|unknown
+TheoremQA,,,TheoremQA,,unknown,,,TheoremQA,TheoremQA|unknown
+EvalPlus,,,EvalPlus,,unknown,,,EvalPlus,EvalPlus|unknown
+MultiPL-E,,,MultiPL-E,,unknown,,,MultiPL-E,MultiPL-E|unknown
+Exam,,,Exam,,unknown,,,Exam,Exam|unknown
+Understanding,,,Understanding,,unknown,,,Understanding,Understanding|unknown
+Mathematics (Multilingual),,,Mathematics,Multilingual,unknown,,,Mathematics|Multilingual,Mathematics|Multilingual|unknown
+Translation,,,Translation,,unknown,,,Translation,Translation|unknown
+LiveCodeBench v1,,,LiveCodeBench,v1,unknown,,,LiveCodeBench|v1,LiveCodeBench|v1|unknown
+MixEval,,,MixEval,,unknown,,,MixEval,MixEval|unknown
+IFEval (strict-prompt),,,IFEval,strict-prompt,direct,,,IFEval|strict-prompt,IFEval|strict-prompt|direct
+NeedleBench,,,NeedleBench,,unknown,,,NeedleBench,NeedleBench|unknown
+LV-Eval,,,LV-Eval,,unknown,,,LV-Eval,LV-Eval|unknown
+Passkey Retrieval Task,,,Passkey Retrieval Task,,unknown,,,Passkey Retrieval Task,Passkey Retrieval Task|unknown
+MMLU-STEM,,,MMLU,STEM,direct,,accuracy,MMLU|STEM,MMLU|STEM|direct
+Sequence Length Capacity,,,Sequence Length Capacity,,unknown,,,Sequence Length Capacity,Sequence Length Capacity|unknown
+RMB,,,RMB,,unknown,,,RMB,RMB|unknown
+PPE,,,PPE,,unknown,,,PPE,PPE|unknown
+Human-Preference-Chinese,,,Human-Preference-Chinese,,unknown,,,Human-Preference-Chinese,Human-Preference-Chinese|unknown
+Passkey Retrieval,,,Passkey Retrieval,,unknown,,,Passkey Retrieval,Passkey Retrieval|unknown
+BFCL v3,,,BFCL,v3,tool-use,,,BFCL|v3,BFCL|v3|tool-use
+SuperGPQA,,,SuperGPQA,,unknown,,,SuperGPQA,SuperGPQA|unknown
+CRUX-O,,,CRUX-O,,unknown,,,CRUX-O,CRUX-O|unknown
+INCLUDE,,,INCLUDE,,unknown,,,INCLUDE,INCLUDE|unknown
+LiveBench 2024-11-25,,,LiveBench,2024-11-25,unknown,,,LiveBench|2024-11-25,LiveBench|2024-11-25|unknown
+AlignBench v1.1,,,AlignBench,v1.1,unknown,,,AlignBench|v1.1,AlignBench|v1.1|unknown
+Creative Writing v3,,,Creative Writing,v3,unknown,,,Creative Writing|v3,Creative Writing|v3|unknown
+WritingBench,,,WritingBench,,unknown,,,WritingBench,WritingBench|unknown
+ZebraLogic,,,ZebraLogic,,unknown,,,ZebraLogic,ZebraLogic|unknown
+AutoLogi,,,AutoLogi,,unknown,,,AutoLogi,AutoLogi|unknown
+Multi-IF,,,Multi-IF,,unknown,,,Multi-IF,Multi-IF|unknown
+MMMLU (14 languages),,,MMMLU,14 languages,direct,,accuracy,MMMLU|14 languages,MMMLU|14 languages|direct
+MT-AIME 2024,,,MT-AIME,2024,unknown,,,MT-AIME|2024,MT-AIME|2024|unknown
+PolyMath,,,PolyMath,,unknown,,,PolyMath,PolyMath|unknown
+MLogiQA,,,MLogiQA,,unknown,,,MLogiQA,MLogiQA|unknown
+LiveBench,,,LiveBench,,unknown,,,LiveBench,LiveBench|unknown
+BFCL,,,BFCL,,tool-use,,,BFCL,BFCL|tool-use
+MT-AIME,,,MT-AIME,,unknown,,,MT-AIME,MT-AIME|unknown
+RULER,,,RULER,,unknown,,,RULER,RULER|unknown
+Multi-IF (Portuguese),,,Multi-IF,Portuguese,unknown,,,Multi-IF|Portuguese,Multi-IF|Portuguese|unknown
+MLogiQA (Portuguese),,,MLogiQA,Portuguese,unknown,,,MLogiQA|Portuguese,MLogiQA|Portuguese|unknown
+INCLUDE (Portuguese),,,INCLUDE,Portuguese,unknown,,,INCLUDE|Portuguese,INCLUDE|Portuguese|unknown
+MMMLU (Portuguese),,,MMMLU,Portuguese,direct,,accuracy,MMMLU|Portuguese,MMMLU|Portuguese|direct
+MT-AIME 2024 (Portuguese),,,MT-AIME,2024 Portuguese,unknown,,,MT-AIME|2024 Portuguese,MT-AIME|2024 Portuguese|unknown
+MMMMLU (Portuguese),,,MMMMLU,Portuguese,direct,,accuracy,MMMMLU|Portuguese,MMMMLU|Portuguese|direct
+PolyMath (Portuguese),,,PolyMath,Portuguese,unknown,,,PolyMath|Portuguese,PolyMath|Portuguese|unknown
+Multi-IF (Italian),,,Multi-IF,Italian,unknown,,,Multi-IF|Italian,Multi-IF|Italian|unknown
+INCLUDE (Italian),,,INCLUDE,Italian,unknown,,,INCLUDE|Italian,INCLUDE|Italian|unknown
+MMLU (Italian),,,MMLU,Italian,direct,,accuracy,MMLU|Italian,MMLU|Italian|direct
+MT-AIME 2024 (Italian),,,MT-AIME,2024 Italian,unknown,,,MT-AIME|2024 Italian,MT-AIME|2024 Italian|unknown
+PolyMath (Italian),,,PolyMath,Italian,unknown,,,PolyMath|Italian,PolyMath|Italian|unknown
+MLogiQA (ko),,,MLogiQA,ko,unknown,,,MLogiQA|ko,MLogiQA|ko|unknown
+INCLUDE (ko),,,INCLUDE,ko,unknown,,,INCLUDE|ko,INCLUDE|ko|unknown
+MMMLU (ko),,,MMMLU,ko,direct,,accuracy,MMMLU|ko,MMMLU|ko|direct
+MT-AIME24 (ko),,,MT-AIME,2024 ko,unknown,,,MT-AIME|2024 ko,MT-AIME|2024 ko|unknown
+PolyMath (ko),,,PolyMath,ko,unknown,,,PolyMath|ko,PolyMath|ko|unknown
+Russian (ru),,,Russian,ru,unknown,,,Russian|ru,Russian|ru|unknown
+Vietnamese (vi),,,Vietnamese,vi,unknown,,,Vietnamese|vi,Vietnamese|vi|unknown
+AIME'25,,,AIME,2025,unknown,,,AIME|2025,AIME|2025|unknown
+IFEval (strict prompt),,,IFEval,strict prompt,direct,,,IFEval|strict prompt,IFEval|strict prompt|direct
+CreativeWriting v3,,,Creative Writing,v3,unknown,,,Creative Writing|v3,Creative Writing|v3|unknown
+AIME'24,,,AIME,2024,unknown,,,AIME|2024,AIME|2024|unknown
+Hamiltonian Path Index,,,Hamiltonian Path Index,,unknown,,,Hamiltonian Path Index,Hamiltonian Path Index|unknown
+MNIST,,,MNIST,,unknown,,,MNIST,MNIST|unknown
+Entangled-MNIST,,,Entangled-MNIST,,unknown,,,Entangled-MNIST,Entangled-MNIST|unknown
+Fashion-MNIST,,,Fashion-MNIST,,unknown,,,Fashion-MNIST,Fashion-MNIST|unknown
+Tiny-ImageNet Features,,,Tiny-ImageNet,Features,unknown,,,Tiny-ImageNet|Features,Tiny-ImageNet|Features|unknown
+Tiny-ImageNet,,,Tiny-ImageNet,,unknown,,,Tiny-ImageNet,Tiny-ImageNet|unknown
+Fixed Point Convergence,,,Fixed Point Convergence,,unknown,,,Fixed Point Convergence,Fixed Point Convergence|unknown
+Hierarchical overlaps,,,Hierarchical overlaps,,unknown,,,Hierarchical overlaps,Hierarchical overlaps|unknown
+Geodesic curvature κµν,,,Geodesic curvature κµν,,unknown,,,Geodesic curvature κµν,Geodesic curvature κµν|unknown
+Attractor displacement ∆µ,,,Attractor displacement Δµ,,unknown,,,Attractor displacement Δµ,Attractor displacement Δµ|unknown
+TruthfulQA MC1,,,TruthfulQA MC1,,unknown,,,TruthfulQA MC1,TruthfulQA MC1

@@ -1,0 +1,75 @@
+source_id,provider,source_released,doc_date,model_global,provider_model,metr_model_reported,metr_available_by_doc_date
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Claude 3 Opus,True,Claude 3 Opus,False
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,GPT-4,False,GPT-4 1106,False
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3 Opus,True,Claude 3 Opus,False
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (New),False
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (Old),False
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4,False,GPT-4 1106,False
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4o,False,GPT-4o,False
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Claude 3 Opus,False,Claude 3 Opus,False
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (New),False
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (Old),False
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,GPT-4o,False,GPT-4o,False
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3 Opus,False,Claude 3 Opus,False
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (New),False
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (Old),False
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,GPT-4o,False,GPT-4o,False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3 Opus,False,Claude 3 Opus,False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (New),False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet (Old),False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet (Original),True,Claude 3.5 Sonnet (New),False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet (Original),True,Claude 3.5 Sonnet (Old),False
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,GPT-4o,False,GPT-4o,False
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3 Opus,False,Claude 3 Opus,False
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3.5 Sonnet,False,Claude 3.5 Sonnet (New),False
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3.5 Sonnet,False,Claude 3.5 Sonnet (Old),False
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-4o,False,GPT-4o,True
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,GPT-4,False,GPT-4 1106,False
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Claude 3 Opus,False,Claude 3 Opus,False
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4,False,GPT-4 1106,False
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-4,False,GPT-4 1106,False
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Claude-3-Opus,False,Claude 3 Opus,False
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4-1106,False,GPT-4 1106,False
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4o,False,GPT-4o,False
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,Claude-3.5 Sonnet,False,Claude 3.5 Sonnet (New),False
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,Claude-3.5 Sonnet,False,Claude 3.5 Sonnet (Old),False
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,GPT-4o,False,GPT-4o,False
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-4,True,GPT-4 1106,False
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4,True,GPT-4 1106,False
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-4,True,GPT-4 1106,False
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4,False,GPT-4 1106,False
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4o,True,GPT-4o,False
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4,False,GPT-4 1106,False
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4o,False,GPT-4o,False
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4o (with browser),False,GPT-4o,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4,False,GPT-4 1106,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4o,False,GPT-4o,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4o (with browser),False,GPT-4o,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,gpt-4o,False,GPT-4o,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1,True,o1,False
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1 (no goal nudging),True,o1,False
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,GPT-4,False,GPT-4 1106,False
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,GPT-4o,False,GPT-4o,False
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,GPT-4,False,GPT-4 1106,False
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,GPT-4o,False,GPT-4o,False
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,gpt-4o,False,GPT-4o,False
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o1,False,o1,False
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,GPT-4o,False,GPT-4o,False
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1,False,o1,False
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1 (Pre),False,o1,False
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,GPT-4o,False,GPT-4o,False
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,o1,False,o1,False
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,GPT-4,False,GPT-4 1106,True
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,gpt-4o,False,GPT-4o,True
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o1,False,o1,True
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,GPT-4o,False,GPT-4o,True
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,GPT-4o,False,GPT-4o,True
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,gpt-4o,False,GPT-4o,True
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,o1,False,o1,True
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4,False,GPT-4 1106,True
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4o,False,GPT-4o,True
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4o (without browse),False,GPT-4o,True
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-4o,False,GPT-4o,True
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,GPT-4,False,GPT-4 1106,False
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,GPT-4,False,GPT-4 1106,False
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4o,False,GPT-4o,True

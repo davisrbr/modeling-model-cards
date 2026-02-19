@@ -1,0 +1,12 @@
+model_reported,model_global,epoch_model_base,epoch_id_model_version,metr_model_reported,notes
+GPT-4,GPT-4,GPT-4,,GPT-4 1106,Map GPT-4 announcements to METR's GPT-4 1106 row
+Gemini Pro,Gemini Pro,Gemini 1.0 Pro,,,Epoch uses Gemini 1.0 Pro (not 'Gemini Pro')
+DS-Coder-V2-Instruct,DeepSeek-Coder-V2-Instruct,,DeepSeek-Coder-V2-Instruct,,Map DS-Coder naming to Epoch id_model_version
+DS-Coder-V2-Lite-Base,DeepSeek-Coder-V2-Lite-Base,,DeepSeek-Coder-V2-Lite-Base,,Map DS-Coder naming to Epoch id_model_version
+DS-Coder-V2-Lite-Instruct,DeepSeek-Coder-V2-Lite-Instruct,,DeepSeek-Coder-V2-Lite-Instruct,,Map DS-Coder naming to Epoch id_model_version
+DeepSeek-Coder-V2,DeepSeek-Coder-V2,,DeepSeek-Coder-V2-Base,,Map canonical to Epoch id_model_version
+DeepSeek-Coder-V2-Lite,DeepSeek-Coder-V2-Lite,,DeepSeek-Coder-V2-Lite-Base,,Map canonical to Epoch id_model_version
+Ranger o1-mini (post-mitigation),o1-mini,o1-mini,,,Helper for system-card “Ranger” rows
+QWEN-CHAT,Qwen-14B-Chat,,Qwen-14B-Chat,,Map QWEN-CHAT to Epoch's Qwen-14B-Chat variant
+Qwen2.5-Turbo,Qwen-Turbo,Qwen-Turbo,qwen-turbo-2024-11-01,,Map Qwen2.5-Turbo to Epoch's Qwen-Turbo entry
+Qwen2.5-Plus,Qwen Plus,Qwen Plus,,,Map Qwen2.5-Plus to Epoch's Qwen Plus entry

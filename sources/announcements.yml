@@ -1,0 +1,678 @@
+announcements:
+  # OpenAI (use PDFs on cdn.openai.com because openai.com is frequently bot-blocked)
+  - id: openai_gpt4_technical_report
+    provider: OpenAI
+    released: "2023-03-27"
+    url: "https://cdn.openai.com/papers/gpt-4.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4"
+        column_allowlist_regexes: ["\\bGPT-4\\b"]
+
+  - id: openai_gpt4_system_card
+    provider: OpenAI
+    released: "2023-03-23"
+    url: "https://cdn.openai.com/papers/gpt-4-system-card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4"
+        column_allowlist_regexes: ["\\bGPT-4\\b"]
+
+  - id: openai_dalle2_preview_risks
+    provider: OpenAI
+    released: "2022-04-13"
+    url: "https://cdn.openai.com/papers/dall-e-2.pdf"
+    format: pdf
+    models:
+      - name: "DALL-E 2"
+        column_allowlist_regexes: ["DALL[-\\s]*E\\s*2", "DALL·E\\s*2"]
+
+  - id: openai_gpt4v_system_card
+    provider: OpenAI
+    released: "2023-09-25"
+    url: "https://cdn.openai.com/papers/GPTV_System_Card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4V"
+        column_allowlist_regexes: ["GPT-4V", "GPT-4\\s*Vision", "GPT-4\\s*V\\b"]
+
+  - id: openai_dalle3_system_card
+    provider: OpenAI
+    released: "2023-10-03"
+    url: "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf"
+    format: pdf
+    models:
+      - name: "DALL-E 3"
+        column_allowlist_regexes: ["DALL[-\\s]*E\\s*3", "DALL·E\\s*3"]
+
+  - id: openai_gpt4o_system_card
+    provider: OpenAI
+    released: "2024-05-13"
+    url: "https://cdn.openai.com/gpt-4o-system-card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4o"
+        column_allowlist_regexes: ["\\bGPT-4o\\b", "\\bGPT-4o mini\\b"]
+
+  - id: openai_gpt4o_native_image_gen_addendum
+    provider: OpenAI
+    released: "2025-03-25"
+    url: "https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4o"
+        column_allowlist_regexes: ["\\bGPT-4o\\b"]
+
+  - id: openai_preparedness_framework_beta
+    provider: OpenAI
+    released: "2023-12-18"
+    url: "https://cdn.openai.com/preparedness/Preparedness_Framework_Beta.pdf"
+    format: pdf
+
+  - id: openai_deep_research_system_card
+    provider: OpenAI
+    released: "2025-02-25"
+    url: "https://cdn.openai.com/API/docs/deep_research_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Deep Research"
+        column_allowlist_regexes: ["\\bDeep\\s*Research\\b"]
+
+  - id: openai_gpt4_5_system_card
+    provider: OpenAI
+    released: "2025-02-27"
+    url: "https://cdn.openai.com/gpt-4-5-system-card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-4.5"
+        column_allowlist_regexes: ["\\bGPT-4\\.5\\b", "\\bGPT-4\\.5\\s*Turbo\\b"]
+
+  - id: openai_preparedness_framework_v2
+    provider: OpenAI
+    released: "2025-04-15"
+    url: "https://cdn.openai.com/preparedness/preparedness-framework-v2.pdf"
+    format: pdf
+
+  - id: openai_o3_mini_system_card
+    provider: OpenAI
+    released: "2025-01-31"
+    url: "https://cdn.openai.com/o3-mini-system-card-feb10.pdf"
+    format: pdf
+    models:
+      - name: "o3-mini"
+        column_allowlist_regexes: ["\\bo3[-\\s]*mini\\b"]
+
+  - id: openai_o1_preview_system_card
+    provider: OpenAI
+    released: "2024-09-17"
+    url: "https://cdn.openai.com/o1-preview-system-card-20240917.pdf"
+    format: pdf
+    models:
+      - name: "o1-preview"
+        column_allowlist_regexes: ["\\bo1\\b", "\\bo1-preview\\b"]
+
+  - id: openai_o1_system_card
+    provider: OpenAI
+    released: "2024-12-05"
+    url: "https://cdn.openai.com/o1-system-card-20241205.pdf"
+    format: pdf
+    models:
+      - name: "o1"
+        column_allowlist_regexes: ["\\bo1\\b"]
+
+  - id: openai_o3_o4_mini_system_card
+    provider: OpenAI
+    released: "2025-04-16"
+    url: "https://cdn.openai.com/o3-o4-mini-system-card.pdf"
+    format: pdf
+    models:
+      - name: "o3"
+        column_allowlist_regexes: ["\\bo3\\b"]
+      - name: "o4-mini"
+        column_allowlist_regexes: ["\\bo4[-\\s]*mini\\b"]
+
+  - id: openai_o3_o4_mini_system_card_addendum_codex
+    provider: OpenAI
+    released: "2025-05-16"
+    url: "https://cdn.openai.com/o3-o4-mini-system-card-addendum-codex.pdf"
+    format: pdf
+    models:
+      - name: "o3"
+        column_allowlist_regexes: ["\\bo3\\b"]
+      - name: "o4-mini"
+        column_allowlist_regexes: ["\\bo4[-\\s]*mini\\b"]
+
+  - id: openai_o3_o4_mini_system_card_addendum_o3_operator
+    provider: OpenAI
+    released: "2025-05-23"
+    url: "https://cdn.openai.com/o3-o4-mini-system-card-addendum-o3-operator.pdf"
+    format: pdf
+    models:
+      - name: "o3"
+        column_allowlist_regexes: ["\\bo3\\b"]
+
+  - id: openai_operator_system_card
+    provider: OpenAI
+    released: "2025-01-01"
+    url: "https://cdn.openai.com/operator_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Operator"
+        column_allowlist_regexes: ["\\bOperator\\b"]
+
+  - id: openai_sora_system_card
+    provider: OpenAI
+    released: "2024-12-09"
+    url: "https://openai.com/index/sora-system-card/"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "Sora"
+
+  - id: openai_chatgpt_agent_system_card
+    provider: OpenAI
+    released: "2025-07-17"
+    url: "https://cdn.openai.com/chatgpt-agent-system-card.pdf"
+    format: pdf
+    models:
+      - name: "ChatGPT Agent"
+        column_allowlist_regexes: ["ChatGPT\\s*Agent"]
+
+  - id: openai_gpt_oss_model_card
+    provider: OpenAI
+    released: "2025-08-05"
+    url: "https://cdn.openai.com/gpt-oss-model-card.pdf"
+    format: pdf
+    models:
+      - name: "gpt-oss-120b"
+        column_allowlist_regexes: ["gpt-oss-120b", "gpt\\s*oss\\s*120b"]
+      - name: "gpt-oss-20b"
+        column_allowlist_regexes: ["gpt-oss-20b", "gpt\\s*oss\\s*20b"]
+
+  - id: openai_gpt5_system_card
+    provider: OpenAI
+    released: "2025-08-13"
+    url: "https://cdn.openai.com/gpt-5-system-card.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5"
+        column_allowlist_regexes: ["\\bGPT-5\\b"]
+
+  - id: openai_sora_2_system_card
+    provider: OpenAI
+    released: "2025-09-30"
+    url: "https://cdn.openai.com/pdf/50d5973c-c4ff-4c2d-986f-c72b5d0ff069/sora_2_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Sora 2"
+        column_allowlist_regexes: ["\\bSora\\s*2\\b"]
+
+  - id: openai_gpt5_1_system_card_addendum
+    provider: OpenAI
+    released: "2025-11-12"
+    url: "https://cdn.openai.com/gpt-5-1-system-card-addendum.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5.1"
+        column_allowlist_regexes: ["\\bGPT-5\\.1\\b"]
+
+  - id: openai_gpt5_1_codex_max_system_card
+    provider: OpenAI
+    released: "2025-11-18"
+    url: "https://cdn.openai.com/system-card-gpt-5-1-codex-max.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5.1 Codex-Max"
+        column_allowlist_regexes: ["GPT-5\\.1\\s*Codex[-\\s]*Max", "Codex[-\\s]*Max"]
+
+  - id: openai_gpt5_2_system_card_update
+    provider: OpenAI
+    released: "2025-12-11"
+    url: "https://cdn.openai.com/gpt-5-2-system-card-update.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5.2"
+        column_allowlist_regexes: ["\\bGPT-5\\.2\\b"]
+
+  - id: openai_gpt5_2_system_card_addendum_gpt5_2_codex
+    provider: OpenAI
+    released: "2025-12-18"
+    url: "https://cdn.openai.com/gpt-5-2-system-card-addendum-gpt-5-2-codex.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5.2 Codex"
+        column_allowlist_regexes: ["GPT-5\\.2\\s*Codex", "Codex"]
+
+  - id: openai_gpt5_3_codex_system_card
+    provider: OpenAI
+    released: "2026-02-05"
+    url: "https://cdn.openai.com/pdf/23eca107-a9b1-4d2c-b156-7deb4fbc697c/GPT-5-3-Codex-System-Card-02.pdf"
+    format: pdf
+    models:
+      - name: "GPT-5.3-Codex"
+        column_allowlist_regexes: ["GPT-5\\.3", "GPT-5\\.3\\s*-?\\s*Codex", "Codex"]
+
+  # Anthropic
+  - id: anthropic_claude_2_announcement
+    provider: Anthropic
+    released: "2023-07-11"
+    url: "https://www.anthropic.com/news/claude-2"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "Claude 2"
+
+  - id: anthropic_claude_2_1_announcement
+    provider: Anthropic
+    released: "2023-11-21"
+    url: "https://www.anthropic.com/news/claude-2-1"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "Claude 2.1"
+
+  - id: anthropic_claude_2_model_card
+    provider: Anthropic
+    released: "2023-07-08"
+    url: "https://www-cdn.anthropic.com/9fdb1c3f-392d-4ed1-86a2-3a626ddc9e7e/Model-Card-Claude-2.pdf"
+    format: pdf
+    models:
+      - name: "Claude 2"
+        column_allowlist_regexes: ["Claude\\s*2\\b"]
+
+  - id: anthropic_responsible_scaling_policy_v1
+    provider: Anthropic
+    released: "2023-09-19"
+    url: "https://www-cdn.anthropic.com/231127-dc5f2f5d-0c05-4f75-8c2f-12d611bb0c67/Anthropic-Responsible-Scaling-Policy.pdf"
+    format: pdf
+
+  - id: anthropic_claude_3_model_card
+    provider: Anthropic
+    released: "2024-03-04"
+    url: "https://assets.anthropic.com/m/61e7d27f8c8f5919/original/Claude-3-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Claude 3 Opus"
+        column_allowlist_regexes: ["Claude\\s*3\\s*Opus", "\\bOpus\\b"]
+      - name: "Claude 3 Sonnet"
+        column_allowlist_regexes: ["Claude\\s*3\\s*Sonnet", "\\bSonnet\\b"]
+      - name: "Claude 3 Haiku"
+        column_allowlist_regexes: ["Claude\\s*3\\s*Haiku", "\\bHaiku\\b"]
+      - name: "Claude 3.5 Sonnet"
+        column_allowlist_regexes: ["Claude\\s*3\\.5\\s*Sonnet", "3\\.5\\s*Sonnet"]
+
+  - id: anthropic_claude_3_family_announcement
+    provider: Anthropic
+    released: "2024-03-04"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "Claude 3 Opus"
+      - name: "Claude 3 Sonnet"
+      - name: "Claude 3 Haiku"
+
+  - id: anthropic_claude_3_5_sonnet_announcement
+    provider: Anthropic
+    released: "2024-06-20"
+    url: "https://www.anthropic.com/news/claude-3-5-sonnet"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "Claude 3.5 Sonnet"
+
+  - id: anthropic_claude_3_5_sonnet_model_card_addendum
+    provider: Anthropic
+    released: "2024-06-20"
+    url: "https://www-cdn.anthropic.com/3d48f89a-ccdd-4b7d-9fe7-df01105d4265/Claude-3-5-Sonnet-Model-Card-Addendum.pdf"
+    format: pdf
+    models:
+      - name: "Claude 3.5 Sonnet"
+        column_allowlist_regexes: ["Claude\\s*3\\.5\\s*Sonnet", "3\\.5\\s*Sonnet"]
+
+  - id: anthropic_responsible_scaling_policy_2024_10_15
+    provider: Anthropic
+    released: "2024-10-15"
+    url: "https://www-cdn.anthropic.com/0f15f41c-a042-45c0-8bb9-8c5f02d4f61c/Anthropic_Responsible_Scaling_Policy_2024-10-15.pdf"
+    format: pdf
+
+  - id: anthropic_model_card_addendum_oct_2024
+    provider: Anthropic
+    released: "2024-10-22"
+    url: "https://www-cdn.anthropic.com/3d48f89a-ccdd-4b7d-9fe7-df01105d4265/Model-Card-Addendum-October-2024.pdf"
+    format: pdf
+    models:
+      - name: "Claude 3.5 Sonnet"
+        column_allowlist_regexes: ["Claude\\s*3\\.5\\s*Sonnet", "3\\.5\\s*Sonnet"]
+      - name: "Claude 3.5 Haiku"
+        column_allowlist_regexes: ["Claude\\s*3\\.5\\s*Haiku", "3\\.5\\s*Haiku"]
+
+  - id: anthropic_claude_3_7_sonnet_system_card
+    provider: Anthropic
+    released: "2025-02-24"
+    url: "https://www-cdn.anthropic.com/6aa8a160-093a-4f8b-9aea-3c7b2d3b9c41/claude_3_7_sonnet_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Claude 3.7 Sonnet"
+        column_allowlist_regexes: ["Claude\\s*3\\.7\\s*Sonnet", "3\\.7\\s*Sonnet"]
+
+  - id: anthropic_claude_opus_4_sonnet_4_system_card
+    provider: Anthropic
+    released: "2025-05-22"
+    url: "https://www-cdn.anthropic.com/b8b3e0f4-8c1f-4a8b-a2c3-b0d5d964a7ea/Claude_Opus_4_Claude_Sonnet_4_System_Card.pdf"
+    format: pdf
+    models:
+      - name: "Claude Opus 4"
+        column_allowlist_regexes: ["Claude\\s*Opus\\s*4", "\\bOpus\\s*4\\b"]
+      - name: "Claude Sonnet 4"
+        column_allowlist_regexes: ["Claude\\s*Sonnet\\s*4", "\\bSonnet\\s*4\\b"]
+
+  - id: anthropic_claude_sonnet_4_5_system_card
+    provider: Anthropic
+    released: "2025-10-17"
+    url: "https://www-cdn.anthropic.com/2b740e5a-b6c0-43cb-a399-7b37d1a8f2fa/claude_sonnet_4_5_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Claude Sonnet 4.5"
+        column_allowlist_regexes: ["Claude\\s*Sonnet\\s*4\\.5", "Sonnet\\s*4\\.5"]
+
+  - id: anthropic_claude_haiku_4_5_system_card
+    provider: Anthropic
+    released: "2025-10-17"
+    url: "https://www-cdn.anthropic.com/2b740e5a-b6c0-43cb-a399-7b37d1a8f2fa/claude_haiku_4_5_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Claude Haiku 4.5"
+        column_allowlist_regexes: ["Claude\\s*Haiku\\s*4\\.5", "Haiku\\s*4\\.5"]
+
+  - id: anthropic_claude_opus_4_5_system_card
+    provider: Anthropic
+    released: "2025-11-24"
+    url: "https://www-cdn.anthropic.com/2b740e5a-b6c0-43cb-a399-7b37d1a8f2fa/claude_opus_4_5_system_card.pdf"
+    format: pdf
+    models:
+      - name: "Claude Opus 4.5"
+        column_allowlist_regexes: ["Claude\\s*Opus\\s*4\\.5", "Opus\\s*4\\.5"]
+
+  - id: anthropic_claude_opus_4_6_system_card
+    provider: Anthropic
+    released: "2026-02-05"
+    url: "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf"
+    format: pdf
+    models:
+      - name: "Claude Opus 4.6"
+        column_allowlist_regexes: ["Claude\\s*Opus\\s*4\\.6", "Opus\\s*4\\.6"]
+
+  - id: anthropic_responsible_scaling_policy_v2_1
+    provider: Anthropic
+    released: "2025-03-31"
+    url: "https://www-cdn.anthropic.com/d1d8a421-67f9-4368-99c1-1c18d233b20f/Anthropic_Responsible_Scaling_Policy_2.1.pdf"
+    format: pdf
+
+  # DeepMind / Google DeepMind
+  - id: deepmind_chinchilla_paper
+    provider: DeepMind
+    released: "2022-03-29"
+    url: "https://arxiv.org/pdf/2203.15556.pdf"
+    format: pdf
+    models:
+      - name: "Chinchilla"
+        column_allowlist_regexes: ["\\bChinchilla\\b"]
+
+  - id: deepmind_gemini_v1_paper
+    provider: DeepMind
+    released: "2023-12-06"
+    url: "https://arxiv.org/pdf/2312.11805.pdf"
+    format: pdf
+    models:
+      - name: "Gemini Ultra"
+        column_allowlist_regexes: ["Gemini\\s*Ultra"]
+      - name: "Gemini Pro"
+        column_allowlist_regexes: ["Gemini\\s*Pro\\b"]
+      - name: "Gemini Nano"
+        column_allowlist_regexes: ["Gemini\\s*Nano"]
+
+  - id: deepmind_gemini_v1_5_paper
+    provider: DeepMind
+    released: "2024-02-15"
+    url: "https://arxiv.org/pdf/2403.05530.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 1.5 Pro"
+        column_allowlist_regexes: ["Gemini\\s*1\\.5\\s*Pro", "Gemini\\s*1\\.5"]
+
+  - id: deepmind_lamda_paper
+    provider: DeepMind
+    released: "2022-01-21"
+    url: "https://arxiv.org/pdf/2201.08239"
+    format: pdf
+    models:
+      - name: "LaMDA"
+        column_allowlist_regexes: ["\\bLaMDA\\b"]
+
+  - id: deepmind_palm2_tech_report
+    provider: DeepMind
+    released: "2023-05-16"
+    url: "https://storage.googleapis.com/pathways-language-model/PaLM2TechReport.pdf"
+    format: pdf
+    models:
+      - name: "PaLM 2"
+        column_allowlist_regexes: ["PaLM\\s*2", "PaLM2"]
+
+  - id: deepmind_gemma_report
+    provider: DeepMind
+    released: "2024-02-21"
+    url: "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf"
+    format: pdf
+    models:
+      - name: "Gemma"
+        column_allowlist_regexes: ["\\bGemma\\b"]
+
+  - id: deepmind_frontier_safety_framework_v1
+    provider: DeepMind
+    released: "2024-05-17"
+    url: "https://storage.googleapis.com/deepmind-media/frontier-safety-framework/frontier-safety-framework-version-1-0-technical-report.pdf"
+    format: pdf
+
+  - id: deepmind_frontier_safety_framework_v2
+    provider: DeepMind
+    released: "2025-02-04"
+    url: "https://storage.googleapis.com/deepmind-media/frontier-safety-framework/frontier-safety-framework-v2-0.pdf"
+    format: pdf
+
+  - id: deepmind_frontier_safety_framework_v3
+    provider: DeepMind
+    released: "2025-09-22"
+    url: "https://storage.googleapis.com/deepmind-media/frontier-safety-framework/frontier-safety-framework-v3-0.pdf"
+    format: pdf
+
+  - id: deepmind_gemini_2_0_flash_lite_model_card
+    provider: DeepMind
+    released: "2025-04-10"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Lite-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.0 Flash-Lite"
+        column_allowlist_regexes: ["Gemini\\s*2\\.0\\s*Flash[-\\s]*Lite", "Gemini\\s*Flash[-\\s]*Lite"]
+
+  - id: deepmind_gemini_2_0_flash_model_card
+    provider: DeepMind
+    released: "2025-04-15"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.0 Flash"
+        column_allowlist_regexes: ["Gemini\\s*2\\.0\\s*Flash", "Gemini\\s*Flash\\b"]
+
+  - id: deepmind_imagen_4_model_card
+    provider: DeepMind
+    released: "2025-05-20"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Imagen 4"
+        column_allowlist_regexes: ["Imagen\\s*4"]
+
+  - id: deepmind_veo_3_model_card
+    provider: DeepMind
+    released: "2025-05-23"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Veo 3"
+        column_allowlist_regexes: ["Veo\\s*3"]
+
+  - id: deepmind_gemini_2_5_pro_model_card
+    provider: DeepMind
+    released: "2025-06-27"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.5 Pro"
+        column_allowlist_regexes: ["Gemini\\s*2\\.5\\s*Pro"]
+
+  - id: deepmind_gemini_2_5_deep_think_model_card
+    provider: DeepMind
+    released: "2025-08-01"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.5 Deep Think"
+        column_allowlist_regexes: ["Gemini\\s*2\\.5\\s*Deep\\s*Think"]
+
+  - id: deepmind_gemini_2_5_flash_lite_model_card
+    provider: DeepMind
+    released: "2025-09-26"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.5 Flash-Lite"
+        column_allowlist_regexes: ["Gemini\\s*2\\.5\\s*Flash[-\\s]*Lite", "Gemini\\s*Flash[-\\s]*Lite"]
+
+  - id: deepmind_gemini_2_5_flash_model_card
+    provider: DeepMind
+    released: "2025-09-26"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.5 Flash"
+        column_allowlist_regexes: ["Gemini\\s*2\\.5\\s*Flash", "Gemini\\s*Flash\\b"]
+
+  - id: deepmind_gemini_2_5_computer_use_model_card
+    provider: DeepMind
+    released: "2025-10-07"
+    url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf"
+    format: pdf
+    models:
+      - name: "Gemini 2.5 Computer Use"
+        column_allowlist_regexes: ["Gemini\\s*2\\.5\\s*Computer\\s*Use"]
+
+  - id: google_responsible_ai_progress_report_2025
+    provider: Google
+    released: "2025-02-01"
+    url: "https://services.google.com/fh/files/blogs/ai-responsibility-update-published-february-2025.pdf"
+    format: pdf
+
+  # DeepSeek
+  - id: deepseek_v2_technical_report
+    provider: DeepSeek
+    released: "2024-05-07"
+    url: "https://arxiv.org/pdf/2405.04434.pdf"
+    format: pdf
+    models:
+      - name: "DeepSeek-V2"
+        column_allowlist_regexes: ["DeepSeek[-\\s]*V2"]
+
+  - id: deepseek_v3_technical_report
+    provider: DeepSeek
+    released: "2024-12-26"
+    url: "https://arxiv.org/pdf/2412.19437.pdf"
+    format: pdf
+    models:
+      - name: "DeepSeek-V3"
+        column_allowlist_regexes: ["DeepSeek[-\\s]*V3"]
+
+  - id: deepseek_coder_v2_technical_report
+    provider: DeepSeek
+    released: "2024-06-18"
+    url: "https://arxiv.org/pdf/2406.11931.pdf"
+    format: pdf
+    models:
+      - name: "DeepSeek-Coder-V2"
+        column_allowlist_regexes:
+          - "DeepSeek[-\\s]*Coder[-\\s]*V2"
+          - "DS[-\\s]*Coder[-\\s]*V2"
+
+  - id: deepseek_v2_5_release
+    provider: DeepSeek
+    released: "2024-09-05"
+    url: "https://api-docs.deepseek.com/news/news240905"
+    format: html
+    fetch_via: jina
+    models:
+      - name: "DeepSeek-V2.5"
+        column_allowlist_regexes: ["DeepSeek[-\\s]*V2\\.5"]
+
+  - id: deepseek_r1_technical_report
+    provider: DeepSeek
+    released: "2025-01-22"
+    url: "https://arxiv.org/pdf/2501.12948"
+    format: pdf
+    models:
+      - name: "DeepSeek-R1"
+        column_allowlist_regexes: ["DeepSeek[-\\s]*R1"]
+
+  # Qwen (Alibaba)
+  - id: qwen_technical_report
+    provider: Qwen
+    released: "2023-09-28"
+    url: "https://arxiv.org/pdf/2309.16609.pdf"
+    format: pdf
+    models:
+      - name: "Qwen"
+        column_allowlist_regexes: ["\\bQwen\\b"]
+
+  - id: qwen2_technical_report
+    provider: Qwen
+    released: "2024-07-15"
+    url: "https://arxiv.org/pdf/2407.10671.pdf"
+    format: pdf
+    models:
+      - name: "Qwen2"
+        column_allowlist_regexes: ["\\bQwen2\\b"]
+
+  - id: qwen2_5_technical_report
+    provider: Qwen
+    released: "2024-12-20"
+    url: "https://arxiv.org/pdf/2412.15115.pdf"
+    format: pdf
+    models:
+      - name: "Qwen2.5"
+        column_allowlist_regexes: ["\\bQwen2\\.5\\b", "\\bQwen2_5\\b"]
+
+  - id: qwen3_technical_report
+    provider: Qwen
+    released: "2025-05-14"
+    url: "https://arxiv.org/pdf/2505.09388.pdf"
+    format: pdf
+    models:
+      - name: "Qwen3"
+        column_allowlist_regexes: ["\\bQwen3\\b"]
+
+  - id: qwen_image_technical_report
+    provider: Qwen
+    released: "2025-08-04"
+    url: "https://arxiv.org/pdf/2507.22596"
+    format: pdf
+    models:
+      - name: "Qwen-Image"
+        column_allowlist_regexes: ["Qwen[-\\s]*Image"]
+
+  - id: qwen3guard_technical_report
+    provider: Qwen
+    released: "2025-09-30"
+    url: "https://arxiv.org/pdf/2509.05041"
+    format: pdf
+    models:
+      - name: "Qwen3Guard"
+        column_allowlist_regexes: ["Qwen3\\s*Guard", "Qwen[-\\s]*3\\s*Guard", "Qwen[-\\s]*Guard"]

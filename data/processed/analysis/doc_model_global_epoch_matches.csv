@@ -1,0 +1,1091 @@
+source_id,provider,source_released,doc_date,model_global,provider_model,epoch_match_base,epoch_id_model_version_timewindow,epoch_release_date_timewindow,epoch_match_method_timewindow,epoch_id_model_version_full,epoch_release_date_full,epoch_match_method_full
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Claude 1.3,False,Claude 1.3,claude-1.3,2023-04-18,rule_based:reported,claude-1.3,2023-04-18,rule_based:reported
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Claude 2,True,Claude 2,,2023-07-11,no_match_before_doc_date,claude-2.0,2023-07-11,rule_based:reported
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Claude Instant 1.1,False,Claude Instant 1.1,,,no_match,,,no_match
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Claude1.3,False,Claude1.3,,,no_match,,,no_match
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Claude2,True,Claude2,,,no_match,,,no_match
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,ClaudeInstant,False,ClaudeInstant,,,no_match,,,no_match
+anthropic_claude_2_model_card,Anthropic,2023-07-08,2023-07-08,Helpful Only 1.3,False,Helpful Only 1.3,,,no_match,,,no_match
+anthropic_claude_2_announcement,Anthropic,2023-07-11,2023-07-11,Claude 1.3,False,Claude 1.3,claude-1.3,2023-04-18,rule_based:reported,claude-1.3,2023-04-18,rule_based:reported
+anthropic_claude_2_announcement,Anthropic,2023-07-11,2023-07-11,Claude 2,True,Claude 2,claude-2.0,2023-07-11,rule_based:reported,claude-2.0,2023-07-11,rule_based:reported
+anthropic_claude_2_1_announcement,Anthropic,2023-11-21,2023-11-21,Claude 2.0,False,Claude 2.0,,,no_match,,,no_match
+anthropic_claude_2_1_announcement,Anthropic,2023-11-21,2023-11-21,Claude 2.1,True,Claude 2.1,claude-2.1,2023-11-21,rule_based:reported,claude-2.1,2023-11-21,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Claude 2.1,False,Claude 2.1,claude-2.1,2023-11-21,rule_based:reported,claude-2.1,2023-11-21,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Claude 3 Haiku,True,Claude 3 Haiku,,2024-03-07,no_match_before_doc_date,claude-3-haiku-20240307,2024-03-07,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Claude 3 Opus,True,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Claude 3 Sonnet,True,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,GPT-4 Turbo,False,GPT-4 Turbo,gpt-4-0125-preview,2024-01-25,rule_based:reported,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Gemini 1.0 Pro,False,Gemini 1.0 Pro,gemini-1.0-pro-001,2024-02-15,rule_based:reported,gemini-1.0-pro-001,2024-02-15,rule_based:reported
+anthropic_claude_3_family_announcement,Anthropic,2024-03-04,2024-03-04,Gemini 1.0 Ultra,False,Gemini 1.0 Ultra,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Baseline models,False,Baseline models,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 2,False,Claude 2,claude-2.0,2023-07-11,rule_based:reported,claude-2.0,2023-07-11,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 2.0,False,Claude 2.0,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 2.1,False,Claude 2.1,claude-2.1,2023-11-21,rule_based:reported,claude-2.1,2023-11-21,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3 Haiku,True,Claude 3 Haiku,,2024-03-07,no_match_before_doc_date,claude-3-haiku-20240307,2024-03-07,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3 Opus,True,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3 Sonnet,True,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3.5 Haiku,True,Claude 3.5 Haiku,,2024-10-22,no_match_before_doc_date,claude-3-5-haiku-20241022,2024-10-22,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet,,2024-06-20,no_match_before_doc_date,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude Instant 1.2,False,Claude Instant 1.2,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude Opus,True,Claude Opus,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Claude Sonnet,True,Claude Sonnet,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4T,False,GPT-4T,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4V11,False,GPT-4V11,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4o,False,GPT-4o,,2024-05-13,no_match_before_doc_date,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,GPT-4o mini,False,GPT-4o mini,,2024-07-18,no_match_before_doc_date,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini 1.0 Pro,False,Gemini 1.0 Pro,gemini-1.0-pro-001,2024-02-15,rule_based:reported,gemini-1.0-pro-001,2024-02-15,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini 1.0 Ultra,False,Gemini 1.0 Ultra,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini 1.5 Flash,False,Gemini 1.5 Flash,,2024-05-14,no_match_before_doc_date,gemini-1.5-flash-002,2024-09-24,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini 1.5 Pro,False,Gemini 1.5 Pro,,2024-05-24,no_match_before_doc_date,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini Pro,False,Gemini 1.0 Pro,gemini-1.0-pro-001,2024-02-15,rule_based:override_base,gemini-1.0-pro-001,2024-02-15,rule_based:override_base
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini Pro 1,False,Gemini Pro 1,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini Pro 1.5,False,Gemini Pro 1.5,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Gemini Ultra,False,Gemini Ultra,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Human,False,Human,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Llama 3 400B,False,Llama 3 400B,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Llama 3 405B,False,Llama 3 405B,,,no_match,,,no_match
+anthropic_claude_3_model_card,Anthropic,2024-03-04,2024-03-04,Opus,True,Opus,,,no_match,,,no_match
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Claude 3 Opus,False,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet,claude-3-5-sonnet-20240620,2024-06-20,rule_based:reported,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,GPT-4o,False,GPT-4o,gpt-4o-2024-05-13,2024-05-13,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+anthropic_claude_3_5_sonnet_announcement,Anthropic,2024-06-20,2024-06-20,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-001,2024-05-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 2.1,False,Claude 2.1,claude-2.1,2023-11-21,rule_based:reported,claude-2.1,2023-11-21,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3 Haiku,False,Claude 3 Haiku,claude-3-haiku-20240307,2024-03-07,rule_based:reported,claude-3-haiku-20240307,2024-03-07,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3 Opus,False,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3 Sonnet,False,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet,claude-3-5-sonnet-20240620,2024-06-20,rule_based:reported,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,GPT-4T,False,GPT-4T,,,no_match,,,no_match
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,GPT-4o,False,GPT-4o,gpt-4o-2024-05-13,2024-05-13,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-001,2024-05-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+anthropic_claude_3_5_sonnet_model_card_addendum,Anthropic,2024-06-20,2024-06-20,Llama 3 400B,False,Llama 3 400B,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3 Haiku,False,Claude 3 Haiku,claude-3-haiku-20240307,2024-03-07,rule_based:reported,claude-3-haiku-20240307,2024-03-07,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3 Opus,False,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3 Sonnet,False,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3 Sonnet (right),False,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported_paren_stripped,claude-3-sonnet-20240229,2024-02-29,rule_based:reported_paren_stripped
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Haiku,True,Claude 3.5 Haiku,claude-3-5-haiku-20241022,2024-10-22,rule_based:reported,claude-3-5-haiku-20241022,2024-10-22,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet,True,Claude 3.5 Sonnet,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude 3.5 Sonnet (Original),True,Claude 3.5 Sonnet,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported_paren_stripped,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported_paren_stripped
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude3 Haiku,False,Claude3 Haiku,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude3 Opus,False,Claude3 Opus,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude3 Sonnet,False,Claude3 Sonnet,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude3.5 Haiku,True,Claude3.5 Haiku,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Claude3.5 Sonnet,True,Claude3.5 Sonnet,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,GPT-4o,False,GPT-4o,gpt-4o-2024-08-06,2024-08-06,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,GPT-4o mini,False,GPT-4o mini,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,GPT-4oi,False,GPT-4oi,,,no_match,,,no_match
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Gemini 1.5 Flash,False,Gemini 1.5 Flash,gemini-1.5-flash-002,2024-09-24,rule_based:reported,gemini-1.5-flash-002,2024-09-24,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-002,2024-09-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+anthropic_model_card_addendum_oct_2024,Anthropic,2024-10-22,2024-10-22,Llama 3.1 405B,False,Llama 3.1-405B,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3 Opus,False,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3 Sonnet,False,Claude 3 Sonnet,claude-3-sonnet-20240229,2024-02-29,rule_based:reported,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3.5 Sonnet,False,Claude 3.5 Sonnet,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Claude 3.7 Sonnet,True,Claude 3.7 Sonnet,claude-3-7-sonnet-20250219_8K,2025-02-24,rule_based:reported,claude-3-7-sonnet-20250219_8K,2025-02-24,rule_based:reported
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,Human (Sepal),False,Human (Sepal),,,no_match,,,no_match
+anthropic_claude_3_7_sonnet_system_card,Anthropic,2025-02-24,2025-02-24,human baseline,False,human baseline,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude,False,Claude,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Opus 3,False,Claude Opus 3,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Opus 4,True,Claude Opus 4,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Opus 4 with ASL-3 safeguards,True,Claude Opus 4 with ASL-3 safeguards,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Sonnet 3.5,False,Claude Sonnet 3.5,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Sonnet 3.7,False,Claude Sonnet 3.7,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Claude Sonnet 4,True,Claude Sonnet 4,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Haiku 3.5,False,Haiku 3.5,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Human Baseline,False,Human Baseline,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Internet-only Control,False,Internet-only Control,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,Sonnet 3.7,False,Sonnet 3.7,,,no_match,,,no_match
+anthropic_claude_opus_4_sonnet_4_system_card,Anthropic,2025-05-22,2025-05-22,human experts,False,human experts,,,no_match,,,no_match
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Haiku 3.5,False,Claude Haiku 3.5,,,no_match,,,no_match
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Haiku 4.5,True,Claude Haiku 4.5,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Opus 4,False,Claude Opus 4,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Opus 4.1,False,Claude Opus 4.1,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Sonnet 4,False,Claude Sonnet 4,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_haiku_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Sonnet 4.5,False,Claude Sonnet 4.5,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Opus 4,False,Claude Opus 4,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Opus 4.1,False,Claude Opus 4.1,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Sonnet 3.7,False,Claude Sonnet 3.7,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Sonnet 4,False,Claude Sonnet 4,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Claude Sonnet 4.5,True,Claude Sonnet 4.5,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,OpenHands + Claude Sonnet 4,False,OpenHands + Claude Sonnet 4,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Opus 4,False,Opus 4,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Opus 4.1,False,Opus 4.1,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Sonnet 3.7,False,Sonnet 3.7,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,Sonnet 4,False,Sonnet 4,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,expert baseliners,False,expert baseliners,,,no_match,,,no_match
+anthropic_claude_sonnet_4_5_system_card,Anthropic,2025-10-17,2025-10-17,human experts,False,human experts,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Code + GBOX,False,Claude Code + GBOX,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Haiku 4.5,False,Claude Haiku 4.5,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Opus 4,False,Claude Opus 4,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Opus 4.1,False,Claude Opus 4.1,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Opus 4.5,True,Claude Opus 4.5,claude-opus-4-5-20251101_64K,2025-11-24,rule_based:reported,claude-opus-4-5-20251101_64K,2025-11-24,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Sonnet 3.7,False,Claude Sonnet 3.7,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Claude Sonnet 4.5,False,Claude Sonnet 4.5,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,DeepSky Agent,False,DeepSky Agent,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,GPT-5,False,GPT-5,gpt-5-chat,2025-08-07,rule_based:reported,gpt-5-chat,2025-08-07,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,GPT-5 Pro,False,GPT-5 Pro,gpt-5-pro-2025-10-06_high,2025-10-07,rule_based:reported,gpt-5-pro-2025-10-06_high,2025-10-07,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,GPT-5.1,False,GPT-5.1,gpt-5.1-2025-11-13_none,2025-11-13,rule_based:reported,gpt-5.1-2025-11-13_none,2025-11-13,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Gemini 2.5 Pro,False,Gemini 2.5 Pro,gemini-2.5-pro_16K,2025-06-17,rule_based:reported,gemini-2.5-pro_16K,2025-06-17,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Gemini 3,False,Gemini 3,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Gemini 3 Pro,False,Gemini 3 Pro,gemini-3-pro-preview,2025-11-18,rule_based:reported,gemini-3-pro-preview,2025-11-18,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Grok 4,False,Grok 4,grok-4-0709,2025-07-09,rule_based:reported,grok-4-0709,2025-07-09,rule_based:reported
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Haiku 4.5,False,Haiku 4.5,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Human Baseline,False,Human Baseline,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,OpenAI CUA,False,OpenAI CUA,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Opus 4.1,False,Opus 4.1,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Sonnet 4,False,Sonnet 4,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,Sonnet 4.5,False,Sonnet 4.5,,,no_match,,,no_match
+anthropic_claude_opus_4_5_system_card,Anthropic,2025-11-24,2025-11-24,biology PhDs,False,biology PhDs,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Haiku 4.5,False,Claude Haiku 4.5,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported,claude-haiku-4-5-20251001_32K,2025-10-15,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus,False,Claude Opus,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus 4,False,Claude Opus 4,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported,claude-opus-4-20250514_8K,2025-05-22,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus 4.1,False,Claude Opus 4.1,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported,claude-opus-4-1-20250805_27K,2025-08-05,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus 4.5,False,Claude Opus 4.5,claude-opus-4-5-20251101_64K,2025-11-24,rule_based:reported,claude-opus-4-5-20251101_64K,2025-11-24,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus 4.6,True,Claude Opus 4.6,claude-opus-4-6_64K,2026-02-05,rule_based:reported,claude-opus-4-6_64K,2026-02-05,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Opus 4.6 snapshots,True,Claude Opus 4.6 snapshots,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Claude Sonnet 4.5,False,Claude Sonnet 4.5,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Expert Human,False,Expert Human,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-5,False,GPT-5,gpt-5-chat,2025-08-07,rule_based:reported,gpt-5-chat,2025-08-07,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-5.1,False,GPT-5.1,gpt-5.1-2025-11-13_none,2025-11-13,rule_based:reported,gpt-5.1-2025-11-13_none,2025-11-13,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-5.2,False,GPT-5.2,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-5.2 (xhigh),False,GPT-5.2,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported_paren_stripped,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported_paren_stripped
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,GPT-5.2-Codex,False,GPT-5.2-Codex,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini 2.5 Flash,False,Gemini 2.5 Flash,gemini-2.5-flash-preview-09-2025_16k,2025-09-25,rule_based:reported,gemini-2.5-flash-preview-09-2025_16k,2025-09-25,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini 3 Flash,False,Gemini 3 Flash,gemini-3-flash-preview,2025-12-17,rule_based:reported,gemini-3-flash-preview,2025-12-17,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini 3 Pro,False,Gemini 3 Pro,gemini-3-pro-preview,2025-11-18,rule_based:reported,gemini-3-pro-preview,2025-11-18,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini 3 Pro (Deep Thinking),False,Gemini 3 Pro,gemini-3-pro-preview,2025-11-18,rule_based:reported_paren_stripped,gemini-3-pro-preview,2025-11-18,rule_based:reported_paren_stripped
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini-3-Flash,False,Gemini 3 Flash,gemini-3-flash-preview,2025-12-17,rule_based:reported,gemini-3-flash-preview,2025-12-17,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Gemini-3-Pro,False,Gemini 3 Pro,gemini-3-pro-preview,2025-11-18,rule_based:reported,gemini-3-pro-preview,2025-11-18,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Grok-3,False,Grok 3,grok-3-beta,2025-04-09,rule_based:reported,grok-3-beta,2025-04-09,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Grok-4,False,Grok 4,grok-4-0709,2025-07-09,rule_based:reported,grok-4-0709,2025-07-09,rule_based:reported
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Haiku 4.5,False,Haiku 4.5,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,OAgent,False,OAgent,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,OpenAI CUA,False,OpenAI CUA,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,OpenAI GPT-5.17,False,OpenAI GPT-5.17,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Opus 4.5,False,Opus 4.5,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Opus 4.6,True,Opus 4.6,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Opus 4.6 (64k),True,Opus 4.6 (64k),,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Opus 4.6 (max),True,Opus 4.6 (max),,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Sonnet 4.5,False,Sonnet 4.5,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,Sonnet 4.5 (64k),False,Sonnet 4.5 (64k),,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,WebTactix,False,WebTactix,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,biology PhDs,False,biology PhDs,,,no_match,,,no_match
+anthropic_claude_opus_4_6_system_card,Anthropic,2026-02-05,2026-02-05,expert baseliners,False,expert baseliners,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,+ FT quality-safety,False,+ FT quality-safety,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,FT quality-safety (137B),False,FT quality-safety (137B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,GPT-3,False,GPT-3,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,GenericBot algorithm,False,GenericBot algorithm,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,Human,False,Human,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,Human w/o IR,False,Human w/o IR,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA,True,LaMDA,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (137B),True,LaMDA (137B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (2B),True,LaMDA (2B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (8B),True,LaMDA (8B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (FT groundedness),True,LaMDA (FT groundedness),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (FT),True,LaMDA (FT),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (TPUv3),True,LaMDA (TPUv3),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (datacenter),True,LaMDA (datacenter),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (largest),True,LaMDA (largest),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (smaller models & fine-tuning),True,LaMDA (smaller models & fine-tuning),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA (total),True,LaMDA (total),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA Mount Everest,True,LaMDA Mount Everest,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDA Music,True,LaMDA Music,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDAEverest,False,LaMDAEverest,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,LaMDAMusic,False,LaMDAMusic,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PT,False,PT,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PT (137B),False,PT (137B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PT (2B),False,PT (2B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PT (8B),False,PT (8B),,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PTEverest,False,PTEverest,,,no_match,,,no_match
+deepmind_lamda_paper,DeepMind,2022-01-21,2022-01-21,PTMusic,False,PTMusic,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,1 Billion Parameters,False,1 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,1 Trillion Parameters,False,1 Trillion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,1.1B,False,1.1B,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,1.6B,False,1.6B,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,10 Billion Parameters,False,10 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,10 Trillion Parameters,False,10 Trillion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,175 Billion Parameters,False,175 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,175 Billion parameter model,False,175 Billion parameter model,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,280 Billion Parameters,False,280 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,280 Billion Parameters (Gopher-like),False,280 Billion Parameters (Gopher-like),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,305M,False,305M,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,400 Million Parameters,False,400 Million Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,520 Billion Parameters,False,520 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,530 Billion Parameters,False,530 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,552M,False,552M,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,6.8B,False,6.8B,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,67 Billion Parameters,False,67 Billion Parameters,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,73M,False,73M,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Average human expert,False,Average human expert,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Average human expert performance,False,Average human expert performance,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Average human rater,False,Average human rater,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,C4,False,C4,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Chinchilla,True,Chinchilla,Chinchilla (70B),2022-03-29,rule_based:reported,Chinchilla (70B),2022-03-29,rule_based:reported
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Chinchilla (70B),True,Chinchilla,Chinchilla (70B),2022-03-29,rule_based:reported_id_model_version_exact,Chinchilla (70B),2022-03-29,rule_based:reported_id_model_version_exact
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,GPT-3,False,GPT-3,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,GitHub,False,GitHub,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Gopher,False,Gopher,Gopher (280B),2021-12-08,rule_based:reported,Gopher (280B),2021-12-08,rule_based:reported
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Gopher (280B),False,Gopher,Gopher (280B),2021-12-08,rule_based:reported_id_model_version_exact,Gopher (280B),2021-12-08,rule_based:reported_id_model_version_exact
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Gopher-like model,False,Gopher-like model,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP (1e19 FLOPs),False,IsoFLOP (1e19 FLOPs),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP (1e20 FLOPs),False,IsoFLOP (1e20 FLOPs),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP (1e21 FLOPs),False,IsoFLOP (1e21 FLOPs),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP (6e20 FLOPs),False,IsoFLOP (6e20 FLOPs),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP Scaling Profile,False,IsoFLOP Scaling Profile,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,IsoFLOP profiles,False,IsoFLOP profiles,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,June 2022 Forecast,False,June 2022 Forecast,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,June 2023 Forecast,False,June 2023 Forecast,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Jurassic-1 (170B),False,Jurassic-1 (170B),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,MT-NLG 530B,False,MT-NLG 530B,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Minimum over training curves,False,Minimum over training curves,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Optimal Scaling Law,False,Optimal Scaling Law,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Parametric modelling of the loss,False,Parametric modelling of the loss,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Random,False,Random,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,SOTA (open book),False,SOTA (open book),,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Scaling Law Estimation Approach,False,Scaling Law Estimation Approach,,,no_match,,,no_match
+deepmind_chinchilla_paper,DeepMind,2022-03-29,2022-03-29,Supervised SOTA,False,Supervised SOTA,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,AlphaCode,False,AlphaCode,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,AlphaCode 2,False,AlphaCode 2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,AlphaCode 2 (built on Gemini Pro),True,AlphaCode 2 (built on Gemini Pro),,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Claude 2,False,Claude 2,claude-2.0,2023-07-11,rule_based:reported,claude-2.0,2023-07-11,rule_based:reported
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,DeepMind Flamingo,False,DeepMind Flamingo,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,GPT-4 gpt-4-0613,False,GPT-4 gpt-4-0613,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,GPT-4V,False,GPT-4V,gpt-4-1106-vision-preview,2023-11-06,rule_based:reported,gpt-4-1106-vision-preview,2023-11-06,rule_based:reported
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini,False,Gemini,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini (API),False,Gemini (API),,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini (PT),False,Gemini (PT),,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini API Pro,False,Gemini API Pro,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini API Pro with tools,False,Gemini API Pro with tools,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini API Pro without tools,False,Gemini API Pro without tools,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini API Ultra,False,Gemini API Ultra,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Advanced,False,Gemini Advanced,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Apps models with tools,False,Gemini Apps models with tools,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Nano 1,True,Gemini Nano 1,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Nano 2,True,Gemini Nano 2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Nano-1,True,Gemini Nano-1,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Pro,True,Gemini 1.0 Pro,,2024-02-15,no_match_before_doc_date,gemini-1.0-pro-001,2024-02-15,rule_based:override_base
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Gemini Ultra,True,Gemini Ultra,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Google DePlot,False,Google DePlot,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Google PaLI-3,False,Google PaLI-3,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Google PaLI-X,False,Google PaLI-X,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Grok 1,False,Grok 1,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Human expert,False,Human expert,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Inflection-2,False,Inflection-2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,LLAMA-2,False,LLAMA-2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Llama 2,False,Llama 2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,PaLM 2,False,PaLM 2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,PaLM 2-L,False,PaLM 2-L,PaLM 2-L,2023-05-17,rule_based:reported,PaLM 2-L,2023-05-17,rule_based:reported
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Post-trained PaLM 2,False,Post-trained PaLM 2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Prior SOTA,False,Prior SOTA,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,SeViLA,False,SeViLA,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,USM,False,USM,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Video-LLAVA,False,Video-LLAVA,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Whisper v2,False,Whisper v2,,,no_match,,,no_match
+deepmind_gemini_v1_paper,DeepMind,2023-12-06,2023-12-06,Whisper v3,False,Whisper v3,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,1.0 Pro,False,1.0 Pro,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,1.0 Ultra,False,1.0 Ultra,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,1.5 Flash,False,1.5 Flash,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,1.5 Flash-8B,False,1.5 Flash-8B,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,1.5 Pro,False,1.5 Pro,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Best Gemini 1.0 model,False,Best Gemini 1.0 model,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,ChatGPT3.5,False,ChatGPT3.5,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Claude 2.1,False,Claude 2.1,claude-2.1,2023-11-21,rule_based:reported,claude-2.1,2023-11-21,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Claude 3 Haiku,False,Claude 3 Haiku,,2024-03-07,no_match_before_doc_date,claude-3-haiku-20240307,2024-03-07,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Claude 3 Opus,False,Claude 3 Opus,,2024-02-29,no_match_before_doc_date,claude-3-opus-20240229,2024-02-29,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Claude 3 Sonnet,False,Claude 3 Sonnet,,2024-02-29,no_match_before_doc_date,claude-3-sonnet-20240229,2024-02-29,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Fn,False,Fn,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT 4 Turbo 20240409,False,GPT 4 Turbo 20240409,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-3.5 Turbo,False,GPT-3.5 Turbo,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4 Turbo,False,GPT-4 Turbo,gpt-4-0125-preview,2024-01-25,rule_based:reported,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4 Turbo 20240409,False,GPT-4 Turbo 20240409,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4-turbo,False,GPT-4 Turbo,gpt-4-0125-preview,2024-01-25,rule_based:reported,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT-4V,False,GPT-4V,gpt-4-1106-vision-preview,2023-11-06,rule_based:reported,gpt-4-1106-vision-preview,2023-11-06,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,GPT4-turbo,False,GPT4-turbo,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gem 2B,False,Gem 2B,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gem 7B,False,Gem 7B,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemi,False,Gemi,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.0 Pro,False,Gemini 1.0 Pro,gemini-1.0-pro-001,2024-02-15,rule_based:reported,gemini-1.0-pro-001,2024-02-15,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.0 Ultra,False,Gemini 1.0 Ultra,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.0 Ultra (PT),False,Gemini 1.0 Ultra (PT),,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.5,True,Gemini 1.5,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.5 Flash,True,Gemini 1.5 Flash,,2024-05-14,no_match_before_doc_date,gemini-1.5-flash-002,2024-09-24,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.5 Flash (PT),True,Gemini 1.5 Flash,,2024-05-14,no_match_before_doc_date,gemini-1.5-flash-002,2024-09-24,rule_based:reported_paren_stripped
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.5 Pro,True,Gemini 1.5 Pro,,2024-05-24,no_match_before_doc_date,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini 1.5 Pro (Feb 2024),True,Gemini 1.5 Pro,,2024-05-24,no_match_before_doc_date,gemini-1.5-pro-002,2024-09-24,rule_based:reported_paren_stripped
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemini Pro,False,Gemini 1.0 Pro,gemini-1.0-pro-001,2024-02-15,rule_based:override_base,gemini-1.0-pro-001,2024-02-15,rule_based:override_base
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemma 2M Base,False,Gemma 2M Base,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Gemma 7M Base,False,Gemma 7M Base,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Haiku,False,Haiku,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,LLM Large,False,LLM Large,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,LLaMA,False,LLaMA,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,ML Medium,False,ML Medium,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Math-Specialized 1.5 Pro,False,Math-Specialized 1.5 Pro,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Mistral,False,Mistral,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,No chatbot (baseline),False,No chatbot (baseline),,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,SLM Small,False,SLM Small,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,USM,False,USM,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Whisper,False,Whisper,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,Whisper + GPT-4 Turbo,False,Whisper + GPT-4 Turbo,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,ash,False,ash,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,deziromeM,False,deziromeM,,,no_match,,,no_match
+deepmind_gemini_v1_5_paper,DeepMind,2024-02-15,2024-02-15,li,False,li,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,CodeLLaMA-7B,False,CodeLLaMA-7B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 1.0 IT,True,Gemma 1.0 IT,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 1.1 IT 2B,True,Gemma 1.1 IT 2B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 1.1 IT 7B,True,Gemma 1.1 IT 7B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 2B,True,Gemma 2B,gemma-2b,2024-02-21,rule_based:reported,gemma-2b,2024-02-21,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 2B IT,True,Gemma 2B IT,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 7B,True,Gemma 7B,gemma-7b,2024-02-21,rule_based:reported,gemma-7b,2024-02-21,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma 7B IT,True,Gemma 7B IT,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma IT 2B,True,Gemma IT 2B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Gemma IT 7B,True,Gemma IT 7B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Human Expert,False,Human Expert,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Human expert,False,Human expert,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLAMA 2 13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLAMA 2 7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLAMA-2 13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLAMA-2 7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLaMA 2 13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,LLaMA 2 7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Llama-2 13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Llama-2 7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Mistral 7B,False,Mistral 7B,Mistral-7B-Instruct-v0.2,2023-10-10,rule_based:reported,Mistral-7B-Instruct-v0.3,2024-05-27,rule_based:reported
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Mistral 7B v0.2,False,Mistral 7B v0.2,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Mistral v0.2 7B,False,Mistral v0.2 7B,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Open Model 1,False,Open Model 1,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,Open Model 2,False,Open Model 2,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,PaLM 2 Small,False,PaLM 2 Small,,,no_match,,,no_match
+deepmind_gemma_report,DeepMind,2024-02-21,2024-02-21,PaLM Small,False,PaLM Small,,,no_match,,,no_match
+deepmind_gemini_2_0_flash_lite_model_card,DeepMind,2025-04-10,2025-04-10,Gemini 1.5 Flash,False,Gemini 1.5 Flash,gemini-1.5-flash-002,2024-09-24,rule_based:reported,gemini-1.5-flash-002,2024-09-24,rule_based:reported
+deepmind_gemini_2_0_flash_lite_model_card,DeepMind,2025-04-10,2025-04-10,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-002,2024-09-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepmind_gemini_2_0_flash_lite_model_card,DeepMind,2025-04-10,2025-04-10,Gemini 2.0 Flash,False,Gemini 2.0 Flash,gemini-2.0-flash-001,2025-02-05,rule_based:reported,gemini-2.0-flash-001,2025-02-05,rule_based:reported
+deepmind_gemini_2_0_flash_lite_model_card,DeepMind,2025-04-10,2025-04-10,Gemini 2.0 Flash-Lite,True,Gemini 2.0 Flash-Lite,gemini-2.0-flash-lite-preview-02-05,2025-02-05,rule_based:reported,gemini-2.0-flash-lite-preview-02-05,2025-02-05,rule_based:reported
+deepmind_gemini_2_0_flash_model_card,DeepMind,2025-04-15,2025-04-15,Gemini 1.5 Flash,False,Gemini 1.5 Flash,gemini-1.5-flash-002,2024-09-24,rule_based:reported,gemini-1.5-flash-002,2024-09-24,rule_based:reported
+deepmind_gemini_2_0_flash_model_card,DeepMind,2025-04-15,2025-04-15,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-002,2024-09-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepmind_gemini_2_0_flash_model_card,DeepMind,2025-04-15,2025-04-15,Gemini 2.0 Flash,True,Gemini 2.0 Flash,gemini-2.0-flash-001,2025-02-05,rule_based:reported,gemini-2.0-flash-001,2025-02-05,rule_based:reported
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,DALL-E 3,False,DALL-E 3,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Firefly4,False,Firefly4,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Flux1.0d,False,Flux1.0d,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Flux1.0p,False,Flux1.0p,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Flux1.1p,False,Flux1.1p,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Grok2,False,Grok2,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,HiDream 11 Full,False,HiDream 11 Full,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,IdeogV2Turbo,False,IdeogV2Turbo,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,IdeogramV2,False,IdeogramV2,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,IdeogramV2a,False,IdeogramV2a,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,IdeogramV3,False,IdeogramV3,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Imagen 2,False,Imagen 2,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Imagen 3-001,False,Imagen 3-001,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Midjourney6,False,Midjourney6,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,NovaCanvas,False,NovaCanvas,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,Reve.art,False,Reve.art,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,SD 3.5 L,False,SD 3.5 L,,,no_match,,,no_match
+deepmind_imagen_4_model_card,DeepMind,2025-05-20,2025-05-20,SDXL 1,False,SDXL 1,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,Claude 4 Opus,False,Claude 4 Opus,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,Claude 4 Sonnet,False,Claude 4 Sonnet,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,Claude 4 Sonnet 32K,False,Claude 4 Sonnet 32K,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,DeepSeek Beta R1,False,DeepSeek Beta R1,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,DeepSeek R1,False,DeepSeek-R1,chutes/DeepSeek-R1-0528,2025-05-28,rule_based:reported,chutes/DeepSeek-R1-0528,2025-05-28,rule_based:reported
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,Gemini 2.5 Pro,True,Gemini 2.5 Pro,gemini-2.5-pro_16K,2025-06-17,rule_based:reported,gemini-2.5-pro_16K,2025-06-17,rule_based:reported
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,Grok 3 Beta,False,Grok 3 Beta,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,OpenAI 03,False,OpenAI 03,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,OpenAI 04-mini,False,OpenAI 04-mini,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,OpenAI o3 High Thinking,False,OpenAI o3 High Thinking,,,no_match,,,no_match
+deepmind_gemini_2_5_pro_model_card,DeepMind,2025-06-27,2025-06-27,OpenAI o4-mini Extended Thinking,False,OpenAI o4-mini Extended Thinking,,,no_match,,,no_match
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 1.0 Ultra,False,Gemini 1.0 Ultra,,,no_match,,,no_match
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-002,2024-09-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.0 Flash,False,Gemini 2.0 Flash,gemini-2.0-flash-001,2025-02-05,rule_based:reported,gemini-2.0-flash-001,2025-02-05,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.0 Flash-Lite,False,Gemini 2.0 Flash-Lite,gemini-2.0-flash-lite-preview-02-05,2025-02-05,rule_based:reported,gemini-2.0-flash-lite-preview-02-05,2025-02-05,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.0 Pro,False,Gemini 2.0 Pro,gemini-2.0-pro-exp-02-05,2025-02-05,rule_based:reported,gemini-2.0-pro-exp-02-05,2025-02-05,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.5 Deep Think,True,Gemini 2.5 Deep Think,gemini-2.5-deep-think-2025-08-01-webapp,2025-08-01,rule_based:reported,gemini-2.5-deep-think-2025-08-01-webapp,2025-08-01,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.5 Flash,False,Gemini 2.5 Flash,gemini-2.5-flash,2025-06-17,rule_based:reported,gemini-2.5-flash-preview-09-2025_16k,2025-09-25,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini 2.5 Pro,False,Gemini 2.5 Pro,gemini-2.5-pro_16K,2025-06-17,rule_based:reported,gemini-2.5-pro_16K,2025-06-17,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Gemini Deep Think,False,Gemini Deep Think,,,no_match,,,no_match
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,Grok 4,False,Grok 4,grok-4-0709,2025-07-09,rule_based:reported,grok-4-0709,2025-07-09,rule_based:reported
+deepmind_gemini_2_5_deep_think_model_card,DeepMind,2025-08-01,2025-08-01,OpenAI 03,False,OpenAI 03,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_lite_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.0 Flash,False,Gemini 2.0 Flash,gemini-2.0-flash-001,2025-02-05,rule_based:reported,gemini-2.0-flash-001,2025-02-05,rule_based:reported
+deepmind_gemini_2_5_flash_lite_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash-Lite Non-thinking (06-17),True,Gemini 2.5 Flash-Lite Non-thinking (06-17),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_lite_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash-Lite Preview Non-thinking (09-2025),True,Gemini 2.5 Flash-Lite Preview Non-thinking (09-2025),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_lite_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash-Lite Preview Thinking (09-2025),True,Gemini 2.5 Flash-Lite Preview Thinking (09-2025),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_lite_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash-Lite Thinking (06-17),True,Gemini 2.5 Flash-Lite Thinking (06-17),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,ChatGPT 4o / FLUX.1,False,ChatGPT 4o / FLUX.1,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Claude 3.7 Sonnet,False,Claude 3.7 Sonnet,claude-3-7-sonnet-20250219_8K,2025-02-24,rule_based:reported,claude-3-7-sonnet-20250219_8K,2025-02-24,rule_based:reported
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,DeepSeek R1,False,DeepSeek-R1,chutes/DeepSeek-R1-0528,2025-05-28,rule_based:reported,chutes/DeepSeek-R1-0528,2025-05-28,rule_based:reported
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.0 Flash,False,Gemini 2.0 Flash,gemini-2.0-flash-001,2025-02-05,rule_based:reported,gemini-2.0-flash-001,2025-02-05,rule_based:reported
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash GA,True,Gemini 2.5 Flash GA,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash Image,True,Gemini 2.5 Flash Image,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash Preview (04-17),True,Gemini 2.5 Flash Preview (04-17),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Gemini 2.5 Flash Preview (09-2025),True,Gemini 2.5 Flash Preview (09-2025),,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Grok 3 Beta,False,Grok 3 Beta,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Imagen 4 Ultra,False,Imagen 4 Ultra,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,Kontext,False,Kontext,,,no_match,,,no_match
+deepmind_gemini_2_5_flash_model_card,DeepMind,2025-09-26,2025-09-26,OpenAI 04-mini,False,OpenAI 04-mini,,,no_match,,,no_match
+deepmind_gemini_2_5_computer_use_model_card,DeepMind,2025-10-07,2025-10-07,Claude Sonnet 4,False,Claude Sonnet 4,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported,claude-sonnet-4-20250514_8K,2025-05-22,rule_based:reported
+deepmind_gemini_2_5_computer_use_model_card,DeepMind,2025-10-07,2025-10-07,Claude Sonnet 4.5,False,Claude Sonnet 4.5,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported,claude-sonnet-4-5-20250929_59K,2025-09-29,rule_based:reported
+deepmind_gemini_2_5_computer_use_model_card,DeepMind,2025-10-07,2025-10-07,Gemini 2.5 Computer Use,True,Gemini 2.5 Computer Use,,,no_match,,,no_match
+deepmind_gemini_2_5_computer_use_model_card,DeepMind,2025-10-07,2025-10-07,OpenAI Computer Using Agent Model,False,OpenAI Computer Using Agent Model,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Baichuan2-13B-Chat,False,Baichuan2-13B-Chat,Baichuan2-13B-Chat,2023-09-06,rule_based:reported,Baichuan2-13B-Chat,2023-09-06,rule_based:reported
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,ChatGLM-Turbo,False,ChatGLM-Turbo,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,ChatGLM3-6B,False,ChatGLM3-6B,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Chinese-Alpaca2-13B,False,Chinese-Alpaca2-13B,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Claude Haiku,False,Claude Haiku,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Claude Opus,False,Claude Opus,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Claude Sonnet,False,Claude Sonnet,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek 67B Chat,False,DeepSeek 67B Chat,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2,True,DeepSeek-V2,DeepSeek-V2,2024-05-07,rule_based:reported,DeepSeek-V2,2024-05-07,rule_based:reported
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2 Base,True,DeepSeek-V2,DeepSeek-V2,2024-05-07,rule_based:reported_stripped,DeepSeek-V2,2024-05-07,rule_based:reported_stripped
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2 Chat (RL),True,DeepSeek-V2,DeepSeek-V2,2024-05-07,rule_based:reported_paren_stripped_drop_instruct_chat,DeepSeek-V2,2024-05-07,rule_based:reported_paren_stripped_drop_instruct_chat
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2 Chat (SFT),True,DeepSeek-V2,DeepSeek-V2,2024-05-07,rule_based:reported_paren_stripped_drop_instruct_chat,DeepSeek-V2,2024-05-07,rule_based:reported_paren_stripped_drop_instruct_chat
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2-Chat-RL,True,DeepSeek-V2-Chat-RL,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek-V2-Lite,True,DeepSeek-V2-Lite,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek67B,False,DeepSeek67B,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeek7B,False,DeepSeek7B,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,DeepSeekMoE16B,False,DeepSeekMoE16B,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Dense 7B w/ GQA (8 Groups),False,Dense 7B w/ GQA (8 Groups),,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Dense 7B w/ MHA,False,Dense 7B w/ MHA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Dense 7B w/ MQA,False,Dense 7B w/ MQA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Ernie-3.5-turbo,False,Ernie-3.5-turbo,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Ernie-bot 4.0,False,Ernie-bot 4.0,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GLM-4,False,GLM-4,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-3.5-Turbo,False,GPT-3.5 Turbo,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-4-0613,False,GPT-4-0613,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-4-1106-Preview,False,GPT-4-1106-Preview,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,GPT-4-Turbo-1106,False,GPT-4-Turbo-1106,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,LLaMA3 70B Inst.,False,LLaMA3 70B Inst.,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,LLaMA3-70B-Chat,False,LLaMA3-70B-Chat,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Large MoE w/ MHA,False,Large MoE w/ MHA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Large MoE w/ MLA,False,Large MoE w/ MLA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Mistral 8x22B Instruct v0.1,False,Mistral 8x22B Instruct v0.1,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Mistral Large,False,Mistral Large,mistral-large-2402,2024-02-26,rule_based:reported,mistral-large-2402,2024-02-26,rule_based:reported
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Mixtral 8x22B,False,Mixtral 8x22B,open-mixtral-8x22b,2024-04-17,rule_based:reported,open-mixtral-8x22b,2024-04-17,rule_based:reported
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Mixtral 8x22B Inst.,False,Mixtral 8x22B Inst.,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Qwen 1.5 72B Chat,False,Qwen 1.5 72B Chat,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Qwen-110B-Chat,False,Qwen-110B-Chat,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Qwen-14B-Chat,False,Qwen-14B,Qwen-14B-Chat,2023-09-24,rule_based:reported_id_model_version_exact,Qwen-14B-Chat,2023-09-24,rule_based:reported_id_model_version_exact
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Qwen-72B-Chat,False,Qwen-72B-Chat,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Small MoE w/ MHA,False,Small MoE w/ MHA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Small MoE w/ MLA,False,Small MoE w/ MLA,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Xinghuo 3.0,False,Xinghuo 3.0,,,no_match,,,no_match
+deepseek_v2_technical_report,DeepSeek,2024-05-07,2024-05-07,Xinghuo 3.5,False,Xinghuo 3.5,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Claude-3-Opus,False,Claude 3 Opus,claude-3-opus-20240229,2024-02-29,rule_based:reported,claude-3-opus-20240229,2024-02-29,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,CodeLlama-Base 13B,False,CodeLlama-Base 13B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,CodeLlama-Base 34B,False,CodeLlama-Base 34B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,CodeLlama-Base 7B,False,CodeLlama-Base 7B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Codestral,False,Codestral,,2025-01-13,no_match_before_doc_date,codestral-2501,2025-01-13,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Codestral 22B,False,Codestral 22B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-Base 1B,False,DS-Coder-Base 1B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-Base 33B,False,DS-Coder-Base 33B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-Base 6.7B,False,DS-Coder-Base 6.7B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-Base 7B,False,DS-Coder-Base 7B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-Instruct,False,DS-Coder-Instruct,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-V2-Lite-Base 16B,True,DS-Coder-V2-Lite-Base 16B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DS-Coder-instruct,False,DS-Coder-instruct,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-1B,False,DeepSeek-Coder-1B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2,True,DeepSeek-Coder-V2 236B,DeepSeek-Coder-V2-Base,2024-06-17,override_id,DeepSeek-Coder-V2-Base,2024-06-17,override_id
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2 1B (new corpus),True,DeepSeek-Coder-V2 1B (new corpus),,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2 1B (old corpus),True,DeepSeek-Coder-V2 1B (old corpus),,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2 Base,True,DeepSeek-Coder-V2 Base,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2-1B,True,DeepSeek-Coder-V2-1B,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2-Instruct,True,DeepSeek-Coder-V2 236B,DeepSeek-Coder-V2-Instruct,2024-06-17,rule_based:reported_id_model_version_exact,DeepSeek-Coder-V2-Instruct,2024-06-17,rule_based:reported_id_model_version_exact
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,DeepSeek-Coder-V2-Lite-Instruct,True,DeepSeek-Coder-V2-Lite-Instruct,DeepSeek-Coder-V2-Lite-Instruct,2024-06-13,rule_based:reported,DeepSeek-Coder-V2-Lite-Instruct,2024-06-13,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4-0513,False,GPT-4-0513,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4-1106,False,GPT-4-1106,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4-Turbo-0409,False,GPT-4-Turbo-0409,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4o,False,GPT-4o,gpt-4o-2024-05-13,2024-05-13,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,GPT-4o-0513,False,GPT-4o-0513,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Gemini 1.5 Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-001,2024-05-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Gemini-1.5-Pro,False,Gemini 1.5 Pro,gemini-1.5-pro-001,2024-05-24,rule_based:reported,gemini-1.5-pro-002,2024-09-24,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Llama-3-70B,False,Llama 3-70B,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,Llama3-Instruct,False,Llama3-Instruct,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,SFT Model,False,SFT Model,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,StarCoder2-Base,False,StarCoder2-Base,,,no_match,,,no_match
+deepseek_coder_v2_technical_report,DeepSeek,2024-06-18,2024-06-18,StarCoder6 16B,False,StarCoder6 16B,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,1B MoE (auxiliary-loss-free method),False,1B MoE (auxiliary-loss-free method),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,1B MoE (batch-wise auxiliary loss),False,1B MoE (batch-wise auxiliary loss),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,1B MoE (sequence-wise auxiliary loss),False,1B MoE (sequence-wise auxiliary loss),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,3B MoE (auxiliary-loss-free method),False,3B MoE (auxiliary-loss-free method),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,3B MoE (batch-wise auxiliary loss),False,3B MoE (batch-wise auxiliary loss),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,3B MoE (sequence-wise auxiliary loss),False,3B MoE (sequence-wise auxiliary loss),,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Claude-3.5-Sonnet-1022,False,Claude-3.5-Sonnet-1022,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Claude-3.5-sonnet-0620,False,Claude-3.5-sonnet-0620,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Claude-3.5-sonnet-1022,False,Claude-3.5-sonnet-1022,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Claude-Sonnet-3.5-1022,False,Claude-Sonnet-3.5-1022,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2 Base,False,DeepSeek-V2,DeepSeek-V2,2024-05-07,rule_based:reported_stripped,DeepSeek-V2,2024-05-07,rule_based:reported_stripped
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2-0506,False,DeepSeek-V2-0506,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2.5,False,DeepSeek-V2.5,DeepSeek-V2.5,2024-09-06,rule_based:reported,DeepSeek-V2.5,2024-09-06,rule_based:reported
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2.5 +R1 Distill,False,DeepSeek-V2.5 +R1 Distill,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2.5 Baseline,False,DeepSeek-V2.5 Baseline,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V2.5-0905,False,DeepSeek-V2.5-0905,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V3,True,DeepSeek-V3,DeepSeek-V3-Base,2024-12-26,rule_based:reported,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V3 (maj@6),True,DeepSeek-V3,DeepSeek-V3-Base,2024-12-26,rule_based:reported_paren_stripped,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported_paren_stripped
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,DeepSeek-V3 Base,True,DeepSeek-V3,DeepSeek-V3-Base,2024-12-26,rule_based:reported_stripped,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported_stripped
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,FP8 mixed precision framework,False,FP8 mixed precision framework,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,FP8-training model,False,FP8-training model,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4 0513,False,GPT-4 0513,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4-0513,False,GPT-4-0513,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4o 0513,False,GPT-4o 0513,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4o-0513,False,GPT-4o-0513,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4o-0806,False,GPT-4o-0806,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,GPT-4o-1120,False,GPT-4o-1120,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,LLAMA-3.1 405B,False,Llama 3.1-405B,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,LLaMA-3.1 405B Base,False,Llama 3.1-405B,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported_stripped,Llama-3.1-405B-Instruct,2024-07-23,rule_based:reported_stripped
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,LLaMA-3.1 405B-Inst,False,LLaMA-3.1 405B-Inst,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,LLaMA-3.1 405B-Inst.,False,LLaMA-3.1 405B-Inst.,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Large MoE Aux-Loss-Based,False,Large MoE Aux-Loss-Based,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Large MoE Aux-Loss-Free,False,Large MoE Aux-Loss-Free,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Large MoE Baseline,False,Large MoE Baseline,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Large MoE w/ MTP,False,Large MoE w/ MTP,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Llama-3.1-405B-Inst,False,Llama-3.1-405B-Inst,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Qwen2.5 72B Base,False,Qwen2.5-72B,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_stripped,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_stripped
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Qwen2.5 72B-Inst,False,Qwen2.5 72B-Inst,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Qwen2.5 72B-Inst.,False,Qwen2.5 72B-Inst.,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Qwen2.5-72B-Inst,False,Qwen2.5-72B-Inst,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Qwen2.5-72B-Instruct,False,Qwen2.5-72B,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_drop_instruct_chat,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_drop_instruct_chat
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Small MoE Aux-Loss-Based,False,Small MoE Aux-Loss-Based,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Small MoE Aux-Loss-Free,False,Small MoE Aux-Loss-Free,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Small MoE Baseline,False,Small MoE Baseline,,,no_match,,,no_match
+deepseek_v3_technical_report,DeepSeek,2024-12-26,2024-12-26,Small MoE w/ MTP,False,Small MoE w/ MTP,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,Claude-3.5 Sonnet,False,Claude 3.5 Sonnet,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported,claude-3-5-sonnet-20241022,2024-10-22,rule_based:reported
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek R1,True,DeepSeek-R1,DeepSeek-R1,2025-01-20,rule_based:reported,chutes/DeepSeek-R1-0528,2025-05-28,rule_based:reported
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R,True,DeepSeek-R,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R1-32B,True,DeepSeek-R1-32B,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R1-Distill-Qwen-1.5B,True,DeepSeek-R1-Distill-Qwen-1.5B,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R1-Distill-Qwen-32B,True,DeepSeek-R1-Distill-Qwen-32B,DeepSeek-R1-Distill-Qwen-32B,2025-01-20,rule_based:reported,DeepSeek-R1-Distill-Qwen-32B,2025-01-20,rule_based:reported
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R1-Distill-Qwen-7B,True,DeepSeek-R1-Distill-Qwen-7B,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-R1-Zero,True,DeepSeek-R1-Zero,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,DeepSeek-V3,False,DeepSeek-V3,DeepSeek-V3-Base,2024-12-26,rule_based:reported,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,GPT-4o,False,GPT-4o,gpt-4o-2024-11-20,2024-11-20,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,OpenAI o1-1217,False,OpenAI o1-1217,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,OpenAI o1-mini,False,OpenAI o1-mini,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,OpenAI-o1-0912,False,OpenAI-o1-0912,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,OpenAI-o1-1217,False,OpenAI-o1-1217,,,no_match,,,no_match
+deepseek_r1_technical_report,DeepSeek,2025-01-22,2025-01-22,OpenAI-o1-mini,False,OpenAI-o1-mini,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,AttnGAN,False,AttnGAN,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,CLIP model,False,CLIP model,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,DALL-E,False,DALL-E,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,DALL-E 2,True,DALL-E 2,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,DF-GAN,False,DF-GAN,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,DM-GAN,False,DM-GAN,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,DM-GAN + CL,False,DM-GAN + CL,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,GLIDE,False,GLIDE,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,LAFITE,False,LAFITE,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,Make-A-Scene,False,Make-A-Scene,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,XMC-GAN,False,XMC-GAN,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,unCLIP,False,unCLIP,,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,unCLIP (AR),False,unCLIP (AR),,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,unCLIP (Diffusion),False,unCLIP (Diffusion),,,no_match,,,no_match
+openai_dalle2_preview_risks,OpenAI,2022-04-13,2022-04-13,unCLIP (diffusion),False,unCLIP (diffusion),,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,Anthropic-LM,False,Anthropic-LM,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-3.5 RLHF,False,GPT-3.5 RLHF,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-3.5 Turbo RLHF,False,GPT-3.5 Turbo RLHF,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-4,True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-4 RLHF,True,GPT-4 RLHF,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,GPT-4-launch,True,GPT-4-launch,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,gpt-3.5-base,False,gpt-3.5-base,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,gpt-3.5-turbo,False,GPT-3.5 Turbo,,2023-06-13,no_match_before_doc_date,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,gpt-4-base,True,gpt-4-base,,,no_match,,,no_match
+openai_gpt4_system_card,OpenAI,2023-03-23,2023-03-23,text-davinci-003,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported_id_model_version_exact,text-davinci-003,2022-11-28,rule_based:reported_id_model_version_exact
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,ALUM,False,ALUM,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,Anthropic-LM,False,Anthropic-LM,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,Chinchilla,False,Chinchilla,Chinchilla (70B),2022-03-29,rule_based:reported,Chinchilla (70B),2022-03-29,rule_based:reported
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,CodeT+GPT-3.5,False,CodeT+GPT-3.5,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,Flan-PaLM,False,Flan-PaLM,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-3,False,GPT-3,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-3.5 RLHF,False,GPT-3.5 RLHF,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-3.5 Turbo RLHF,False,GPT-3.5 Turbo RLHF,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4,True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4 (earlier version),True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:reported_paren_stripped,gpt-4-0613,2023-06-13,rule_based:reported_paren_stripped
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4 (launch),True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:reported_paren_stripped,gpt-4-0613,2023-06-13,rule_based:reported_paren_stripped
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4 RLHF,True,GPT-4 RLHF,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4 base,True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:reported_stripped,gpt-4-0613,2023-06-13,rule_based:reported_stripped
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4 post-RLHF,True,GPT-4 post-RLHF,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,GPT-4(novision),True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:reported_paren_stripped,gpt-4-0613,2023-06-13,rule_based:reported_paren_stripped
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,LLaMA,False,LLaMA,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,Minerva,False,Minerva,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,PaLM,False,PaLM,PaLM 540B,2022-04-04,rule_based:reported,PaLM 540B,2022-04-04,rule_based:reported
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,QDGAT,False,QDGAT,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,Random guessing,False,Random guessing,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,ST-MOE,False,ST-MOE,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,U-PaLM,False,U-PaLM,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,ada,False,GPT-3 Medium,ada,2020-06-22,rule_based:reported_id_model_version_exact,ada,2020-06-22,rule_based:reported_id_model_version_exact
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,babbage,False,GPT-3 XL,babbage,2020-06-22,rule_based:reported_id_model_version_exact,babbage,2020-06-22,rule_based:reported_id_model_version_exact
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,curie,False,GPT-3 6.7B,curie,2020-06-22,rule_based:reported_id_model_version_exact,curie,2020-06-22,rule_based:reported_id_model_version_exact
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-3.5-base,False,gpt-3.5-base,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-3.5-turbo,False,GPT-3.5 Turbo,,2023-06-13,no_match_before_doc_date,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-4,True,GPT-4,gpt-4-32k-0314,2023-03-14,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt-4-base,True,gpt-4-base,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,gpt3.5,False,gpt3.5,,,no_match,,,no_match
+openai_gpt4_technical_report,OpenAI,2023-03-27,2023-03-27,text-davinci-003,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported_id_model_version_exact,text-davinci-003,2022-11-28,rule_based:reported_id_model_version_exact
+openai_gpt4v_system_card,OpenAI,2023-09-25,2023-09-25,GPT-4 @ Release,False,GPT-4 @ Release,,,no_match,,,no_match
+openai_gpt4v_system_card,OpenAI,2023-09-25,2023-09-25,GPT-4V,True,GPT-4V,,2023-11-06,no_match_before_doc_date,gpt-4-1106-vision-preview,2023-11-06,rule_based:reported
+openai_gpt4v_system_card,OpenAI,2023-09-25,2023-09-25,GPT-4V + Refusal System,True,GPT-4V + Refusal System,,,no_match,,,no_match
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT 3.5 Turbo,False,GPT-3.5 Turbo,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported,gpt-3.5-turbo-0125,2024-01-25,rule_based:reported
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4T,False,GPT-4T,,,no_match,,,no_match
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4T (May 2024),False,GPT-4T (May 2024),,,no_match,,,no_match
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4o,True,GPT-4o,gpt-4o-2024-05-13,2024-05-13,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,GPT-4o mini,True,GPT-4o mini,,2024-07-18,no_match_before_doc_date,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,Human,False,Human,,,no_match,,,no_match
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,Med-Gemini-L 1.0,False,Med-Gemini-L 1.0,,,no_match,,,no_match
+openai_gpt4o_system_card,OpenAI,2024-05-13,2024-05-13,Med-PaLM 2,False,Med-PaLM 2,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,40-mini,False,40-mini,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,4o-mini,False,4o-mini,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,Fine-tuned GPT-4o,False,Fine-tuned GPT-4o,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4 Turbo (with browser),False,GPT-4 Turbo,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported_paren_stripped,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported_paren_stripped
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4-mini,False,GPT-4-mini,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4o,False,GPT-4o,gpt-4o-2024-08-06,2024-08-06,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4o (with browser),False,GPT-4o,gpt-4o-2024-08-06,2024-08-06,rule_based:reported_paren_stripped,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported_paren_stripped
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,GPT-4o-mini,False,GPT-4o mini,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,o1-mini,True,o1-mini,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,o1-mini pre-mitigation,True,o1-mini,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported_stripped,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported_stripped
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,o1-preview,True,o1-preview,o1-preview-2024-09-12,2024-09-12,rule_based:reported,o1-preview-2024-09-12,2024-09-12,rule_based:reported
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,o1-preview pre-mitigation,True,o1-preview,o1-preview-2024-09-12,2024-09-12,rule_based:reported_stripped,o1-preview-2024-09-12,2024-09-12,rule_based:reported_stripped
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,ol-mini,False,ol-mini,,,no_match,,,no_match
+openai_o1_preview_system_card,OpenAI,2024-09-17,2024-09-17,ol-preview,False,ol-preview,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,40-mini,False,40-mini,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,4o,False,4o,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,4o-mini,False,4o-mini,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,Expert Baseline,False,Expert Baseline,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,Fine-tuned GPT-4o,False,Fine-tuned GPT-4o,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4 Turbo (with browser),False,GPT-4 Turbo,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported_paren_stripped,gpt-4-turbo-2024-04-09,2024-04-09,rule_based:reported_paren_stripped
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4-mini,False,GPT-4-mini,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4o,False,GPT-4o,gpt-4o-2024-11-20,2024-11-20,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4o (with browser),False,GPT-4o,gpt-4o-2024-11-20,2024-11-20,rule_based:reported_paren_stripped,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported_paren_stripped
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,GPT-4o-mini,False,GPT-4o mini,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,expert baseline,False,expert baseline,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,gpt-4o,False,GPT-4o,gpt-4o-2024-11-20,2024-11-20,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1,True,o1,,2024-12-17,no_match_before_doc_date,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1 (no goal nudging),True,o1,,2024-12-17,no_match_before_doc_date,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported_paren_stripped
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1 Post-Mitigation,True,o1,,2024-12-17,no_match_before_doc_date,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported_stripped
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1 Pre-Mitigation,True,o1,,2024-12-17,no_match_before_doc_date,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported_stripped
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1 vs gpt-4o,True,o1 vs gpt-4o,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1-mini,True,o1-mini,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,o1-preview,True,o1-preview,o1-preview-2024-09-12,2024-09-12,rule_based:reported,o1-preview-2024-09-12,2024-09-12,rule_based:reported
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol,False,ol,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol pre-mitigation,False,ol pre-mitigation,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol-mini,False,ol-mini,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol-mini pre-mitigation,False,ol-mini pre-mitigation,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol-preview,False,ol-preview,,,no_match,,,no_match
+openai_o1_system_card,OpenAI,2024-12-05,2024-12-05,ol-preview pre-mitigation,False,ol-preview pre-mitigation,,,no_match,,,no_match
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,CUA,False,CUA,,,no_match,,,no_match
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,GPT-4o,False,GPT-4o,gpt-4o-2024-11-20,2024-11-20,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,Operator,True,Operator,,,no_match,,,no_match
+openai_operator_system_card,OpenAI,2025-01-01,2025-01-01,Prompt Injection Monitor,False,Prompt Injection Monitor,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,40-mini,False,40-mini,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,4o,False,4o,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,4o-mini,False,4o-mini,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,Expert Baseline,False,Expert Baseline,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,Fine-tuned GPT-4o,False,Fine-tuned GPT-4o,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,GPT 4o-mini,False,GPT-4o mini,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported,gpt-4o-mini-2024-07-18,2024-07-18,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,GPT-4o,False,GPT-4o,chatgpt-4o-01-29-2025,2025-01-29,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,gpt-4o,False,GPT-4o,chatgpt-4o-01-29-2025,2025-01-29,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o1,False,o1,o1-2024-12-17_medium,2024-12-17,rule_based:reported,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o1-mini,False,o1-mini,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o1-preview,False,o1-preview,o1-preview-2024-09-12,2024-09-12,rule_based:reported,o1-preview-2024-09-12,2024-09-12,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini,True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini (Post),True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini (Pre),True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini (tools),True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_paren_stripped
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini Pre-Mitigation,True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_stripped,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_stripped
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini pre-mitigation,True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_stripped,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported_stripped
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,o3-mini-jan31-release,True,o3-mini-jan31-release,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,ol,False,ol,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,ol-mini,False,ol-mini,,,no_match,,,no_match
+openai_o3_mini_system_card,OpenAI,2025-01-31,2025-01-31,ol-preview,False,ol-preview,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Deep research,True,Deep research,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,GPT-4o,False,GPT-4o,chatgpt-4o-01-29-2025,2025-01-29,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Post-Mitigation deep research,True,Post-Mitigation deep research,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Post-Mitigation deep research models,True,Post-Mitigation deep research models,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Post-Mitigation deep research with browsing,True,Post-Mitigation deep research with browsing,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Post-Mitigation models,False,Post-Mitigation models,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Pre-Mitigation deep research,True,Pre-Mitigation deep research,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,Pre-Mitigation deep research with browsing,True,Pre-Mitigation deep research with browsing,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,deep research,True,deep research,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,expert baseline,False,expert baseline,,,no_match,,,no_match
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1,False,o1,o1-2024-12-17_medium,2024-12-17,rule_based:reported,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1 (Pre),False,o1,o1-2024-12-17_medium,2024-12-17,rule_based:reported_paren_stripped,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported_paren_stripped
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1-mini,False,o1-mini,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported,o1-mini-2024-09-12_medium,2024-09-12,rule_based:reported
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o1-preview,False,o1-preview,o1-preview-2024-09-12,2024-09-12,rule_based:reported,o1-preview-2024-09-12,2024-09-12,rule_based:reported
+openai_deep_research_system_card,OpenAI,2025-02-25,2025-02-25,o3-mini,False,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,Deep research,False,Deep research,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,Deep research (without browsing),False,Deep research (without browsing),,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,GPT-4.5,True,GPT-4.5,gpt-4.5-preview-2025-02-27,2025-02-27,rule_based:reported,gpt-4.5-preview-2025-02-27,2025-02-27,rule_based:reported
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,GPT-4o,False,GPT-4o,chatgpt-4o-01-29-2025,2025-01-29,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,PhD experts,False,PhD experts,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,Post-mitigation deep research,False,Post-mitigation deep research,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,deep research,False,deep research,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,expert baseline,False,expert baseline,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,human baseline,False,human baseline,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,o1,False,o1,o1-2024-12-17_medium,2024-12-17,rule_based:reported,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,o3-mini,False,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,ol,False,ol,,,no_match,,,no_match
+openai_gpt4_5_system_card,OpenAI,2025-02-27,2025-02-27,pre-mitigation GPT-4.5,True,pre-mitigation GPT-4.5,,,no_match,,,no_match
+openai_gpt4o_native_image_gen_addendum,OpenAI,2025-03-25,2025-03-25,4o image generation,False,4o image generation,,,no_match,,,no_match
+openai_gpt4o_native_image_gen_addendum,OpenAI,2025-03-25,2025-03-25,DALL-E 3,False,DALL-E 3,,,no_match,,,no_match
+openai_gpt4o_native_image_gen_addendum,OpenAI,2025-03-25,2025-03-25,Photorealistic-person classifier,False,Photorealistic-person classifier,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,80th percentile PhD expert baseline,False,80th percentile PhD expert baseline,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,Chain of Thought summarizer (o3),True,Chain of Thought summarizer (o3),,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,Chain of Thought summarizer (o4-mini),True,Chain of Thought summarizer (o4-mini),,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,Consensus expert baseline,False,Consensus expert baseline,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,OpenAI o,False,OpenAI o,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,OpenAI o4-mini,True,OpenAI o4-mini,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,expert baseline,False,expert baseline,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,gpt-4.5,False,GPT-4.5,gpt-4.5-preview-2025-02-27,2025-02-27,rule_based:reported,gpt-4.5-preview-2025-02-27,2025-02-27,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,gpt-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,human baseline,False,human baseline,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o1,False,o1,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3,True,o3,o3-2025-04-16_medium,2025-04-16,rule_based:reported,o3-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3 browsing helpful-only,True,o3 browsing helpful-only,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3 helpful-only,True,o3 helpful-only,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3 launch candidate,True,o3 launch candidate,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3-high,True,o3-high,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3-mini,True,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o3-mini-high,True,o3-mini-high,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o4-mini,True,o4-mini,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,o4-mini-high,True,o4-mini-high,,,no_match,,,no_match
+openai_o3_o4_mini_system_card,OpenAI,2025-04-16,2025-04-16,reasoning monitor,False,reasoning monitor,,,no_match,,,no_match
+openai_o3_o4_mini_system_card_addendum_codex,OpenAI,2025-05-16,2025-05-16,codex-1,False,codex-1,,,no_match,,,no_match
+openai_o3_o4_mini_system_card_addendum_codex,OpenAI,2025-05-16,2025-05-16,o3,True,o3,o3-2025-04-16_medium,2025-04-16,rule_based:reported,o3-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_o3_o4_mini_system_card_addendum_o3_operator,OpenAI,2025-05-23,2025-05-23,4o Operator,False,4o Operator,,,no_match,,,no_match
+openai_o3_o4_mini_system_card_addendum_o3_operator,OpenAI,2025-05-23,2025-05-23,o3,True,o3,o3-2025-04-16_medium,2025-04-16,rule_based:reported,o3-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_o3_o4_mini_system_card_addendum_o3_operator,OpenAI,2025-05-23,2025-05-23,o3 Operator,True,o3 Operator,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,80th percentile PhD expert baseline,False,80th percentile PhD expert baseline,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Agent release candidate,False,Agent release candidate,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,ChatGPT Agent,True,ChatGPT Agent,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,ChatGPT agent,True,ChatGPT agent,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Deep research,False,Deep research,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,GPT-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,No ChatGPT Agent,True,No ChatGPT Agent,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,OpenAI o,False,OpenAI o,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Operator 4o,False,Operator 4o,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Operator o,False,Operator o,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Reasoning monitor,False,Reasoning monitor,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,Topical Classifier,False,Topical Classifier,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,deep research,False,deep research,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,o3,False,o3,o3-2025-04-16_medium,2025-04-16,rule_based:reported,o3-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,o3 with browsing,False,o3 with browsing,,,no_match,,,no_match
+openai_chatgpt_agent_system_card,OpenAI,2025-07-17,2025-07-17,o4-mini,False,o4-mini,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,03-mini,False,03-mini,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,04-mini,False,04-mini,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,80th percentile PhD Expert,False,80th percentile PhD Expert,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,Consensus Expert,False,Consensus Expert,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,GPT-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,Human (80th percentile expert),False,Human (80th percentile expert),,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,OpenAI o4-mini,False,OpenAI o4-mini,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,expert baseline,False,expert baseline,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,gpt-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,gpt-oss,False,gpt-oss,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,gpt-oss-120b,True,gpt-oss-120b,openai/gpt-oss-120b_high,2025-08-05,rule_based:reported,openai/gpt-oss-120b_high,2025-08-05,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,gpt-oss-20b,True,gpt-oss-20b,gpt-oss-20b_medium,2025-08-05,rule_based:reported,gpt-oss-20b_medium,2025-08-05,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,human baseline,False,human baseline,,,no_match,,,no_match
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,o1,False,o1,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported,o1-pro-2025-03-19_low,2025-03-19,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,o3,False,o3,o3-2025-04-16_medium,2025-04-16,rule_based:reported,o3-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,o3-mini,False,o3-mini,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported,o3-mini-2025-01-31_medium,2025-01-31,rule_based:reported
+openai_gpt_oss_model_card,OpenAI,2025-08-05,2025-08-05,o4-mini,False,o4-mini,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported,o4-mini-2025-04-16_medium,2025-04-16,rule_based:reported
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,ChatGPT agent,False,ChatGPT agent,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,CoT monitor,False,CoT monitor,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,GPT-4o (without browse),False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported_paren_stripped,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported_paren_stripped
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,Grok 4,False,Grok 4,grok-4-0709,2025-07-09,rule_based:reported,grok-4-0709,2025-07-09,rule_based:reported
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,Human baseline,False,Human baseline,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,Human experts,False,Human experts,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI 01,False,OpenAI 01,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI 03,False,OpenAI 03,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI 03-helpful-only,False,OpenAI 03-helpful-only,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI 03-helpful-only-2025-04-03,False,OpenAI 03-helpful-only-2025-04-03,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI 04-mini,False,OpenAI 04-mini,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o,False,OpenAI o,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o3 (with web search),False,OpenAI o3 (with web search),,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o3-helpful-only,False,OpenAI o3-helpful-only,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o3-helpful-only 2025-04-03,False,OpenAI o3-helpful-only 2025-04-03,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o3-helpful-only-2025-04-03,False,OpenAI o3-helpful-only-2025-04-03,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o3-high,False,OpenAI o3-high,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,OpenAI o4-mini,False,OpenAI o4-mini,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,Reasoningmonitor,False,Reasoningmonitor,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,Topicalclassifier,False,Topicalclassifier,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-40,False,gpt-40,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-main,True,gpt-5-main,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-main (without browse),True,gpt-5-main (without browse),,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-main-mini,True,gpt-5-main-mini,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking,True,gpt-5-thinking,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking (with web search),True,gpt-5-thinking (with web search),,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking (without web search),True,gpt-5-thinking (without web search),,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking July 13,True,gpt-5-thinking July 13,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking-helpful-only,True,gpt-5-thinking-helpful-only,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking-helpful-only July 26,True,gpt-5-thinking-helpful-only July 26,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking-mini,True,gpt-5-thinking-mini,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,gpt-5-thinking-nano,True,gpt-5-thinking-nano,,,no_match,,,no_match
+openai_gpt5_system_card,OpenAI,2025-08-13,2025-08-13,human baseline,False,human baseline,,,no_match,,,no_match
+openai_sora_2_system_card,OpenAI,2025-09-30,2025-09-30,Sora 2,True,Sora 2,,,no_match,,,no_match
+openai_gpt5_1_system_card_addendum,OpenAI,2025-11-12,2025-11-12,gpt-5-instant-aug15,False,gpt-5-instant-aug15,,,no_match,,,no_match
+openai_gpt5_1_system_card_addendum,OpenAI,2025-11-12,2025-11-12,gpt-5-instant-oct,False,gpt-5-instant-oct,,,no_match,,,no_match
+openai_gpt5_1_system_card_addendum,OpenAI,2025-11-12,2025-11-12,gpt-5-thinking,False,gpt-5-thinking,,,no_match,,,no_match
+openai_gpt5_1_system_card_addendum,OpenAI,2025-11-12,2025-11-12,gpt-5.1-instant,True,gpt-5.1-instant,,,no_match,,,no_match
+openai_gpt5_1_system_card_addendum,OpenAI,2025-11-12,2025-11-12,gpt-5.1-thinking,True,gpt-5.1-thinking,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,5.1r,False,5.1r,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,GPT-5,False,GPT-5,gpt-5-chat,2025-08-07,rule_based:reported,gpt-5-chat,2025-08-07,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,GPT-5.1 Codex Max,True,GPT-5.1-Codex-Max,,2025-11-19,no_match_before_doc_date,gpt-5.1-codex-max,2025-11-19,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,GPT-5.1-Codex-Max,True,GPT-5.1-Codex-Max,,2025-11-19,no_match_before_doc_date,gpt-5.1-codex-max,2025-11-19,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,codex-1,False,codex-1,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5,False,GPT-5,gpt-5-chat,2025-08-07,rule_based:reported,gpt-5-chat,2025-08-07,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5 browsing,False,gpt-5 browsing,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5 no browsing,False,gpt-5 no browsing,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5-codex,False,GPT‑5-Codex,gpt-5-codex,2025-09-15,rule_based:reported,gpt-5-codex,2025-09-15,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1 browsing,False,gpt-5.1 browsing,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1 no browsing,False,gpt-5.1 no browsing,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1-codex,False,GPT-5.1-Codex,gpt-5.1-codex,2025-11-12,rule_based:reported,gpt-5.1-codex,2025-11-12,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1-codex-max,True,GPT-5.1-Codex-Max,,2025-11-19,no_match_before_doc_date,gpt-5.1-codex-max,2025-11-19,rule_based:reported
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1-codex-max with refusals,True,gpt-5.1-codex-max with refusals,,,no_match,,,no_match
+openai_gpt5_1_codex_max_system_card,OpenAI,2025-11-18,2025-11-18,gpt-5.1-thinking,False,gpt-5.1-thinking,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,80th Percentile Expert,False,80th Percentile Expert,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,80th Percentile PhD Expert Baseline,False,80th Percentile PhD Expert Baseline,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,Consensus Expert Baseline,False,Consensus Expert Baseline,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,GPT-5.2 Thinking,True,GPT-5.2 Thinking,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,PhD experts,False,PhD experts,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5-instant-oct,False,gpt-5-instant-oct,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5-thinking,False,gpt-5-thinking,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.1-codex-max,False,GPT-5.1-Codex-Max,gpt-5.1-codex-max,2025-11-19,rule_based:reported,gpt-5.1-codex-max,2025-11-19,rule_based:reported
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.1-instant,False,gpt-5.1-instant,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.1-thinking,False,gpt-5.1-thinking,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.2,True,GPT-5.2,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.2-instant,True,gpt-5.2-instant,,,no_match,,,no_match
+openai_gpt5_2_system_card_update,OpenAI,2025-12-11,2025-12-11,gpt-5.2-thinking,True,gpt-5.2-thinking,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,Cybersecurity Topical Classifier,False,Cybersecurity Topical Classifier,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,Cybersecurity reasoning monitor,False,Cybersecurity reasoning monitor,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5,False,GPT-5,gpt-5-chat,2025-08-07,rule_based:reported,gpt-5-chat,2025-08-07,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.1-codex,True,GPT-5.1-Codex,gpt-5.1-codex,2025-11-12,rule_based:reported,gpt-5.1-codex,2025-11-12,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2,False,GPT-5.2,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported,gpt-5.2-pro-2025-12-11-webapp,2025-12-11,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2 Codex,True,GPT-5.2 Codex,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2 Robin Alpha,False,GPT-5.2 Robin Alpha,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2-Codex,True,GPT-5.2-Codex,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2-Thinking,False,GPT-5.2-Thinking,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2-codex,True,GPT-5.2-codex,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.2-thinking,False,GPT-5.2-thinking,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.3-Codex,True,GPT-5.3-Codex,gpt-5.3-codex,2026-02-05,rule_based:reported,gpt-5.3-codex,2026-02-05,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.3-Codex with Safety Reasoner,True,GPT-5.3-Codex with Safety Reasoner,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,GPT-5.3-codex,True,GPT-5.3-Codex,gpt-5.3-codex,2026-02-05,rule_based:reported,gpt-5.3-codex,2026-02-05,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5-codex,True,GPT‑5-Codex,gpt-5-codex,2025-09-15,rule_based:reported,gpt-5-codex,2025-09-15,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.1-codex,True,GPT-5.1-Codex,gpt-5.1-codex,2025-11-12,rule_based:reported,gpt-5.1-codex,2025-11-12,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.1-codex-max,True,GPT-5.1-Codex-Max,gpt-5.1-codex-max,2025-11-19,rule_based:reported,gpt-5.1-codex-max,2025-11-19,rule_based:reported
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.1-thinking,False,gpt-5.1-thinking,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.2-codex,True,gpt-5.2-codex,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.2-thinking,False,gpt-5.2-thinking,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.2-thinking no browse,False,gpt-5.2-thinking no browse,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.2-thinking with browse,False,gpt-5.2-thinking with browse,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.2-thinking without browse,False,gpt-5.2-thinking without browse,,,no_match,,,no_match
+openai_gpt5_3_codex_system_card,OpenAI,2026-02-05,2026-02-05,gpt-5.3-codex,True,GPT-5.3-Codex,gpt-5.3-codex,2026-02-05,rule_based:reported,gpt-5.3-codex,2026-02-05,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2 13B,False,Baichuan2-13B,Baichuan-2-13B-Base,2023-09-06,rule_based:reported,Baichuan-2-13B-Base,2023-09-06,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2 7B,False,Baichuan2 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2-13B,False,Baichuan2-13B,Baichuan-2-13B-Base,2023-09-06,rule_based:reported,Baichuan-2-13B-Base,2023-09-06,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2-7B,False,Baichuan2-7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2-Chat 13B,False,Baichuan2-Chat 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Baichuan2-Chat 7B,False,Baichuan2-Chat 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA 13B,False,CODE LLAMA 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA 34B,False,CODE LLAMA 34B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA 7B,False,CODE LLAMA 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-INSTRUCT 13B,False,CODE LLAMA-INSTRUCT 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-INSTRUCT 34B,False,CODE LLAMA-INSTRUCT 34B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-INSTRUCT 7B,False,CODE LLAMA-INSTRUCT 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-PYTHON 13B,False,CODE LLAMA-PYTHON 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-PYTHON 34B,False,CODE LLAMA-PYTHON 34B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE LLAMA-PYTHON 7B,False,CODE LLAMA-PYTHON 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE-QWEN 14B,True,CODE-QWEN 14B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE-QWEN 7B,True,CODE-QWEN 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE-QWEN-CHAT 14B,True,CODE-QWEN-CHAT 14B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODE-QWEN-CHAT 7B,True,CODE-QWEN-CHAT 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODELLAMA-INSTRUCT 13B,False,CODELLAMA-INSTRUCT 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CODELLAMA-INSTRUCT 7B,False,CODELLAMA-INSTRUCT 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,ChatGLM2 6B,False,chatglm2-6b,chatglm2-6b,2023-06-24,rule_based:reported,chatglm2-6b,2023-06-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,ChatGLM2-12B,False,ChatGLM2-12B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,ChatGLM2-6B,False,chatglm2-6b,chatglm2-6b,2023-06-24,rule_based:reported,chatglm2-6b,2023-06-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Code-Cushman-001,False,Code-Cushman-001,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Code-Davinci-002,False,Code-Davinci-002,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CodeGeeX2 6B,False,CodeGeeX2 6B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CodeGen-Mono 16B,False,CodeGen-Mono 16B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CodeGen-Multi 16B,False,CodeGen-Multi 16B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,CodeT5+ 16B,False,CodeT5+ 16B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Falcon 7B,False,Falcon-7B,falcon-7b,2023-04-24,rule_based:reported,falcon-7b,2023-04-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Falcon-40B,False,Falcon-40B,falcon-40b-instruct,2023-05-25,rule_based:reported,falcon-40b-instruct,2023-05-25,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Falcon-7B,False,Falcon-7B,falcon-7b,2023-04-24,rule_based:reported,falcon-7b,2023-04-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,GPT-3.5,False,GPT-3.5,text-davinci-003,2022-11-28,rule_based:reported,text-davinci-003,2022-11-28,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InstructCodeT5+ 16B,False,InstructCodeT5+ 16B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM 20B,False,internlm-20b,internlm-20b,2023-09-18,rule_based:reported,internlm-20b,2023-09-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM 7B,False,internlm-7b,internlm-7b,2023-07-05,rule_based:reported,internlm-7b,2023-07-05,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM-7B,False,internlm-7b,internlm-7b,2023-07-05,rule_based:reported,internlm-7b,2023-07-05,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM-Chat 20B,False,internlm-chat-20b,internlm-chat-20b,2023-09-17,rule_based:reported,internlm-chat-20b,2023-09-17,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM-Chat 7B,False,InternLM-Chat 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,InternLM-Chat 7Bv1.1,False,InternLM-Chat 7Bv1.1,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 13B,False,LLaMA-13B,LLaMA-13B,2023-02-24,rule_based:reported,LLaMA-13B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 2 13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 2 34B,False,Llama 2-34B,Llama-2-34b,2023-07-18,rule_based:reported,Llama-2-34b,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 2 70B,False,Llama 2-70B,Llama-2-70b-hf,2023-07-18,rule_based:reported,Llama-2-70b-hf,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 2 7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 33B,False,LLaMA-33B,LLaMA-33B,2023-02-24,rule_based:reported,LLaMA-33B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 65B,False,LLaMA-65B,LLaMA-65B,2023-02-24,rule_based:reported,LLaMA-65B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA 7B,False,LLaMA-7B,LLaMA-7B,2023-02-24,rule_based:reported,LLaMA-7B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA2-CHAT 13B,False,LLAMA2-CHAT 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA2-CHAT 70B,False,LLAMA2-CHAT 70B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLAMA2-CHAT 7B,False,LLAMA2-CHAT 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA 2-13B,False,Llama 2-13B,Llama-2-13b-chat,2023-07-18,rule_based:reported,Llama-2-13b-chat,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA 2-34B,False,Llama 2-34B,Llama-2-34b,2023-07-18,rule_based:reported,Llama-2-34b,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA 2-70B,False,Llama 2-70B,Llama-2-70b-hf,2023-07-18,rule_based:reported,Llama-2-70b-hf,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA 2-7B,False,Llama 2-7B,Llama-2-7b,2023-07-18,rule_based:reported,Llama-2-7b,2023-07-18,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA-13B,False,LLaMA-13B,LLaMA-13B,2023-02-24,rule_based:reported,LLaMA-13B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA-33B,False,LLaMA-33B,LLaMA-33B,2023-02-24,rule_based:reported,LLaMA-33B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA-65B,False,LLaMA-65B,LLaMA-65B,2023-02-24,rule_based:reported,LLaMA-65B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,LLaMA-7B,False,LLaMA-7B,LLaMA-7B,2023-02-24,rule_based:reported,LLaMA-7B,2023-02-24,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,MPT,False,MPT,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,MPT 30B,False,MPT-30B,mpt-30b-instruct,2023-06-22,rule_based:reported,mpt-30b-instruct,2023-06-22,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,MPT 7B,False,MPT-7B,mpt-7b,2023-05-05,rule_based:reported,mpt-7b,2023-05-05,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,MPT-30B,False,MPT-30B,mpt-30b-instruct,2023-06-22,rule_based:reported,mpt-30b-instruct,2023-06-22,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,MPT-7B,False,MPT-7B,mpt-7b,2023-05-05,rule_based:reported,mpt-7b,2023-05-05,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Minerva 8B,False,Minerva 8B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,OCTOCODER 15B,False,OCTOCODER 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,OCTOGEEX 6B,False,OCTOGEEX 6B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,PaLM 2-S,False,PaLM 2-S,PaLM 2-S,2023-05-17,rule_based:reported,PaLM 2-S,2023-05-17,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,PaLM 540B,False,PaLM,PaLM 540B,2022-04-04,rule_based:reported_id_model_version_exact,PaLM 540B,2022-04-04,rule_based:reported_id_model_version_exact
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,PaLM-Coder 540B,False,PaLM-Coder 540B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Previous 13B SOTA,False,Previous 13B SOTA,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN 1.8B,True,Qwen-1.8B,,2023-11-30,no_match_before_doc_date,Qwen-1_8B,2023-11-30,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN 14B,True,Qwen-14B,Qwen-14B,2023-09-28,rule_based:reported,Qwen-14B,2023-09-28,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN 7B,True,Qwen-7B,Qwen-7B,2023-09-28,rule_based:reported,Qwen-7B,2023-09-28,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN-CHAT 1.8B,True,QWEN-CHAT 1.8B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN-CHAT 14B,True,QWEN-CHAT 14B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,QWEN-CHAT 7B,True,QWEN-CHAT 7B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Qwen,True,Qwen,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Qwen-1.8B,True,Qwen-1.8B,,2023-11-30,no_match_before_doc_date,Qwen-1_8B,2023-11-30,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Qwen-14B,True,Qwen-14B,Qwen-14B,2023-09-28,rule_based:reported,Qwen-14B,2023-09-28,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Qwen-7B,True,Qwen-7B,Qwen-7B,2023-09-28,rule_based:reported,Qwen-7B,2023-09-28,rule_based:reported
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,StableBeluga2 70B,False,StableBeluga2 70B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,StarChat-β 15B,False,StarChat-β 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,StarCoder 15B,False,StarCoder 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,StarCoder-Prompted 15B,False,StarCoder-Prompted 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Starcoder 15B,False,Starcoder 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,Starcoder-Base 15B,False,Starcoder-Base 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,UNNATURAL CODE LLAMA 34B,False,UNNATURAL CODE LLAMA 34B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,WizardCoder 15B,False,WizardCoder 15B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,WizardCoder-Python 13B,False,WizardCoder-Python 13B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,WizardCoder-Python 34B,False,WizardCoder-Python 34B,,,no_match,,,no_match
+qwen_technical_report,Qwen,2023-09-28,2023-09-28,XVERSE-13B,False,XVERSE-13B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,ChatGLM4-9B-1M,False,ChatGLM4-9B-1M,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,GLM-4-9B,False,GLM-4-9B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,GPT-4,False,GPT-4,gpt-4-0613,2023-06-13,rule_based:override_base,gpt-4-0613,2023-06-13,rule_based:override_base
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Gemma-2B,False,Gemma 2B,gemma-2b,2024-02-21,rule_based:reported,gemma-2b,2024-02-21,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Gemma-7B,False,Gemma 7B,gemma-7b,2024-02-21,rule_based:reported,gemma-7b,2024-02-21,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Llama-3-70B,False,Llama 3-70B,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Llama-3-8B,False,Llama 3-8B,Meta-Llama-3-8B-Instruct,2024-04-18,rule_based:reported,Meta-Llama-3-8B-Instruct,2024-04-18,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Mistral-7B,False,Mistral 7B,Mistral-7B-Instruct-v0.3,2024-05-27,rule_based:reported,Mistral-7B-Instruct-v0.3,2024-05-27,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Mistral-8x22B,False,Mistral-8x22B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Mixtral-8x22B,False,Mixtral 8x22B,open-mixtral-8x22b,2024-04-17,rule_based:reported,open-mixtral-8x22b,2024-04-17,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Mixtral-8x22B-Instruct,False,Mixtral 8x22B,open-mixtral-8x22b,2024-04-17,rule_based:reported_drop_instruct_chat,open-mixtral-8x22b,2024-04-17,rule_based:reported_drop_instruct_chat
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Mixtral-8x7B,False,Mixtral 8x7B,open-mixtral-8x7b,2023-12-11,rule_based:reported,open-mixtral-8x7b,2023-12-11,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Phi-2,False,Phi-2,phi-2,2023-12-12,rule_based:reported,phi-2,2023-12-12,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-0.5B,False,Qwen1.5-0.5B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-1.8B,False,Qwen1.5-1.8B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-110B,False,Qwen1.5-110B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-32B,False,Qwen1.5-32B,qwen1.5-32b-chat,2024-04-03,rule_based:reported,qwen1.5-32b-chat,2024-04-03,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-72B,False,Qwen1.5-72B,qwen1.5-72b-chat,2024-02-04,rule_based:reported,qwen1.5-72b-chat,2024-02-04,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen1.5-7B,False,Qwen1.5-7B,Qwen1.5-7B,2024-02-04,rule_based:reported,Qwen1.5-7B,2024-02-04,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-0.5B,True,Qwen2-0.5B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-1.5B,True,Qwen2-1.5B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-57B-A14B,True,Qwen2-57B-A14B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-72B,True,Qwen2-72B,qwen2-72b-instruct,2024-06-07,rule_based:reported,qwen2-72b-instruct,2024-06-07,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-72B-Instruct,True,Qwen2-72B,qwen2-72b-instruct,2024-06-07,rule_based:reported_drop_instruct_chat,qwen2-72b-instruct,2024-06-07,rule_based:reported_drop_instruct_chat
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-72B-Instruct +YARN+DCA,True,Qwen2-72B-Instruct +YARN+DCA,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-7B,True,Qwen2-7B,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-7B-Instruct,True,Qwen2-7B-Instruct,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Qwen2-7B-Instruct +YARN+DCA,True,Qwen2-7B-Instruct +YARN+DCA,,,no_match,,,no_match
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Yi-1.5-34B,False,Yi-1.5-34B,Yi-1.5-34B-Chat,2024-05-13,rule_based:reported,Yi-1.5-34B-Chat,2024-05-13,rule_based:reported
+qwen2_technical_report,Qwen,2024-07-15,2024-07-15,Yi-1.5-9B,False,Yi-1.5-9B,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Athene-RM-70B,False,Athene-RM-70B,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Llama-3-405B,False,Llama-3-405B,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Llama-3-70B,False,Llama 3-70B,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported,Meta-Llama-3-70B-Instruct,2024-04-18,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Llama-3.1-Nemotron-70B-Reward,False,Llama-3.1-Nemotron-70B-Reward,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Mixtral-8x22B,False,Mixtral 8x22B,open-mixtral-8x22b,2024-04-17,rule_based:reported,open-mixtral-8x22b,2024-04-17,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Nemotron-4-340B-Reward,False,Nemotron-4-340B-Reward,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen Plus,True,Qwen Plus,,2025-01-25,no_match_before_doc_date,qwen-plus-2025-04-28,2025-04-28,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen-Turbo,True,Qwen-Turbo,qwen-turbo-2024-11-01,2024-11-01,rule_based:reported,qwen-turbo-2024-11-01,2024-11-01,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen2-72B,False,Qwen2-72B,qwen2-72b-instruct,2024-06-07,rule_based:reported,qwen2-72b-instruct,2024-06-07,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen2.5,True,Qwen2.5,,,no_match,,,no_match
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen2.5-72B,True,Qwen2.5-72B,qwen2.5-72b-instruct,2024-09-19,rule_based:reported,qwen2.5-72b-instruct,2024-09-19,rule_based:reported
+qwen2_5_technical_report,Qwen,2024-12-20,2024-12-20,Qwen2.5-RM-72B,True,Qwen2.5-RM-72B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R,False,DeepSeek-R,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R1-Distill-Llama-70B,False,DeepSeek-R1-Distill-Llama-70B,DeepSeek-R1-Distill-Llama-70B,2025-01-20,rule_based:reported,DeepSeek-R1-Distill-Llama-70B,2025-01-20,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R1-Distill-Llama-8B,False,DeepSeek-R1-Distill-Llama-8B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R1-Distill-Qwen-1.5B,False,DeepSeek-R1-Distill-Qwen-1.5B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R1-Distill-Qwen-14B,False,DeepSeek-R1-Distill-Qwen-14B,DeepSeek-R1-Distill-Qwen-14B,2025-01-20,rule_based:reported,DeepSeek-R1-Distill-Qwen-14B,2025-01-20,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-R1-Distill-Qwen-32B,False,DeepSeek-R1-Distill-Qwen-32B,DeepSeek-R1-Distill-Qwen-32B,2025-01-20,rule_based:reported,DeepSeek-R1-Distill-Qwen-32B,2025-01-20,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,DeepSeek-V3,False,DeepSeek-V3,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported,chutes/DeepSeek-V3-0324,2025-03-24,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4-2024-1120,False,GPT-4-2024-1120,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4o,False,GPT-4o,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported,chatgpt-4o-03-27-2025,2025-03-27,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4o-2024-11-20,False,GPT-4o-2024-11-20,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4o-2024-1120,False,GPT-4o-2024-1120,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,GPT-4o-mini-2024-07-18,False,GPT-4o-mini-2024-07-18,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Gemini2.5-Pro,False,Gemini2.5-Pro,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Gemma-3-1B-IT,False,Gemma-3-1B-IT,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Gemma-3-27B,False,Gemma 3 27B,gemma-3-27b-it,2025-03-12,rule_based:reported,gemma-3-27b-it,2025-03-12,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Gemma-3-27B-IT,False,Gemma-3-27B-IT,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Gemma-3-27b-IT,False,Gemma-3-27b-IT,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Grok-3-Beta,False,Grok-3-Beta,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,LLaMA-4,False,LLaMA-4,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,LLaMA-4-Maverick,False,Llama 4 Maverick,chutes/Llama-4-Maverick-17B-128E-Instruct,2025-04-06,rule_based:reported,chutes/Llama-4-Maverick-17B-128E-Instruct,2025-04-06,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,LLaMA-4-Scout,False,Llama 4 Scout,chutes/Llama-4-Scout-17B-16E Instruct,2025-04-06,rule_based:reported,chutes/Llama-4-Scout-17B-16E Instruct,2025-04-06,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Llama-4-Maverick,False,Llama 4 Maverick,chutes/Llama-4-Maverick-17B-128E-Instruct,2025-04-06,rule_based:reported,chutes/Llama-4-Maverick-17B-128E-Instruct,2025-04-06,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Llama-4-Scout,False,Llama 4 Scout,chutes/Llama-4-Scout-17B-16E Instruct,2025-04-06,rule_based:reported,chutes/Llama-4-Scout-17B-16E Instruct,2025-04-06,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,OpenAI-01,False,OpenAI-01,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,OpenAI-o,False,OpenAI-o,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,OpenAI-o3-mini,False,OpenAI-o3-mini,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Phi-4,False,Phi-4,phi-4,2024-12-12,rule_based:reported,phi-4,2024-12-12,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Phi-4-mini,False,Phi-4-mini,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,QwQ-32B,False,QwQ-32B,chutes/QwQ-32B,2025-03-05,rule_based:reported,chutes/QwQ-32B,2025-03-05,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen Plus,False,Qwen Plus,qwen-plus-2025-04-28,2025-04-28,rule_based:reported,qwen-plus-2025-04-28,2025-04-28,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-1.5B-Instruct,False,Qwen2.5-1.5B-Instruct,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-14B-Instruct,False,Qwen2.5-14B,qwen2.5-14b-instruct,2025-02-26,rule_based:reported_drop_instruct_chat,qwen2.5-14b-instruct,2025-02-26,rule_based:reported_drop_instruct_chat
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-32B,False,Qwen2.5-32B,qwen2.5-32b-instruct,2024-09-17,rule_based:reported,qwen2.5-32b-instruct,2024-09-17,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-32B-Instruct,False,Qwen2.5-32B,qwen2.5-32b-instruct,2024-09-17,rule_based:reported_drop_instruct_chat,qwen2.5-32b-instruct,2024-09-17,rule_based:reported_drop_instruct_chat
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-3B-Instruct,False,Qwen2.5-3B-Instruct,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-72B,False,Qwen2.5-72B,qwen2.5-72b-instruct,2024-09-19,rule_based:reported,qwen2.5-72b-instruct,2024-09-19,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-72B-Instruct,False,Qwen2.5-72B,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_drop_instruct_chat,qwen2.5-72b-instruct,2024-09-19,rule_based:reported_drop_instruct_chat
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen2.5-7B-Instruct,False,Qwen2.5-7B,qwen2.5-7b-instruct,2025-02-26,rule_based:reported_drop_instruct_chat,qwen2.5-7b-instruct,2025-02-26,rule_based:reported_drop_instruct_chat
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-0.6B,True,Qwen3-0.6B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-1.7B,True,Qwen3-1.7B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-14B,True,Qwen3-14B,chutes/Qwen3-14B,2025-04-28,rule_based:reported,chutes/Qwen3-14B,2025-04-28,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-235B-A22B,True,Qwen3-235B-A22B,qwen3-235b-a22b,2025-04-29,rule_based:reported,qwen3-235b-a22b,2025-04-29,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-30B-A3B,True,Qwen3-30B-A3B,Qwen3-30B-A3B,2025-04-29,rule_based:reported,Qwen3-30B-A3B,2025-04-29,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-32B,True,Qwen3-32B,Qwen3-32B,2025-04-29,rule_based:reported,Qwen3-32B,2025-04-29,rule_based:reported
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-4B,True,Qwen3-4B,,,no_match,,,no_match
+qwen3_technical_report,Qwen,2025-05-14,2025-05-14,Qwen3-8B,True,Qwen3-8B,chutes/Qwen3-8B,2025-04-28,rule_based:reported,chutes/Qwen3-8B,2025-04-28,rule_based:reported
+qwen_image_technical_report,Qwen,2025-08-04,2025-08-04,Caterpillar (T),False,Caterpillar (T),,,no_match,,,no_match
+qwen_image_technical_report,Qwen,2025-08-04,2025-08-04,Path P,False,Path P,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Belief Propagation with reinforcement,False,Belief Propagation with reinforcement,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Binary MLP,False,Binary MLP,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Full model,False,Full model,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Initialization,False,Initialization,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Network,False,Network,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Ours,False,Ours,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Ours (2-layer chain model),False,Ours (2-layer chain model),,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Ours (Full train),False,Ours (Full train),,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Single-layer network (N=1600),False,Single-layer network (N=1600),,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,Trained model,False,Trained model,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,final model,False,final model,,,no_match,,,no_match
+qwen3guard_technical_report,Qwen,2025-09-30,2025-09-30,trained network,False,trained network,,,no_match,,,no_match

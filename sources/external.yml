@@ -1,0 +1,21 @@
+external_sources:
+  - id: epoch_capabilities_index
+    provider: EpochAI
+    released: "2024-10-01"
+    url: "https://epoch.ai/data/benchmarked_models.csv"
+    format: csv
+    metric: "ECI"
+
+  - id: epoch_benchmark_data
+    provider: EpochAI
+    released: "2025-12-16"
+    url: "https://epoch.ai/benchmarks"
+    format: zip
+    metric: "Epoch benchmark hub (components)"
+
+  - id: metr_time_horizon_table
+    provider: METR
+    released: "2025-03-19"
+    url: "https://raw.githubusercontent.com/METR/eval-analysis-public/main/data/processed/ga_swebench_comparison_table.tex"
+    format: tex
+    metric: "Time Horizon (50% task completion)"
